@@ -1,46 +1,14 @@
 {
   "version": "2.0",
-  "balance_usdt": 960.2588,
+  "balance_usdt": 956.823,
   "initial_balance_usdt": 1000.0,
   "day_start_date": "2026-11-01",
   "day_start_equity": 1000.0,
-  "daily_pnl_usdt": 1.6312,
+  "daily_pnl_usdt": -1.8046,
   "daily_circuit_breaker": false,
   "consecutive_wins": 0,
   "consecutive_losses": 1,
-  "open_positions": [
-    {
-      "id": "POS-XRP-FE33F0",
-      "coin": "XRP",
-      "side": "SHORT",
-      "order_type": "LIMIT",
-      "trigger_type": "LIMIT_SNIPER_FVG",
-      "regime": "TRENDING_BEAR",
-      "confluence_score": 75.53,
-      "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+23) | حضور قیمت در ناحیه FVG دست‌نخورده (+18) | ناحیه گران‌فروشی Premium (+8) | حجم تراکنش بالاتر از میانگین (+8) | تایید فشار اردربوک صرافی (+7)",
-      "slot_type": "STANDARD_SLOT",
-      "entry_price": 0.940027,
-      "current_price": 0.94227,
-      "stop_loss": 0.943317,
-      "initial_stop_loss": 0.943317,
-      "stop_distance": 0.00329,
-      "tp1_breakeven": 0.936243,
-      "tp2_final": 0.93246,
-      "initial_qty": 891.038936,
-      "remaining_qty": 891.038936,
-      "initial_notional_usdt": 837.6,
-      "remaining_notional_usdt": 837.6,
-      "margin_used_usdt": 167.52,
-      "initial_risk_usdt": 3.6,
-      "tp1_hit": false,
-      "is_risk_free": false,
-      "trailing_active": false,
-      "realized_pnl_usdt": -0.1675,
-      "unrealized_pnl_usdt": -2.0,
-      "fees_paid_usdt": 0.1675,
-      "opened_at": "2026-11-28T22:20:56Z"
-    }
-  ],
+  "open_positions": [],
   "trade_history": [
     {
       "position_id": "POS-XRP-A9D2C9",
@@ -405,30 +373,35 @@
       "timestamp": "2026-11-28T22:01:00Z",
       "equity": 960.43,
       "event": "BTC_TRAILING_STOP_PROFIT"
+    },
+    {
+      "timestamp": "2026-11-28T22:40:53Z",
+      "equity": 956.82,
+      "event": "XRP_STOP_LOSS"
     }
   ],
   "stats": {
-    "total_trades": 66,
+    "total_trades": 67,
     "wins": 29,
-    "losses": 37,
-    "win_rate_pct": 43.94,
+    "losses": 38,
+    "win_rate_pct": 43.28,
     "total_pnl_usdt": -4.8578,
-    "max_drawdown_pct": 4.67,
-    "consecutive_wins": 1,
-    "consecutive_losses": 0,
+    "max_drawdown_pct": 4.74,
+    "consecutive_wins": 0,
+    "consecutive_losses": 1,
     "peak_equity_usdt": 1004.44,
-    "total_fees_paid_usdt": 36.0756
+    "total_fees_paid_usdt": 36.5799
   },
   "last_updated": "2026-11-01T18:21:42Z",
   "daily_start_balance_usdt": 958.6276,
   "last_reset_date": "2026-11-28",
   "weekly_start_balance_usdt": 973.918,
-  "weekly_pnl_usdt": -13.6593,
+  "weekly_pnl_usdt": -17.0951,
   "weekly_circuit_breaker": false,
   "last_reset_week": "2026-W48",
   "paper_gate_target": 50,
   "paper_gate_unlocked": true,
-  "updated_at": "2026-11-28T22:31:02Z",
+  "updated_at": "2026-11-28T22:40:54Z",
   "trading_mode": "PAPER",
   "closed_trades": [
     {
@@ -1629,6 +1602,24 @@
       "outcome": "WIN",
       "opened_at": "2026-11-28T15:50:52Z",
       "closed_at": "2026-11-28T22:01:00Z"
+    },
+    {
+      "id": "POS-XRP-FE33F0",
+      "coin": "XRP",
+      "side": "SHORT",
+      "regime": "TRENDING_BEAR",
+      "confluence_score": 75.53,
+      "entry_price": 0.940027,
+      "exit_price": 0.943317,
+      "exit_reason": "STOP_LOSS",
+      "tp1_hit": false,
+      "trailing_active": false,
+      "net_pnl_usdt": -3.6,
+      "r_multiple": -1.0,
+      "fees_paid_usdt": 0.6718,
+      "outcome": "LOSS",
+      "opened_at": "2026-11-28T22:20:56Z",
+      "closed_at": "2026-11-28T22:40:53Z"
     }
   ]
 }
