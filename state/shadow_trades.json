@@ -1,18 +1,5 @@
 [
   {
-    "id": "SHD-SOL-F6246F",
-    "coin": "SOL",
-    "side": "SHORT",
-    "entry_price": 70.25,
-    "stop_loss": 70.495875,
-    "tp_price": 69.684488,
-    "filter_reason": "LOW_CONFLUENCE_SCORE",
-    "confluence_score": 51.24,
-    "status": "SAVED_FROM_LOSS",
-    "created_at": "2026-11-29T01:00:59Z",
-    "resolved_at": "2026-11-29T02:00:58Z"
-  },
-  {
     "id": "SHD-SOL-900AC2",
     "coin": "SOL",
     "side": "SHORT",
@@ -2598,5 +2585,18 @@
     "status": "MISSED_WINNER",
     "created_at": "2026-11-29T08:20:56Z",
     "resolved_at": "2026-11-29T09:11:00Z"
+  },
+  {
+    "id": "SHD-SOL-8D2F98",
+    "coin": "SOL",
+    "side": "SHORT",
+    "entry_price": 69.78,
+    "stop_loss": 70.058678,
+    "tp_price": 69.139041,
+    "filter_reason": "LOW_CONFLUENCE_SCORE",
+    "confluence_score": 63.26,
+    "status": "SAVED_FROM_LOSS",
+    "created_at": "2026-11-29T09:00:51Z",
+    "resolved_at": "2026-11-29T09:20:58Z"
   }
 ]
