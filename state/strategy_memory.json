@@ -7,7 +7,7 @@
   "coin_multipliers": {
     "BTC": 0.9584,
     "ETH": 0.8722,
-    "SOL": 0.9932,
+    "SOL": 1.0159,
     "XRP": 0.9792,
     "XAU": 0.8762
   },
@@ -33,9 +33,9 @@
     },
     "SOL": {
       "trades": 20,
-      "wins": 10,
-      "posterior_wr": 0.5,
-      "avg_r": -0.135
+      "wins": 11,
+      "posterior_wr": 0.5357,
+      "avg_r": -0.04
     },
     "XRP": {
       "trades": 20,
@@ -50,5 +50,5 @@
       "avg_r": -1.475
     }
   },
-  "updated_at": "2026-11-29T00:30:59Z"
+  "updated_at": "2026-11-29T00:41:03Z"
 }
