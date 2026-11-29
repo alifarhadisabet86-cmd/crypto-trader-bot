@@ -1,44 +1,5 @@
 [
   {
-    "id": "SHD-ETH-7F508E",
-    "coin": "ETH",
-    "side": "LONG",
-    "entry_price": 1650.34,
-    "stop_loss": 1644.56381,
-    "tp_price": 1671.563,
-    "filter_reason": "LOW_CONFLUENCE_SCORE",
-    "confluence_score": 42.76,
-    "status": "SAVED_FROM_LOSS",
-    "created_at": "2026-11-28T12:10:57Z",
-    "resolved_at": "2026-11-28T13:40:57Z"
-  },
-  {
-    "id": "SHD-ETH-7323C1",
-    "coin": "ETH",
-    "side": "LONG",
-    "entry_price": 1649.81,
-    "stop_loss": 1644.035665,
-    "tp_price": 1666.777,
-    "filter_reason": "LOW_CONFLUENCE_SCORE",
-    "confluence_score": 41.42,
-    "status": "SAVED_FROM_LOSS",
-    "created_at": "2026-11-28T12:40:57Z",
-    "resolved_at": "2026-11-28T13:40:57Z"
-  },
-  {
-    "id": "SHD-XAU-5C9E27",
-    "coin": "XAU",
-    "side": "LONG",
-    "entry_price": 3657.61,
-    "stop_loss": 3644.808365,
-    "tp_price": 3687.053761,
-    "filter_reason": "LOW_CONFLUENCE_SCORE",
-    "confluence_score": 39.99,
-    "status": "SAVED_FROM_LOSS",
-    "created_at": "2026-11-28T02:50:58Z",
-    "resolved_at": "2026-11-28T13:50:58Z"
-  },
-  {
     "id": "SHD-XAU-F0FC3F",
     "coin": "XAU",
     "side": "LONG",
@@ -2598,5 +2559,44 @@
     "status": "SAVED_FROM_LOSS",
     "created_at": "2026-11-29T03:10:51Z",
     "resolved_at": "2026-11-29T04:11:00Z"
+  },
+  {
+    "id": "SHD-XRP-F6D933",
+    "coin": "XRP",
+    "side": "SHORT",
+    "entry_price": 0.9407,
+    "stop_loss": 0.943992,
+    "tp_price": 0.933128,
+    "filter_reason": "LOW_CONFLUENCE_SCORE",
+    "confluence_score": 56.97,
+    "status": "MISSED_WINNER",
+    "created_at": "2026-11-28T23:10:59Z",
+    "resolved_at": "2026-11-29T04:30:57Z"
+  },
+  {
+    "id": "SHD-XRP-247BBC",
+    "coin": "XRP",
+    "side": "LONG",
+    "entry_price": 0.93749,
+    "stop_loss": 0.934209,
+    "tp_price": 0.945036,
+    "filter_reason": "LOW_CONFLUENCE_SCORE",
+    "confluence_score": 37.26,
+    "status": "SAVED_FROM_LOSS",
+    "created_at": "2026-11-29T02:20:53Z",
+    "resolved_at": "2026-11-29T04:30:57Z"
+  },
+  {
+    "id": "SHD-XRP-45EDA7",
+    "coin": "XRP",
+    "side": "LONG",
+    "entry_price": 0.93692,
+    "stop_loss": 0.933641,
+    "tp_price": 0.944462,
+    "filter_reason": "LOW_CONFLUENCE_SCORE",
+    "confluence_score": 40.47,
+    "status": "SAVED_FROM_LOSS",
+    "created_at": "2026-11-29T03:20:58Z",
+    "resolved_at": "2026-11-29T04:30:57Z"
   }
 ]
