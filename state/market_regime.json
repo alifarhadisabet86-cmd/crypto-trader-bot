@@ -1,37 +1,37 @@
 {
   "BTC": {
-    "regime": "TRENDING_BEAR",
-    "strategy": "SMC_TREND_CONTINUATION",
+    "regime": "RANGING",
+    "strategy": "LIQUIDITY_SWEEP_REVERSAL",
     "htf_bias": "BEARISH",
     "adx": 26.14,
     "tradable": true,
-    "current_price": 59545.0,
-    "candidate_side": "SHORT",
-    "confluence_score": 48.15,
-    "zone": "DISCOUNT",
+    "current_price": 59921.1,
+    "candidate_side": "LONG",
+    "confluence_score": 42.93,
+    "zone": "EQUILIBRIUM",
     "asian_range": {
       "asian_high": 59620.8,
       "asian_low": 59254.2,
       "asian_sweep": "ASIAN_LOW_SWEEP_BULL"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+21) | حمایت ساختار ۴ ساعته (+6) | حضور قیمت در ناحیه FVG دست‌نخورده (+18)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | شکار نقدینگی و استاپ‌هانت ۱۵m (+12) | حجم تراکنش بالاتر از میانگین (+8) | تایید فشار اردربوک صرافی (+7)"
   },
   "ETH": {
-    "regime": "TRENDING_BEAR",
-    "strategy": "SMC_TREND_CONTINUATION",
+    "regime": "RANGING",
+    "strategy": "LIQUIDITY_SWEEP_REVERSAL",
     "htf_bias": "BEARISH",
     "adx": 23.91,
     "tradable": true,
-    "current_price": 1642.58,
-    "candidate_side": "SHORT",
-    "confluence_score": 35.59,
-    "zone": "DISCOUNT",
+    "current_price": 1652.66,
+    "candidate_side": "LONG",
+    "confluence_score": 40.92,
+    "zone": "EQUILIBRIUM",
     "asian_range": {
       "asian_high": 1653.8,
       "asian_low": 1641.69,
       "asian_sweep": "ASIAN_LOW_SWEEP_BULL"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+21) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+6)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | شکار نقدینگی و استاپ‌هانت ۱۵m (+12) | حجم تراکنش بالاتر از میانگین (+8) | تایید فشار اردربوک صرافی (+7) | هم‌سو با مومنتوم لیدر BTC (+3)"
   },
   "SOL": {
     "regime": "RANGING",
@@ -39,16 +39,16 @@
     "htf_bias": "NEUTRAL",
     "adx": 26.35,
     "tradable": true,
-    "current_price": 70.7,
+    "current_price": 71.2,
     "candidate_side": "LONG",
-    "confluence_score": 40.85,
-    "zone": "DISCOUNT",
+    "confluence_score": 42.22,
+    "zone": "EQUILIBRIUM",
     "asian_range": {
       "asian_high": 70.99,
       "asian_low": 70.25,
       "asian_sweep": "ASIAN_LOW_SWEEP_BULL"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | ناحیه ارزان‌فروشی Discount (+9) | شکار نقدینگی و استاپ‌هانت ۱۵m (+12)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | شکار نقدینگی و استاپ‌هانت ۱۵m (+12) | هم‌سو با مومنتوم لیدر BTC (+3)"
   },
   "XRP": {
     "regime": "TRENDING_BEAR",
@@ -56,32 +56,32 @@
     "htf_bias": "BEARISH",
     "adx": 26.18,
     "tradable": true,
-    "current_price": 0.93181,
+    "current_price": 0.9372,
     "candidate_side": "SHORT",
-    "confluence_score": 42.79,
-    "zone": "DISCOUNT",
+    "confluence_score": 41.77,
+    "zone": "EQUILIBRIUM",
     "asian_range": {
       "asian_high": 0.93674,
       "asian_low": 0.9318,
       "asian_sweep": "ASIAN_LOW_SWEEP_BULL"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+21) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+12)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+21) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+13) | حجم تراکنش بالاتر از میانگین (+5) | ⚠️ پامپ شارپ لیدر BTC (-10)"
   },
   "XAU": {
     "regime": "TRENDING_BULL",
     "strategy": "SMC_TREND_CONTINUATION",
     "htf_bias": "BULLISH",
-    "adx": 31.41,
+    "adx": 30.46,
     "tradable": true,
-    "current_price": 3690.66,
+    "current_price": 3688.34,
     "candidate_side": "LONG",
-    "confluence_score": 52.66,
+    "confluence_score": 48.09,
     "zone": "PREMIUM",
     "asian_range": {
       "asian_high": 3652.64,
       "asian_low": 3649.7,
       "asian_sweep": "ASIAN_LOW_SWEEP_BULL"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+22) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+14) | شکار نقدینگی و استاپ‌هانت ۱۵m (+12) | تایید فشار اردربوک صرافی (+7)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+22) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+12) | شکار نقدینگی و استاپ‌هانت ۱۵m (+12)"
   }
 }
