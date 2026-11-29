@@ -1,30 +1,6 @@
 {
   "active_shadows": [
     {
-      "id": "SHD-BTC-7890D5",
-      "coin": "BTC",
-      "side": "SHORT",
-      "entry_price": 59367.3,
-      "stop_loss": 59575.08555,
-      "tp_price": 58889.393235,
-      "filter_reason": "LOW_CONFLUENCE_SCORE",
-      "confluence_score": 64.07,
-      "status": "ACTIVE",
-      "created_at": "2026-11-28T22:40:54Z"
-    },
-    {
-      "id": "SHD-ETH-37BB34",
-      "coin": "ETH",
-      "side": "SHORT",
-      "entry_price": 1644.85,
-      "stop_loss": 1650.606975,
-      "tp_price": 1631.608957,
-      "filter_reason": "LOW_CONFLUENCE_SCORE",
-      "confluence_score": 49.36,
-      "status": "ACTIVE",
-      "created_at": "2026-11-28T22:40:54Z"
-    },
-    {
       "id": "SHD-SOL-AE1445",
       "coin": "SOL",
       "side": "SHORT",
@@ -479,18 +455,6 @@
       "confluence_score": 56.54,
       "status": "ACTIVE",
       "created_at": "2026-11-29T01:00:59Z"
-    },
-    {
-      "id": "SHD-BTC-30C174",
-      "coin": "BTC",
-      "side": "SHORT",
-      "entry_price": 59231.3,
-      "stop_loss": 59438.60955,
-      "tp_price": 58754.488035,
-      "filter_reason": "LOW_CONFLUENCE_SCORE",
-      "confluence_score": 61.01,
-      "status": "ACTIVE",
-      "created_at": "2026-11-29T01:10:57Z"
     },
     {
       "id": "SHD-BTC-C040F6",
@@ -1199,22 +1163,45 @@
       "confluence_score": 51.52,
       "status": "ACTIVE",
       "created_at": "2026-11-29T05:10:58Z"
+    },
+    {
+      "id": "SHD-ETH-088589",
+      "coin": "ETH",
+      "side": "SHORT",
+      "entry_price": 1646.96,
+      "stop_loss": 1652.72436,
+      "tp_price": 1633.701972,
+      "filter_reason": "LOW_CONFLUENCE_SCORE",
+      "confluence_score": 46.55,
+      "status": "ACTIVE",
+      "created_at": "2026-11-29T05:21:02Z"
+    },
+    {
+      "id": "SHD-SOL-DD032F",
+      "coin": "SOL",
+      "side": "SHORT",
+      "entry_price": 70.59,
+      "stop_loss": 70.837065,
+      "tp_price": 70.021751,
+      "filter_reason": "LOW_CONFLUENCE_SCORE",
+      "confluence_score": 55.67,
+      "status": "ACTIVE",
+      "created_at": "2026-11-29T05:21:02Z"
+    },
+    {
+      "id": "SHD-XRP-381BFD",
+      "coin": "XRP",
+      "side": "SHORT",
+      "entry_price": 0.93485,
+      "stop_loss": 0.938122,
+      "tp_price": 0.927324,
+      "filter_reason": "LOW_CONFLUENCE_SCORE",
+      "confluence_score": 47.86,
+      "status": "ACTIVE",
+      "created_at": "2026-11-29T05:21:02Z"
     }
   ],
   "resolved_shadows": [
-    {
-      "id": "SHD-ETH-1C3581",
-      "coin": "ETH",
-      "side": "SHORT",
-      "entry_price": 1655.06,
-      "stop_loss": 1663.365429,
-      "tp_price": 1635.957513,
-      "filter_reason": "LOW_CONFLUENCE_SCORE",
-      "confluence_score": 42.98,
-      "status": "MISSED_WINNER",
-      "created_at": "2026-11-28T05:51:01Z",
-      "resolved_at": "2026-11-28T13:50:58Z"
-    },
     {
       "id": "SHD-ETH-FB2C1D",
       "coin": "ETH",
@@ -3801,22 +3788,35 @@
       "status": "MISSED_WINNER",
       "created_at": "2026-11-28T23:40:55Z",
       "resolved_at": "2026-11-29T04:41:04Z"
+    },
+    {
+      "id": "SHD-BTC-30C174",
+      "coin": "BTC",
+      "side": "SHORT",
+      "entry_price": 59231.3,
+      "stop_loss": 59438.60955,
+      "tp_price": 58754.488035,
+      "filter_reason": "LOW_CONFLUENCE_SCORE",
+      "confluence_score": 61.01,
+      "status": "SAVED_FROM_LOSS",
+      "created_at": "2026-11-29T01:10:57Z",
+      "resolved_at": "2026-11-29T05:21:02Z"
     }
   ],
   "stats": {
-    "total_filtered": 14124,
-    "saved_from_loss": 8686,
+    "total_filtered": 14127,
+    "saved_from_loss": 8687,
     "missed_winners": 3029,
-    "shield_accuracy": 74.14,
-    "evaluated_count": 11715
+    "shield_accuracy": 74.15,
+    "evaluated_count": 11716
   },
   "last_updated": "2026-11-01T18:21:42Z",
   "filter_breakdown": {
-    "LOW_CONFLUENCE_SCORE": 13894,
+    "LOW_CONFLUENCE_SCORE": 13897,
     "TIMEMACHINE_REJECTED": 0,
     "RISK_GUARDIAN_BLOCKED": 37,
     "SPREAD_GUARD_5PCT_BLOCKED": 0,
     "ECONOMIC_NEWS_BLOCKED": 185
   },
-  "updated_at": "2026-11-29T05:10:58Z"
+  "updated_at": "2026-11-29T05:21:02Z"
 }
