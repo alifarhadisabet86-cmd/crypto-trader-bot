@@ -20,7 +20,7 @@
       "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+23) | حمایت ساختار ۴ ساعته (+6) | حضور قیمت در ناحیه FVG دست‌نخورده (+18) | تایید فشار اردربوک صرافی (+6) | سشن Killzone فعال (+7)",
       "slot_type": "STANDARD_SLOT",
       "entry_price": 58945.734286,
-      "current_price": 58976.4,
+      "current_price": 58915.0,
       "stop_loss": 59323.211429,
       "initial_stop_loss": 59323.211429,
       "stop_distance": 377.477143,
@@ -36,7 +36,7 @@
       "is_risk_free": false,
       "trailing_active": false,
       "realized_pnl_usdt": -0.1606,
-      "unrealized_pnl_usdt": -0.42,
+      "unrealized_pnl_usdt": 0.42,
       "fees_paid_usdt": 0.1606,
       "opened_at": "2026-11-29T12:21:01Z"
     }
@@ -443,7 +443,7 @@
   "last_reset_week": "2026-W48",
   "paper_gate_target": 50,
   "paper_gate_unlocked": true,
-  "updated_at": "2026-11-29T13:00:55Z",
+  "updated_at": "2026-11-29T13:11:00Z",
   "trading_mode": "PAPER",
   "closed_trades": [
     {
