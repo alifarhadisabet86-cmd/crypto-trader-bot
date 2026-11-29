@@ -551,6 +551,18 @@
       "confluence_score": 43.27,
       "status": "ACTIVE",
       "created_at": "2026-11-29T15:10:57Z"
+    },
+    {
+      "id": "SHD-XAU-A7D32C",
+      "coin": "XAU",
+      "side": "SHORT",
+      "entry_price": 3659.04,
+      "stop_loss": 3671.84664,
+      "tp_price": 3636.62838,
+      "filter_reason": "LOW_CONFLUENCE_SCORE",
+      "confluence_score": 39.95,
+      "status": "ACTIVE",
+      "created_at": "2026-11-29T15:21:00Z"
     }
   ],
   "resolved_shadows": [
@@ -3156,7 +3168,7 @@
     }
   ],
   "stats": {
-    "total_filtered": 14324,
+    "total_filtered": 14325,
     "saved_from_loss": 8886,
     "missed_winners": 3081,
     "shield_accuracy": 74.25,
@@ -3164,11 +3176,11 @@
   },
   "last_updated": "2026-11-01T18:21:42Z",
   "filter_breakdown": {
-    "LOW_CONFLUENCE_SCORE": 14094,
+    "LOW_CONFLUENCE_SCORE": 14095,
     "TIMEMACHINE_REJECTED": 0,
     "RISK_GUARDIAN_BLOCKED": 37,
     "SPREAD_GUARD_5PCT_BLOCKED": 0,
     "ECONOMIC_NEWS_BLOCKED": 185
   },
-  "updated_at": "2026-11-29T15:10:57Z"
+  "updated_at": "2026-11-29T15:21:00Z"
 }
