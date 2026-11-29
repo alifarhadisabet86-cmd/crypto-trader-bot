@@ -1,31 +1,5 @@
 [
   {
-    "id": "SHD-ETH-7B40C9",
-    "coin": "ETH",
-    "side": "SHORT",
-    "entry_price": 1645.77,
-    "stop_loss": 1651.530195,
-    "tp_price": 1632.521551,
-    "filter_reason": "LOW_CONFLUENCE_SCORE",
-    "confluence_score": 62.52,
-    "status": "SAVED_FROM_LOSS",
-    "created_at": "2026-11-29T05:10:58Z",
-    "resolved_at": "2026-11-29T05:50:50Z"
-  },
-  {
-    "id": "SHD-SOL-6D6E29",
-    "coin": "SOL",
-    "side": "SHORT",
-    "entry_price": 70.55,
-    "stop_loss": 70.796925,
-    "tp_price": 69.982072,
-    "filter_reason": "LOW_CONFLUENCE_SCORE",
-    "confluence_score": 51.52,
-    "status": "SAVED_FROM_LOSS",
-    "created_at": "2026-11-29T05:10:58Z",
-    "resolved_at": "2026-11-29T05:50:50Z"
-  },
-  {
     "id": "SHD-SOL-DD032F",
     "coin": "SOL",
     "side": "SHORT",
@@ -2598,5 +2572,31 @@
     "status": "SAVED_FROM_LOSS",
     "created_at": "2026-11-29T15:01:01Z",
     "resolved_at": "2026-11-29T16:40:55Z"
+  },
+  {
+    "id": "SHD-BTC-F779E3",
+    "coin": "BTC",
+    "side": "SHORT",
+    "entry_price": 59648.8,
+    "stop_loss": 60150.491429,
+    "tp_price": 58324.785,
+    "filter_reason": "LOW_CONFLUENCE_SCORE",
+    "confluence_score": 48.29,
+    "status": "SAVED_FROM_LOSS",
+    "created_at": "2026-11-29T14:00:54Z",
+    "resolved_at": "2026-11-29T17:00:54Z"
+  },
+  {
+    "id": "SHD-BTC-8B9A76",
+    "coin": "BTC",
+    "side": "SHORT",
+    "entry_price": 59722.2,
+    "stop_loss": 60151.891429,
+    "tp_price": 58328.455,
+    "filter_reason": "LOW_CONFLUENCE_SCORE",
+    "confluence_score": 51.58,
+    "status": "SAVED_FROM_LOSS",
+    "created_at": "2026-11-29T14:11:02Z",
+    "resolved_at": "2026-11-29T17:00:54Z"
   }
 ]
