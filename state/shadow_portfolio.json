@@ -481,18 +481,6 @@
       "created_at": "2026-11-29T15:01:01Z"
     },
     {
-      "id": "SHD-SOL-1C47CF",
-      "coin": "SOL",
-      "side": "SHORT",
-      "entry_price": 71.92,
-      "stop_loss": 72.267285,
-      "tp_price": 70.461403,
-      "filter_reason": "LOW_CONFLUENCE_SCORE",
-      "confluence_score": 49.22,
-      "status": "ACTIVE",
-      "created_at": "2026-11-29T15:01:01Z"
-    },
-    {
       "id": "SHD-XRP-444CE0",
       "coin": "XRP",
       "side": "SHORT",
@@ -590,19 +578,6 @@
     }
   ],
   "resolved_shadows": [
-    {
-      "id": "SHD-ETH-447A0E",
-      "coin": "ETH",
-      "side": "SHORT",
-      "entry_price": 1642.99,
-      "stop_loss": 1648.740465,
-      "tp_price": 1629.76393,
-      "filter_reason": "LOW_CONFLUENCE_SCORE",
-      "confluence_score": 45.06,
-      "status": "SAVED_FROM_LOSS",
-      "created_at": "2026-11-29T05:01:00Z",
-      "resolved_at": "2026-11-29T05:50:50Z"
-    },
     {
       "id": "SHD-ETH-7B40C9",
       "coin": "ETH",
@@ -3189,14 +3164,27 @@
       "status": "SAVED_FROM_LOSS",
       "created_at": "2026-11-29T14:30:57Z",
       "resolved_at": "2026-11-29T14:41:01Z"
+    },
+    {
+      "id": "SHD-SOL-1C47CF",
+      "coin": "SOL",
+      "side": "SHORT",
+      "entry_price": 71.92,
+      "stop_loss": 72.267285,
+      "tp_price": 70.461403,
+      "filter_reason": "LOW_CONFLUENCE_SCORE",
+      "confluence_score": 49.22,
+      "status": "SAVED_FROM_LOSS",
+      "created_at": "2026-11-29T15:01:01Z",
+      "resolved_at": "2026-11-29T16:40:55Z"
     }
   ],
   "stats": {
     "total_filtered": 14327,
-    "saved_from_loss": 8886,
+    "saved_from_loss": 8887,
     "missed_winners": 3081,
-    "shield_accuracy": 74.25,
-    "evaluated_count": 11967
+    "shield_accuracy": 74.26,
+    "evaluated_count": 11968
   },
   "last_updated": "2026-11-01T18:21:42Z",
   "filter_breakdown": {
@@ -3206,5 +3194,5 @@
     "SPREAD_GUARD_5PCT_BLOCKED": 0,
     "ECONOMIC_NEWS_BLOCKED": 185
   },
-  "updated_at": "2026-11-29T16:30:53Z"
+  "updated_at": "2026-11-29T16:40:55Z"
 }
