@@ -1,1 +1,33 @@
-[]
+[
+  {
+    "id": "POS-BTC-595095",
+    "coin": "BTC",
+    "side": "SHORT",
+    "order_type": "LIMIT",
+    "trigger_type": "5M_MICRO_CHOCH",
+    "regime": "TRENDING_BEAR",
+    "confluence_score": 69.5,
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+23) | حمایت ساختار ۴ ساعته (+6) | حضور قیمت در ناحیه FVG دست‌نخورده (+18) | تایید فشار اردربوک صرافی (+6) | سشن Killzone فعال (+7)",
+    "slot_type": "STANDARD_SLOT",
+    "entry_price": 58945.734286,
+    "current_price": 58945.734286,
+    "stop_loss": 59323.211429,
+    "initial_stop_loss": 59323.211429,
+    "stop_distance": 377.477143,
+    "tp1_breakeven": 58511.635572,
+    "tp2_final": 58077.536857,
+    "initial_qty": 0.01362,
+    "remaining_qty": 0.01362,
+    "initial_notional_usdt": 802.87,
+    "remaining_notional_usdt": 802.87,
+    "margin_used_usdt": 160.57,
+    "initial_risk_usdt": 5.78,
+    "tp1_hit": false,
+    "is_risk_free": false,
+    "trailing_active": false,
+    "realized_pnl_usdt": -0.1606,
+    "unrealized_pnl_usdt": 0.0,
+    "fees_paid_usdt": 0.1606,
+    "opened_at": "2026-11-29T12:21:01Z"
+  }
+]
