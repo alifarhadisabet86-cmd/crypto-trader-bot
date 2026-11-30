@@ -1067,6 +1067,54 @@
       "confluence_score": 56.24,
       "status": "ACTIVE",
       "created_at": "2026-11-30T10:30:51Z"
+    },
+    {
+      "id": "SHD-BTC-763D39",
+      "coin": "BTC",
+      "side": "LONG",
+      "entry_price": 59651.9,
+      "stop_loss": 59230.411429,
+      "tp_price": 60601.235,
+      "filter_reason": "LOW_CONFLUENCE_SCORE",
+      "confluence_score": 57.07,
+      "status": "ACTIVE",
+      "created_at": "2026-11-30T10:40:58Z"
+    },
+    {
+      "id": "SHD-ETH-785031",
+      "coin": "ETH",
+      "side": "LONG",
+      "entry_price": 1664.15,
+      "stop_loss": 1650.770856,
+      "tp_price": 1689.667,
+      "filter_reason": "LOW_CONFLUENCE_SCORE",
+      "confluence_score": 45.25,
+      "status": "ACTIVE",
+      "created_at": "2026-11-30T10:40:58Z"
+    },
+    {
+      "id": "SHD-SOL-6A1312",
+      "coin": "SOL",
+      "side": "LONG",
+      "entry_price": 71.6,
+      "stop_loss": 71.134714,
+      "tp_price": 72.41425,
+      "filter_reason": "LOW_CONFLUENCE_SCORE",
+      "confluence_score": 52.87,
+      "status": "ACTIVE",
+      "created_at": "2026-11-30T10:40:58Z"
+    },
+    {
+      "id": "SHD-XRP-47BF19",
+      "coin": "XRP",
+      "side": "LONG",
+      "entry_price": 0.9413,
+      "stop_loss": 0.933424,
+      "tp_price": 0.955083,
+      "filter_reason": "LOW_CONFLUENCE_SCORE",
+      "confluence_score": 51.55,
+      "status": "ACTIVE",
+      "created_at": "2026-11-30T10:40:58Z"
     }
   ],
   "resolved_shadows": [
@@ -3672,7 +3720,7 @@
     }
   ],
   "stats": {
-    "total_filtered": 14683,
+    "total_filtered": 14687,
     "saved_from_loss": 9135,
     "missed_winners": 3143,
     "shield_accuracy": 74.4,
@@ -3680,11 +3728,11 @@
   },
   "last_updated": "2026-11-01T18:21:42Z",
   "filter_breakdown": {
-    "LOW_CONFLUENCE_SCORE": 14453,
+    "LOW_CONFLUENCE_SCORE": 14457,
     "TIMEMACHINE_REJECTED": 0,
     "RISK_GUARDIAN_BLOCKED": 37,
     "SPREAD_GUARD_5PCT_BLOCKED": 0,
     "ECONOMIC_NEWS_BLOCKED": 185
   },
-  "updated_at": "2026-11-30T10:30:51Z"
+  "updated_at": "2026-11-30T10:40:58Z"
 }
