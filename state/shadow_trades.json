@@ -1,18 +1,5 @@
 [
   {
-    "id": "SHD-XAU-60A538",
-    "coin": "XAU",
-    "side": "LONG",
-    "entry_price": 3649.99,
-    "stop_loss": 3637.215035,
-    "tp_price": 3672.346189,
-    "filter_reason": "LOW_CONFLUENCE_SCORE",
-    "confluence_score": 43.22,
-    "status": "MISSED_WINNER",
-    "created_at": "2026-11-29T22:45:09Z",
-    "resolved_at": "2026-11-29T23:30:56Z"
-  },
-  {
     "id": "SHD-XAU-49E258",
     "coin": "XAU",
     "side": "LONG",
@@ -2598,5 +2585,18 @@
     "status": "SAVED_FROM_LOSS",
     "created_at": "2026-11-30T12:00:57Z",
     "resolved_at": "2026-11-30T12:10:56Z"
+  },
+  {
+    "id": "SHD-XAU-352E47",
+    "coin": "XAU",
+    "side": "LONG",
+    "entry_price": 3641.08,
+    "stop_loss": 3628.33622,
+    "tp_price": 3668.2975,
+    "filter_reason": "LOW_CONFLUENCE_SCORE",
+    "confluence_score": 44.96,
+    "status": "SAVED_FROM_LOSS",
+    "created_at": "2026-11-30T13:01:03Z",
+    "resolved_at": "2026-11-30T13:30:55Z"
   }
 ]
