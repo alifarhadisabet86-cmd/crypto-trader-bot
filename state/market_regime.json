@@ -1,54 +1,54 @@
 {
   "BTC": {
-    "regime": "RANGING",
-    "strategy": "LIQUIDITY_SWEEP_REVERSAL",
+    "regime": "TRENDING_BULL",
+    "strategy": "SMC_TREND_CONTINUATION",
     "htf_bias": "NEUTRAL",
-    "adx": 24.4,
+    "adx": 24.47,
     "tradable": true,
-    "current_price": 60016.7,
-    "candidate_side": "SHORT",
-    "confluence_score": 56.68,
+    "current_price": 60040.9,
+    "candidate_side": "LONG",
+    "confluence_score": 48.68,
     "zone": "PREMIUM",
     "asian_range": {
-      "asian_high": 60030.1,
+      "asian_high": 60088.7,
       "asian_low": 59282.6,
-      "asian_sweep": "ASIAN_HIGH_SWEEP_BEAR"
+      "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حضور قیمت در ناحیه FVG دست‌نخورده (+18) | شکار نقدینگی سشن آسیا (+11) | تایید فشار اردربوک صرافی (+7)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+21) | مجاورت با FVG معتبر (+13) | تایید فشار اردربوک صرافی (+7)"
   },
   "ETH": {
     "regime": "RANGING",
     "strategy": "LIQUIDITY_SWEEP_REVERSAL",
     "htf_bias": "BEARISH",
-    "adx": 20.02,
+    "adx": 19.92,
     "tradable": true,
-    "current_price": 1655.36,
+    "current_price": 1658.18,
     "candidate_side": "LONG",
-    "confluence_score": 39.57,
+    "confluence_score": 39.79,
     "zone": "PREMIUM",
     "asian_range": {
-      "asian_high": 1656.35,
+      "asian_high": 1658.87,
       "asian_low": 1641.69,
       "asian_sweep": "ASIAN_LOW_SWEEP_BULL"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | مجاورت با FVG معتبر (+14) | شکار نقدینگی سشن آسیا (+11) | هم‌سو با مومنتوم لیدر BTC (+3)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | مجاورت با FVG معتبر (+12) | شکار نقدینگی سشن آسیا (+11) | هم‌سو با مومنتوم لیدر BTC (+3)"
   },
   "SOL": {
     "regime": "TRENDING_BULL",
     "strategy": "SMC_TREND_CONTINUATION",
     "htf_bias": "BULLISH",
-    "adx": 22.14,
+    "adx": 22.08,
     "tradable": true,
-    "current_price": 71.39,
+    "current_price": 71.47,
     "candidate_side": "LONG",
-    "confluence_score": 51.99,
-    "zone": "EQUILIBRIUM",
+    "confluence_score": 50.55,
+    "zone": "PREMIUM",
     "asian_range": {
-      "asian_high": 71.43,
+      "asian_high": 71.51,
       "asian_low": 70.25,
-      "asian_sweep": "ASIAN_HIGH_SWEEP_BEAR"
+      "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+20) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+14) | هم‌سو با مومنتوم لیدر BTC (+3)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+20) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+13) | هم‌سو با مومنتوم لیدر BTC (+3)"
   },
   "XRP": {
     "regime": "RANGING",
@@ -56,32 +56,32 @@
     "htf_bias": "BEARISH",
     "adx": 21.47,
     "tradable": true,
-    "current_price": 0.93913,
+    "current_price": 0.93898,
     "candidate_side": "LONG",
-    "confluence_score": 51.68,
+    "confluence_score": 51.95,
     "zone": "EQUILIBRIUM",
     "asian_range": {
-      "asian_high": 0.9395,
+      "asian_high": 0.93955,
       "asian_low": 0.9318,
       "asian_sweep": "ASIAN_LOW_SWEEP_BULL"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | مجاورت با FVG معتبر (+16) | شکار نقدینگی سشن آسیا (+11) | تایید فشار اردربوک صرافی (+5) | هم‌سو با مومنتوم لیدر BTC (+3)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | مجاورت با FVG معتبر (+14) | شکار نقدینگی سشن آسیا (+11) | تایید فشار اردربوک صرافی (+7) | هم‌سو با مومنتوم لیدر BTC (+3)"
   },
   "XAU": {
-    "regime": "TRENDING_BULL",
-    "strategy": "SMC_TREND_CONTINUATION",
+    "regime": "EXTREME_VOLATILITY",
+    "strategy": "NONE",
     "htf_bias": "BULLISH",
     "adx": 24.21,
-    "tradable": true,
-    "current_price": 3676.9,
-    "candidate_side": "LONG",
-    "confluence_score": 44.08,
+    "tradable": false,
+    "current_price": 3677.56,
+    "candidate_side": "NONE",
+    "confluence_score": 0.0,
     "zone": "PREMIUM",
     "asian_range": {
       "asian_high": 3688.09,
       "asian_low": 3649.7,
       "asian_sweep": "ASIAN_HIGH_SWEEP_BEAR"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+21) | حمایت ساختار ۴ ساعته (+6) | حضور قیمت در ناحیه FVG دست‌نخورده (+18)"
+    "xray_summary_fa": "بدون تاییدیه ساختاری کافی"
   }
 }
