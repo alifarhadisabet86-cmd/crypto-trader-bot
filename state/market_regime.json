@@ -3,52 +3,52 @@
     "regime": "TRENDING_BULL",
     "strategy": "SMC_TREND_CONTINUATION",
     "htf_bias": "NEUTRAL",
-    "adx": 23.18,
+    "adx": 24.26,
     "tradable": true,
-    "current_price": 60412.6,
+    "current_price": 60552.7,
     "candidate_side": "LONG",
-    "confluence_score": 34.55,
+    "confluence_score": 36.94,
     "zone": "PREMIUM",
     "asian_range": {
-      "asian_high": 60510.1,
+      "asian_high": 60599.8,
       "asian_low": 59641.9,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+21) | مجاورت با FVG معتبر (+8)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+21) | مجاورت با FVG معتبر (+12)"
   },
   "ETH": {
     "regime": "RANGING",
     "strategy": "LIQUIDITY_SWEEP_REVERSAL",
     "htf_bias": "NEUTRAL",
-    "adx": 22.73,
+    "adx": 23.55,
     "tradable": true,
-    "current_price": 1671.8,
+    "current_price": 1675.12,
     "candidate_side": "NONE",
-    "confluence_score": 31.94,
+    "confluence_score": 24.11,
     "zone": "PREMIUM",
     "asian_range": {
-      "asian_high": 1675.12,
+      "asian_high": 1676.55,
       "asian_low": 1643.4,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حجم تراکنش بالاتر از میانگین (+8) | هم‌سو با مومنتوم لیدر BTC (+3)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | هم‌سو با مومنتوم لیدر BTC (+3)"
   },
   "SOL": {
     "regime": "TRENDING_BULL",
     "strategy": "SMC_TREND_CONTINUATION",
     "htf_bias": "BULLISH",
-    "adx": 21.47,
+    "adx": 22.19,
     "tradable": true,
-    "current_price": 71.84,
+    "current_price": 71.99,
     "candidate_side": "LONG",
-    "confluence_score": 48.42,
+    "confluence_score": 48.36,
     "zone": "PREMIUM",
     "asian_range": {
-      "asian_high": 71.99,
+      "asian_high": 72.04,
       "asian_low": 70.78,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+20) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+10) | هم‌سو با مومنتوم لیدر BTC (+3)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+20) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+12) | هم‌سو با مومنتوم لیدر BTC (+3)"
   },
   "XRP": {
     "regime": "RANGING",
@@ -56,9 +56,9 @@
     "htf_bias": "NEUTRAL",
     "adx": 21.92,
     "tradable": true,
-    "current_price": 0.94329,
+    "current_price": 0.94468,
     "candidate_side": "NONE",
-    "confluence_score": 28.95,
+    "confluence_score": 27.09,
     "zone": "PREMIUM",
     "asian_range": {
       "asian_high": 0.94643,
@@ -73,7 +73,7 @@
     "htf_bias": "BULLISH",
     "adx": 27.5,
     "tradable": false,
-    "current_price": 3657.63,
+    "current_price": 3658.56,
     "candidate_side": "LONG",
     "confluence_score": 0.0,
     "zone": "DISCOUNT",
