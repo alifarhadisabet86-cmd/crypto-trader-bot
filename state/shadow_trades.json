@@ -1,18 +1,5 @@
 [
   {
-    "id": "SHD-XRP-DA8A5D",
-    "coin": "XRP",
-    "side": "LONG",
-    "entry_price": 0.9371,
-    "stop_loss": 0.932642,
-    "tp_price": 0.949431,
-    "filter_reason": "LOW_CONFLUENCE_SCORE",
-    "confluence_score": 40.87,
-    "status": "SAVED_FROM_LOSS",
-    "created_at": "2026-11-30T12:10:56Z",
-    "resolved_at": "2026-11-30T14:01:12Z"
-  },
-  {
     "id": "SHD-ETH-841101",
     "coin": "ETH",
     "side": "LONG",
@@ -2598,5 +2585,18 @@
     "status": "MISSED_WINNER",
     "created_at": "2026-11-30T22:11:02Z",
     "resolved_at": "2026-11-30T23:41:02Z"
+  },
+  {
+    "id": "SHD-XAU-354124",
+    "coin": "XAU",
+    "side": "LONG",
+    "entry_price": 3627.82,
+    "stop_loss": 3615.12263,
+    "tp_price": 3657.023951,
+    "filter_reason": "LOW_CONFLUENCE_SCORE",
+    "confluence_score": 21.83,
+    "status": "SAVED_FROM_LOSS",
+    "created_at": "2026-11-30T23:10:57Z",
+    "resolved_at": "2026-12-01T00:00:57Z"
   }
 ]
