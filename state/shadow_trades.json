@@ -1,18 +1,5 @@
 [
   {
-    "id": "SHD-BTC-D11DDD",
-    "coin": "BTC",
-    "side": "SHORT",
-    "entry_price": 58710.1,
-    "stop_loss": 58915.58535,
-    "tp_price": 57916.85,
-    "filter_reason": "LOW_CONFLUENCE_SCORE",
-    "confluence_score": 65.57,
-    "status": "SAVED_FROM_LOSS",
-    "created_at": "2026-11-30T21:20:55Z",
-    "resolved_at": "2026-11-30T21:51:00Z"
-  },
-  {
     "id": "SHD-SOL-2F9532",
     "coin": "SOL",
     "side": "SHORT",
@@ -2598,5 +2585,18 @@
     "status": "SAVED_FROM_LOSS",
     "created_at": "2026-12-01T04:31:00Z",
     "resolved_at": "2026-12-01T06:31:00Z"
+  },
+  {
+    "id": "SHD-SOL-0F0B58",
+    "coin": "SOL",
+    "side": "LONG",
+    "entry_price": 73.83,
+    "stop_loss": 72.979856,
+    "tp_price": 75.785331,
+    "filter_reason": "LOW_CONFLUENCE_SCORE",
+    "confluence_score": 42.42,
+    "status": "SAVED_FROM_LOSS",
+    "created_at": "2026-12-01T04:11:08Z",
+    "resolved_at": "2026-12-01T06:40:58Z"
   }
 ]
