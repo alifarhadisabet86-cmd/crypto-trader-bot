@@ -1,42 +1,6 @@
 {
   "active_shadows": [
     {
-      "id": "SHD-SOL-2D4F32",
-      "coin": "SOL",
-      "side": "LONG",
-      "entry_price": 73.67,
-      "stop_loss": 72.799857,
-      "tp_price": 75.671329,
-      "filter_reason": "LOW_CONFLUENCE_SCORE",
-      "confluence_score": 47.59,
-      "status": "ACTIVE",
-      "created_at": "2026-12-01T04:41:02Z"
-    },
-    {
-      "id": "SHD-XRP-B9E495",
-      "coin": "XRP",
-      "side": "LONG",
-      "entry_price": 0.95241,
-      "stop_loss": 0.945036,
-      "tp_price": 0.96937,
-      "filter_reason": "LOW_CONFLUENCE_SCORE",
-      "confluence_score": 50.66,
-      "status": "ACTIVE",
-      "created_at": "2026-12-01T04:41:02Z"
-    },
-    {
-      "id": "SHD-BTC-FE9D78",
-      "coin": "BTC",
-      "side": "LONG",
-      "entry_price": 60457.6,
-      "stop_loss": 59873.531429,
-      "tp_price": 61800.957713,
-      "filter_reason": "LOW_CONFLUENCE_SCORE",
-      "confluence_score": 39.63,
-      "status": "ACTIVE",
-      "created_at": "2026-12-01T04:51:00Z"
-    },
-    {
       "id": "SHD-ETH-F6B296",
       "coin": "ETH",
       "side": "LONG",
@@ -1199,6 +1163,42 @@
       "confluence_score": 56.33,
       "status": "ACTIVE",
       "created_at": "2026-12-01T10:10:59Z"
+    },
+    {
+      "id": "SHD-BTC-9F249E",
+      "coin": "BTC",
+      "side": "LONG",
+      "entry_price": 61141.7,
+      "stop_loss": 60817.744286,
+      "tp_price": 61886.798142,
+      "filter_reason": "LOW_CONFLUENCE_SCORE",
+      "confluence_score": 48.89,
+      "status": "ACTIVE",
+      "created_at": "2026-12-01T10:21:05Z"
+    },
+    {
+      "id": "SHD-SOL-66B9A2",
+      "coin": "SOL",
+      "side": "LONG",
+      "entry_price": 73.46,
+      "stop_loss": 73.118857,
+      "tp_price": 74.244629,
+      "filter_reason": "LOW_CONFLUENCE_SCORE",
+      "confluence_score": 49.11,
+      "status": "ACTIVE",
+      "created_at": "2026-12-01T10:21:05Z"
+    },
+    {
+      "id": "SHD-XRP-211FD0",
+      "coin": "XRP",
+      "side": "LONG",
+      "entry_price": 0.95975,
+      "stop_loss": 0.954167,
+      "tp_price": 0.972591,
+      "filter_reason": "LOW_CONFLUENCE_SCORE",
+      "confluence_score": 45.0,
+      "status": "ACTIVE",
+      "created_at": "2026-12-01T10:21:05Z"
     }
   ],
   "resolved_shadows": [
@@ -3804,7 +3804,7 @@
     }
   ],
   "stats": {
-    "total_filtered": 15167,
+    "total_filtered": 15170,
     "saved_from_loss": 9414,
     "missed_winners": 3293,
     "shield_accuracy": 74.09,
@@ -3812,11 +3812,11 @@
   },
   "last_updated": "2026-11-01T18:21:42Z",
   "filter_breakdown": {
-    "LOW_CONFLUENCE_SCORE": 14937,
+    "LOW_CONFLUENCE_SCORE": 14940,
     "TIMEMACHINE_REJECTED": 0,
     "RISK_GUARDIAN_BLOCKED": 37,
     "SPREAD_GUARD_5PCT_BLOCKED": 0,
     "ECONOMIC_NEWS_BLOCKED": 185
   },
-  "updated_at": "2026-12-01T10:10:59Z"
+  "updated_at": "2026-12-01T10:21:06Z"
 }
