@@ -5,16 +5,16 @@
     "htf_bias": "NEUTRAL",
     "adx": 19.95,
     "tradable": true,
-    "current_price": 60443.2,
+    "current_price": 60525.1,
     "candidate_side": "NONE",
-    "confluence_score": 44.07,
+    "confluence_score": 40.21,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 60750.0,
       "asian_low": 59274.7,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | ناحیه ارزان‌فروشی Discount (+11) | سشن Killzone فعال (+7) | واگرایی پول هوشمند SMT (+6)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | ناحیه ارزان‌فروشی Discount (+9) | سشن Killzone فعال (+7) | واگرایی پول هوشمند SMT (+6)"
   },
   "ETH": {
     "regime": "RANGING",
@@ -22,16 +22,16 @@
     "htf_bias": "NEUTRAL",
     "adx": 26.47,
     "tradable": true,
-    "current_price": 1679.96,
-    "candidate_side": "NONE",
-    "confluence_score": 43.51,
+    "current_price": 1682.88,
+    "candidate_side": "LONG",
+    "confluence_score": 45.15,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 1708.74,
       "asian_low": 1654.59,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | ناحیه ارزان‌فروشی Discount (+12) | تایید فشار اردربوک صرافی (+7) | سشن Killzone فعال (+7) | واگرایی پول هوشمند SMT (+6)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | ناحیه ارزان‌فروشی Discount (+12) | شکار نقدینگی و استاپ‌هانت ۱۵m (+12) | سشن Killzone فعال (+7) | واگرایی پول هوشمند SMT (+6)"
   },
   "SOL": {
     "regime": "TRENDING_BULL",
@@ -39,33 +39,33 @@
     "htf_bias": "BULLISH",
     "adx": 26.17,
     "tradable": true,
-    "current_price": 73.04,
+    "current_price": 73.2,
     "candidate_side": "LONG",
-    "confluence_score": 52.5,
+    "confluence_score": 48.57,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 74.07,
       "asian_low": 71.96,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+21) | حمایت ساختار ۴ ساعته (+6) | ناحیه ارزان‌فروشی Discount (+10) | سشن Killzone فعال (+7) | واگرایی پول هوشمند SMT (+6)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+21) | حمایت ساختار ۴ ساعته (+6) | ناحیه ارزان‌فروشی Discount (+7) | سشن Killzone فعال (+7) | واگرایی پول هوشمند SMT (+6)"
   },
   "XRP": {
-    "regime": "RANGING",
-    "strategy": "LIQUIDITY_SWEEP_REVERSAL",
+    "regime": "TRENDING_BULL",
+    "strategy": "SMC_TREND_CONTINUATION",
     "htf_bias": "BULLISH",
-    "adx": 21.1,
+    "adx": 21.03,
     "tradable": true,
-    "current_price": 0.95033,
-    "candidate_side": "NONE",
-    "confluence_score": 45.93,
+    "current_price": 0.95265,
+    "candidate_side": "LONG",
+    "confluence_score": 47.17,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 0.95888,
       "asian_low": 0.93526,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | ناحیه ارزان‌فروشی Discount (+8) | سشن Killzone فعال (+7) | واگرایی پول هوشمند SMT (+6)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+20) | حمایت ساختار ۴ ساعته (+6) | سشن Killzone فعال (+7) | واگرایی پول هوشمند SMT (+6)"
   },
   "XAU": {
     "regime": "TRENDING_BEAR",
@@ -73,9 +73,9 @@
     "htf_bias": "NEUTRAL",
     "adx": 25.99,
     "tradable": true,
-    "current_price": 3596.42,
+    "current_price": 3599.72,
     "candidate_side": "NONE",
-    "confluence_score": 37.1,
+    "confluence_score": 37.57,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 3638.33,
