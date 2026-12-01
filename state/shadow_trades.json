@@ -1,44 +1,5 @@
 [
   {
-    "id": "SHD-XAU-21C033",
-    "coin": "XAU",
-    "side": "LONG",
-    "entry_price": 3631.26,
-    "stop_loss": 3618.55059,
-    "tp_price": 3660.491643,
-    "filter_reason": "LOW_CONFLUENCE_SCORE",
-    "confluence_score": 34.02,
-    "status": "SAVED_FROM_LOSS",
-    "created_at": "2026-11-30T18:31:07Z",
-    "resolved_at": "2026-11-30T20:40:56Z"
-  },
-  {
-    "id": "SHD-BTC-A6C797",
-    "coin": "BTC",
-    "side": "SHORT",
-    "entry_price": 58099.1,
-    "stop_loss": 58315.05,
-    "tp_price": 57602.415,
-    "filter_reason": "LOW_CONFLUENCE_SCORE",
-    "confluence_score": 58.71,
-    "status": "SAVED_FROM_LOSS",
-    "created_at": "2026-11-30T19:51:05Z",
-    "resolved_at": "2026-11-30T20:50:59Z"
-  },
-  {
-    "id": "SHD-BTC-947F4A",
-    "coin": "BTC",
-    "side": "SHORT",
-    "entry_price": 58155.9,
-    "stop_loss": 58359.44565,
-    "tp_price": 57687.745005,
-    "filter_reason": "LOW_CONFLUENCE_SCORE",
-    "confluence_score": 50.76,
-    "status": "SAVED_FROM_LOSS",
-    "created_at": "2026-11-30T20:00:57Z",
-    "resolved_at": "2026-11-30T20:50:59Z"
-  },
-  {
     "id": "SHD-BTC-B42143",
     "coin": "BTC",
     "side": "SHORT",
@@ -2598,5 +2559,44 @@
     "status": "SAVED_FROM_LOSS",
     "created_at": "2026-12-01T01:30:59Z",
     "resolved_at": "2026-12-01T02:41:03Z"
+  },
+  {
+    "id": "SHD-XRP-28114A",
+    "coin": "XRP",
+    "side": "LONG",
+    "entry_price": 0.9428,
+    "stop_loss": 0.934046,
+    "tp_price": 0.958119,
+    "filter_reason": "LOW_CONFLUENCE_SCORE",
+    "confluence_score": 46.49,
+    "status": "MISSED_WINNER",
+    "created_at": "2026-11-30T23:10:57Z",
+    "resolved_at": "2026-12-01T03:11:14Z"
+  },
+  {
+    "id": "SHD-XRP-BCF473",
+    "coin": "XRP",
+    "side": "LONG",
+    "entry_price": 0.94241,
+    "stop_loss": 0.934056,
+    "tp_price": 0.957029,
+    "filter_reason": "LOW_CONFLUENCE_SCORE",
+    "confluence_score": 44.37,
+    "status": "MISSED_WINNER",
+    "created_at": "2026-11-30T23:30:56Z",
+    "resolved_at": "2026-12-01T03:11:14Z"
+  },
+  {
+    "id": "SHD-XRP-E4C3BB",
+    "coin": "XRP",
+    "side": "SHORT",
+    "entry_price": 0.95403,
+    "stop_loss": 0.958332,
+    "tp_price": 0.935962,
+    "filter_reason": "LOW_CONFLUENCE_SCORE",
+    "confluence_score": 43.74,
+    "status": "SAVED_FROM_LOSS",
+    "created_at": "2026-12-01T03:01:02Z",
+    "resolved_at": "2026-12-01T03:11:14Z"
   }
 ]
