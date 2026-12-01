@@ -1,18 +1,5 @@
 [
   {
-    "id": "SHD-BTC-ACB742",
-    "coin": "BTC",
-    "side": "SHORT",
-    "entry_price": 60243.7,
-    "stop_loss": 60554.121429,
-    "tp_price": 58939.929998,
-    "filter_reason": "LOW_CONFLUENCE_SCORE",
-    "confluence_score": 41.78,
-    "status": "SAVED_FROM_LOSS",
-    "created_at": "2026-12-01T03:21:06Z",
-    "resolved_at": "2026-12-01T03:51:00Z"
-  },
-  {
     "id": "SHD-XAU-BA4500",
     "coin": "XAU",
     "side": "SHORT",
@@ -2598,5 +2585,18 @@
     "status": "MISSED_WINNER",
     "created_at": "2026-12-01T12:20:52Z",
     "resolved_at": "2026-12-01T15:50:59Z"
+  },
+  {
+    "id": "SHD-XAU-601008",
+    "coin": "XAU",
+    "side": "SHORT",
+    "entry_price": 3633.78,
+    "stop_loss": 3646.49823,
+    "tp_price": 3604.528071,
+    "filter_reason": "LOW_CONFLUENCE_SCORE",
+    "confluence_score": 55.73,
+    "status": "MISSED_WINNER",
+    "created_at": "2026-12-01T14:10:51Z",
+    "resolved_at": "2026-12-01T16:01:09Z"
   }
 ]
