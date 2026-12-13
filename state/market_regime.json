@@ -3,83 +3,83 @@
     "regime": "TRENDING_BULL",
     "strategy": "SMC_TREND_CONTINUATION",
     "htf_bias": "NEUTRAL",
-    "adx": 26.28,
+    "adx": 20.45,
     "tradable": true,
-    "current_price": 47730.7,
+    "current_price": 48608.6,
     "candidate_side": "LONG",
-    "confluence_score": 54.48,
-    "zone": "DISCOUNT",
+    "confluence_score": 53.29,
+    "zone": "PREMIUM",
     "asian_range": {
-      "asian_high": 47740.6,
-      "asian_low": 46942.6,
-      "asian_sweep": "ASIAN_HIGH_SWEEP_BEAR"
+      "asian_high": 48742.1,
+      "asian_low": 47601.6,
+      "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+21) | ناحیه ارزان‌فروشی Discount (+11) | شکار نقدینگی و استاپ‌هانت ۱۵m (+12) | تایید فشار اردربوک صرافی (+5) | سشن Killzone فعال (+7)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+20) | مجاورت با FVG معتبر (+16) | تایید فشار اردربوک صرافی (+7) | سشن Killzone فعال (+7)"
   },
   "ETH": {
     "regime": "RANGING",
     "strategy": "LIQUIDITY_SWEEP_REVERSAL",
     "htf_bias": "NEUTRAL",
-    "adx": 19.92,
+    "adx": 19.82,
     "tradable": true,
-    "current_price": 1460.02,
+    "current_price": 1493.98,
     "candidate_side": "NONE",
-    "confluence_score": 40.22,
-    "zone": "DISCOUNT",
+    "confluence_score": 26.61,
+    "zone": "PREMIUM",
     "asian_range": {
-      "asian_high": 1465.07,
-      "asian_low": 1449.42,
+      "asian_high": 1497.52,
+      "asian_low": 1457.99,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | ناحیه ارزان‌فروشی Discount (+12) | تایید فشار اردربوک صرافی (+7) | سشن Killzone فعال (+7)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | سشن Killzone فعال (+7)"
   },
   "SOL": {
     "regime": "RANGING",
     "strategy": "LIQUIDITY_SWEEP_REVERSAL",
-    "htf_bias": "BEARISH",
-    "adx": 16.27,
+    "htf_bias": "NEUTRAL",
+    "adx": 20.1,
     "tradable": true,
-    "current_price": 57.45,
-    "candidate_side": "LONG",
-    "confluence_score": 47.09,
-    "zone": "DISCOUNT",
+    "current_price": 58.22,
+    "candidate_side": "SHORT",
+    "confluence_score": 55.62,
+    "zone": "PREMIUM",
     "asian_range": {
-      "asian_high": 58.14,
-      "asian_low": 57.25,
+      "asian_high": 58.69,
+      "asian_low": 57.06,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | ناحیه ارزان‌فروشی Discount (+12) | شکار نقدینگی و استاپ‌هانت ۱۵m (+12) | سشن Killzone فعال (+7)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حضور قیمت در ناحیه FVG دست‌نخورده (+18) | ناحیه گران‌فروشی Premium (+10) | سشن Killzone فعال (+7)"
   },
   "XRP": {
-    "regime": "TRENDING_BEAR",
+    "regime": "TRENDING_BULL",
     "strategy": "SMC_TREND_CONTINUATION",
-    "htf_bias": "BEARISH",
-    "adx": 22.8,
+    "htf_bias": "NEUTRAL",
+    "adx": 21.53,
     "tradable": true,
-    "current_price": 0.78023,
-    "candidate_side": "SHORT",
-    "confluence_score": 56.0,
-    "zone": "DISCOUNT",
+    "current_price": 0.79278,
+    "candidate_side": "LONG",
+    "confluence_score": 56.07,
+    "zone": "PREMIUM",
     "asian_range": {
-      "asian_high": 0.78377,
-      "asian_low": 0.7737,
+      "asian_high": 0.7947,
+      "asian_low": 0.77716,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+21) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+16) | سشن Killzone فعال (+7)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+20) | حضور قیمت در ناحیه FVG دست‌نخورده (+18) | تایید فشار اردربوک صرافی (+7) | سشن Killzone فعال (+7)"
   },
   "XAU": {
     "regime": "CHOPPY_NO_TRADE",
     "strategy": "NONE",
     "htf_bias": "BEARISH",
-    "adx": 8.18,
+    "adx": 10.23,
     "tradable": false,
-    "current_price": 3710.03,
+    "current_price": 3708.53,
     "candidate_side": "SHORT",
     "confluence_score": 0.0,
     "zone": "PREMIUM",
     "asian_range": {
-      "asian_high": 3711.1,
-      "asian_low": 3703.71,
+      "asian_high": 3711.67,
+      "asian_low": 3704.55,
       "asian_sweep": "NONE"
     },
     "xray_summary_fa": "بدون تاییدیه ساختاری کافی"
