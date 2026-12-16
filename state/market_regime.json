@@ -1,87 +1,87 @@
 {
   "BTC": {
-    "regime": "TRENDING_BEAR",
-    "strategy": "SMC_TREND_CONTINUATION",
+    "regime": "RANGING",
+    "strategy": "LIQUIDITY_SWEEP_REVERSAL",
     "htf_bias": "BEARISH",
-    "adx": 34.37,
+    "adx": 32.39,
     "tradable": true,
-    "current_price": 43305.2,
+    "current_price": 44083.5,
     "candidate_side": "NONE",
-    "confluence_score": 50.43,
-    "zone": "DISCOUNT",
+    "confluence_score": 37.28,
+    "zone": "PREMIUM",
     "asian_range": {
       "asian_high": 45232.9,
-      "asian_low": 44121.5,
+      "asian_low": 44500.1,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+23) | حمایت ساختار ۴ ساعته (+6) | حجم تراکنش بالاتر از میانگین (+6) | سشن Killzone فعال (+7) | واگرایی پول هوشمند SMT (+6)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | ناحیه گران‌فروشی Premium (+12)"
   },
   "ETH": {
     "regime": "TRENDING_BEAR",
     "strategy": "SMC_TREND_CONTINUATION",
     "htf_bias": "BEARISH",
-    "adx": 29.47,
+    "adx": 33.76,
     "tradable": true,
-    "current_price": 1335.92,
-    "candidate_side": "NONE",
-    "confluence_score": 52.56,
-    "zone": "DISCOUNT",
+    "current_price": 1352.72,
+    "candidate_side": "SHORT",
+    "confluence_score": 38.74,
+    "zone": "PREMIUM",
     "asian_range": {
       "asian_high": 1414.66,
-      "asian_low": 1376.21,
+      "asian_low": 1384.38,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+22) | حمایت ساختار ۴ ساعته (+6) | حجم تراکنش بالاتر از میانگین (+8) | تایید فشار اردربوک صرافی (+6) | سشن Killzone فعال (+7) | واگرایی پول هوشمند SMT (+6) | هم‌سو با مومنتوم لیدر BTC (+3)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+23) | حمایت ساختار ۴ ساعته (+6) | ناحیه گران‌فروشی Premium (+7)"
   },
   "SOL": {
     "regime": "TRENDING_BEAR",
     "strategy": "SMC_TREND_CONTINUATION",
     "htf_bias": "BEARISH",
-    "adx": 29.49,
+    "adx": 42.87,
     "tradable": true,
-    "current_price": 54.37,
-    "candidate_side": "NONE",
-    "confluence_score": 54.5,
-    "zone": "DISCOUNT",
+    "current_price": 54.25,
+    "candidate_side": "LONG",
+    "confluence_score": 21.09,
+    "zone": "EQUILIBRIUM",
     "asian_range": {
       "asian_high": 56.22,
-      "asian_low": 54.77,
+      "asian_low": 55.1,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+22) | حمایت ساختار ۴ ساعته (+6) | تایید فشار اردربوک صرافی (+5) | سشن Killzone فعال (+7) | واگرایی پول هوشمند SMT (+6) | هم‌سو با مومنتوم لیدر BTC (+3)"
+    "xray_summary_fa": "مجاورت با FVG معتبر (+5)"
   },
   "XRP": {
     "regime": "TRENDING_BEAR",
     "strategy": "SMC_TREND_CONTINUATION",
     "htf_bias": "BEARISH",
-    "adx": 28.68,
+    "adx": 33.37,
     "tradable": true,
-    "current_price": 0.72746,
-    "candidate_side": "NONE",
-    "confluence_score": 55.02,
-    "zone": "DISCOUNT",
+    "current_price": 0.73249,
+    "candidate_side": "SHORT",
+    "confluence_score": 46.21,
+    "zone": "PREMIUM",
     "asian_range": {
       "asian_high": 0.74993,
-      "asian_low": 0.73544,
+      "asian_low": 0.74114,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+22) | حمایت ساختار ۴ ساعته (+6) | حجم تراکنش بالاتر از میانگین (+7) | سشن Killzone فعال (+7) | واگرایی پول هوشمند SMT (+6) | هم‌سو با مومنتوم لیدر BTC (+3)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+23) | حمایت ساختار ۴ ساعته (+6) | ناحیه گران‌فروشی Premium (+9)"
   },
   "XAU": {
-    "regime": "TRENDING_BEAR",
-    "strategy": "SMC_TREND_CONTINUATION",
+    "regime": "RANGING",
+    "strategy": "LIQUIDITY_SWEEP_REVERSAL",
     "htf_bias": "BEARISH",
-    "adx": 41.76,
+    "adx": 35.33,
     "tradable": true,
-    "current_price": 3632.43,
+    "current_price": 3643.14,
     "candidate_side": "SHORT",
-    "confluence_score": 56.24,
-    "zone": "DISCOUNT",
+    "confluence_score": 53.36,
+    "zone": "PREMIUM",
     "asian_range": {
-      "asian_high": 3688.51,
-      "asian_low": 3658.44,
+      "asian_high": 3679.23,
+      "asian_low": 3660.98,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+24) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+16) | سشن Killzone فعال (+7) | واگرایی پول هوشمند SMT (+6)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+16) | ناحیه گران‌فروشی Premium (+12) | شکار نقدینگی و استاپ‌هانت ۱۵m (+12)"
   }
 }
