@@ -3,85 +3,85 @@
     "regime": "RANGING",
     "strategy": "LIQUIDITY_SWEEP_REVERSAL",
     "htf_bias": "BEARISH",
-    "adx": 32.39,
+    "adx": 26.7,
     "tradable": true,
-    "current_price": 44083.5,
+    "current_price": 44937.3,
     "candidate_side": "NONE",
-    "confluence_score": 37.28,
+    "confluence_score": 37.39,
     "zone": "PREMIUM",
     "asian_range": {
-      "asian_high": 45232.9,
-      "asian_low": 44500.1,
+      "asian_high": 45344.5,
+      "asian_low": 43870.6,
       "asian_sweep": "NONE"
     },
     "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | ناحیه گران‌فروشی Premium (+12)"
   },
   "ETH": {
-    "regime": "TRENDING_BEAR",
-    "strategy": "SMC_TREND_CONTINUATION",
+    "regime": "RANGING",
+    "strategy": "LIQUIDITY_SWEEP_REVERSAL",
     "htf_bias": "BEARISH",
-    "adx": 33.76,
+    "adx": 26.51,
     "tradable": true,
-    "current_price": 1352.72,
-    "candidate_side": "SHORT",
-    "confluence_score": 38.74,
+    "current_price": 1393.52,
+    "candidate_side": "NONE",
+    "confluence_score": 33.74,
     "zone": "PREMIUM",
     "asian_range": {
-      "asian_high": 1414.66,
-      "asian_low": 1384.38,
+      "asian_high": 1397.83,
+      "asian_low": 1356.02,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+23) | حمایت ساختار ۴ ساعته (+6) | ناحیه گران‌فروشی Premium (+7)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | ناحیه گران‌فروشی Premium (+12)"
   },
   "SOL": {
-    "regime": "TRENDING_BEAR",
-    "strategy": "SMC_TREND_CONTINUATION",
+    "regime": "RANGING",
+    "strategy": "LIQUIDITY_SWEEP_REVERSAL",
     "htf_bias": "BEARISH",
-    "adx": 42.87,
+    "adx": 34.24,
     "tradable": true,
-    "current_price": 54.25,
-    "candidate_side": "LONG",
-    "confluence_score": 21.09,
-    "zone": "EQUILIBRIUM",
-    "asian_range": {
-      "asian_high": 56.22,
-      "asian_low": 55.1,
-      "asian_sweep": "NONE"
-    },
-    "xray_summary_fa": "مجاورت با FVG معتبر (+5)"
-  },
-  "XRP": {
-    "regime": "TRENDING_BEAR",
-    "strategy": "SMC_TREND_CONTINUATION",
-    "htf_bias": "BEARISH",
-    "adx": 33.37,
-    "tradable": true,
-    "current_price": 0.73249,
-    "candidate_side": "SHORT",
-    "confluence_score": 46.21,
+    "current_price": 55.39,
+    "candidate_side": "NONE",
+    "confluence_score": 43.02,
     "zone": "PREMIUM",
     "asian_range": {
-      "asian_high": 0.74993,
-      "asian_low": 0.74114,
+      "asian_high": 55.47,
+      "asian_low": 54.03,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+23) | حمایت ساختار ۴ ساعته (+6) | ناحیه گران‌فروشی Premium (+9)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | ناحیه گران‌فروشی Premium (+12)"
+  },
+  "XRP": {
+    "regime": "RANGING",
+    "strategy": "LIQUIDITY_SWEEP_REVERSAL",
+    "htf_bias": "BEARISH",
+    "adx": 26.02,
+    "tradable": true,
+    "current_price": 0.74255,
+    "candidate_side": "NONE",
+    "confluence_score": 43.74,
+    "zone": "PREMIUM",
+    "asian_range": {
+      "asian_high": 0.74389,
+      "asian_low": 0.72901,
+      "asian_sweep": "NONE"
+    },
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | ناحیه گران‌فروشی Premium (+12) | تایید فشار اردربوک صرافی (+7)"
   },
   "XAU": {
     "regime": "RANGING",
     "strategy": "LIQUIDITY_SWEEP_REVERSAL",
     "htf_bias": "BEARISH",
-    "adx": 35.33,
+    "adx": 29.05,
     "tradable": true,
-    "current_price": 3643.14,
-    "candidate_side": "SHORT",
-    "confluence_score": 53.36,
+    "current_price": 3667.22,
+    "candidate_side": "NONE",
+    "confluence_score": 41.28,
     "zone": "PREMIUM",
     "asian_range": {
-      "asian_high": 3679.23,
-      "asian_low": 3660.98,
+      "asian_high": 3670.62,
+      "asian_low": 3642.43,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+16) | ناحیه گران‌فروشی Premium (+12) | شکار نقدینگی و استاپ‌هانت ۱۵m (+12)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | ناحیه گران‌فروشی Premium (+12) | حجم تراکنش بالاتر از میانگین (+7)"
   }
 }
