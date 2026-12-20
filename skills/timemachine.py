@@ -7,7 +7,7 @@ from typing import Dict, Any, Optional
 import numpy as np
 import pandas as pd
 
-from core.config import SCORING_RULES
+from core.config import SCORING_RULES, EXCHANGE_CONFIG
 
 
 class TimeMachineSkill:
@@ -20,6 +20,8 @@ class TimeMachineSkill:
         self.num_simulations: int = int(SCORING_RULES.get("NUM_PATHS", 1000))
         self.horizon_candles: int = int(SCORING_RULES.get("HORIZON_CANDLES_15M", 16))
         self.theta_reversion: float = 0.12
+        self.tp1_close_pct: float = float(EXCHANGE_CONFIG.get("TP1_CLOSE_PCT", 0.30))
+        self.tp1_lock_offset_r: float = float(EXCHANGE_CONFIG.get("TP1_LOCK_OFFSET_R", 0.25))
         self.min_winrate_pct: float = float(
             SCORING_RULES.get("MIN_WIN_RATE_PCT", SCORING_RULES.get("min_timemachine_winrate", 42.0))
         )
@@ -94,6 +96,12 @@ class TimeMachineSkill:
         sl_hits = 0
 
         # ۳. اجرای شبیه‌سازی ۱,۰۰۰ مسیر در افق ۱۶ کندل
+        c_pct = float(np.clip(self.tp1_close_pct, 0.0, 0.90))
+        r_pct = 1.0 - c_pct
+        lock_r = float(self.tp1_lock_offset_r)
+        lock_price_long = entry + (lock_r * sl_dist)
+        lock_price_short = entry - (lock_r * sl_dist)
+
         for sim_idx in range(self.num_simulations):
             price = entry
             hit_tp1 = False
@@ -118,18 +126,18 @@ class TimeMachineSkill:
                             hit_tp1 = True
                             tp1_hits += 1
                             if price >= tp2:
-                                realized_r = (0.5 * rr_tp1) + (0.5 * rr_tp2)
+                                realized_r = (c_pct * rr_tp1) + (r_pct * rr_tp2)
                                 tp2_hits += 1
                                 resolved = True
                                 break
                     else:
-                        # پس از رسیدن به TP1، استاپ در نقطه ورود (Risk-Free) قرار دارد
-                        if price <= entry:
-                            realized_r = 0.5 * rr_tp1
+                        # پس از رسیدن به TP1، استاپ در نقطه Entry + 0.25R قفل شده است
+                        if price <= lock_price_long:
+                            realized_r = (c_pct * rr_tp1) + (r_pct * lock_r)
                             resolved = True
                             break
                         if price >= tp2:
-                            realized_r = (0.5 * rr_tp1) + (0.5 * rr_tp2)
+                            realized_r = (c_pct * rr_tp1) + (r_pct * rr_tp2)
                             tp2_hits += 1
                             resolved = True
                             break
@@ -144,17 +152,17 @@ class TimeMachineSkill:
                             hit_tp1 = True
                             tp1_hits += 1
                             if price <= tp2:
-                                realized_r = (0.5 * rr_tp1) + (0.5 * rr_tp2)
+                                realized_r = (c_pct * rr_tp1) + (r_pct * rr_tp2)
                                 tp2_hits += 1
                                 resolved = True
                                 break
                     else:
-                        if price >= entry:
-                            realized_r = 0.5 * rr_tp1
+                        if price >= lock_price_short:
+                            realized_r = (c_pct * rr_tp1) + (r_pct * lock_r)
                             resolved = True
                             break
                         if price <= tp2:
-                            realized_r = (0.5 * rr_tp1) + (0.5 * rr_tp2)
+                            realized_r = (c_pct * rr_tp1) + (r_pct * rr_tp2)
                             tp2_hits += 1
                             resolved = True
                             break
@@ -164,7 +172,7 @@ class TimeMachineSkill:
                 floating_r = ((price - entry) / sl_dist) if side == "LONG" else ((entry - price) / sl_dist)
                 floating_r = float(np.clip(floating_r, -1.0, rr_tp2))
                 if hit_tp1:
-                    realized_r = (0.5 * rr_tp1) + (0.5 * max(0.0, floating_r))
+                    realized_r = (c_pct * rr_tp1) + (r_pct * max(lock_r, floating_r))
                 else:
                     realized_r = floating_r
 

@@ -152,6 +152,7 @@ class RiskGuardianSkill:
         bot_config: Optional[Dict[str, Any]] = None,
         size_multiplier: float = 1.0,
         coin_multiplier: float = 1.0,
+        coin_stats: Optional[Dict[str, Any]] = None,
     ) -> Dict[str, Any]:
         stats = portfolio.get("stats", {})
         c_wins = int(stats.get("consecutive_wins", portfolio.get("consecutive_wins", 0)))
@@ -175,13 +176,20 @@ class RiskGuardianSkill:
             mode_mult = 1.25
 
         # ضریب تخصیص سرمایه ستاره میدان (Hot-Hand) یا محافظت ارز سرد (Cold-Coin)
+        # Hot-Hand (1.20x) فقط با شرط سه‌گانه: حداقل ۸ معامله + posterior_wr >= 55% + avg_r > +0.15
+        # Cold-Coin (0.60x) اگر avg_r < -0.10 (با حداقل ۴ معامله) یا ضریب ارز زیر 0.90 باشد
         c_mult = float(coin_multiplier)
-        if c_mult < 0.90:
+        hot_hand_mult = 1.00
+        if isinstance(coin_stats, dict) and coin_stats:
+            c_trades = int(coin_stats.get("trades", 0))
+            c_post_wr = float(coin_stats.get("posterior_wr", 0.50))
+            c_avg_r = float(coin_stats.get("avg_r", 0.0))
+            if c_trades >= 8 and c_post_wr >= 0.55 and c_avg_r > 0.15:
+                hot_hand_mult = 1.20
+            elif (c_trades >= 4 and c_avg_r < -0.10) or c_mult < 0.90:
+                hot_hand_mult = 0.60
+        elif c_mult < 0.90:
             hot_hand_mult = 0.60
-        elif c_mult >= 1.03:
-            hot_hand_mult = 1.20
-        else:
-            hot_hand_mult = 1.00
 
         effective_risk_pct = float(
             np.clip(base_pct * mode_mult * float(size_multiplier) * hot_hand_mult, 0.10, 1.20)
@@ -212,6 +220,7 @@ class RiskGuardianSkill:
         bot_config: Optional[Dict[str, Any]] = None,
         unrealized_pnl_usdt: float = 0.0,
         coin_multiplier: float = 1.0,
+        coin_stats: Optional[Dict[str, Any]] = None,
     ) -> Dict[str, Any]:
         cfg = bot_config or {}
 
@@ -248,7 +257,9 @@ class RiskGuardianSkill:
         if balance <= 10.0:
             return self._reject("INSUFFICIENT_BALANCE")
 
-        risk_info = self.compute_dynamic_risk_pct(portfolio, cfg, size_multiplier, coin_multiplier)
+        risk_info = self.compute_dynamic_risk_pct(
+            portfolio, cfg, size_multiplier, coin_multiplier, coin_stats=coin_stats
+        )
         effective_risk_pct = risk_info["effective_risk_pct"]
         risk_amount_usdt = balance * (effective_risk_pct / 100.0)
 
@@ -301,6 +312,7 @@ class RiskGuardianSkill:
         exit_plan: Dict[str, Any],
         bot_config: Optional[Dict[str, Any]] = None,
         unrealized_pnl_usdt: float = 0.0,
+        coin_stats: Optional[Dict[str, Any]] = None,
     ) -> Dict[str, Any]:
         """پل سازگاری با نسخه V2.0 برای فراخوانی مستقیم از BudgetAllocationSkill یا تست‌ها."""
         conf = confluence_data or {}
@@ -316,6 +328,7 @@ class RiskGuardianSkill:
             bot_config=bot_config,
             unrealized_pnl_usdt=unrealized_pnl_usdt,
             coin_multiplier=float(conf.get("coin_multiplier", 1.0)),
+            coin_stats=coin_stats,
         )
 
     @staticmethod

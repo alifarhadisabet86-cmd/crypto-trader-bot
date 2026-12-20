@@ -27,6 +27,7 @@ class BrokerExecutionSkill:
         self.maker_fee: float = float(RISK_CONFIG["MAKER_FEE_RATE"])
         self.taker_fee: float = float(RISK_CONFIG["TAKER_FEE_RATE"])
         self.max_spread_ratio: float = float(RISK_CONFIG["MAX_SPREAD_TO_TP_RATIO"])
+        self.tp1_close_pct: float = float(EXCHANGE_CONFIG.get("TP1_CLOSE_PCT", 0.30))
         self.tp1_lock_offset_r: float = float(EXCHANGE_CONFIG.get("TP1_LOCK_OFFSET_R", 0.25))
 
     @staticmethod
@@ -458,8 +459,8 @@ class BrokerExecutionSkill:
     ) -> Dict[str, Any]:
         """
         پله اول قفل سود هنگام لمس TP1 (1.15R):
-        بدون فروش هیچ حجمی (نگهداری ۱۰۰٪ حجم برای سود بزرگ تا TP2)،
-        استاپ‌لاس به نقطه Entry + 0.25R منتقل می‌شود تا کارمزد صرافی + سود اولیه تضمین گردد.
+        نقد کردن ۳۰٪ از حجم پوزیشن با کارمزد Maker و انتقال حد ضرر ۷۰٪ باقی‌مانده
+        به نقطه Entry + 0.25R تا سود واقعی قفل شده و پتانسیل روند حفظ گردد.
         """
         side = pos["side"]
         entry = float(pos["entry_price"])
@@ -471,13 +472,48 @@ class BrokerExecutionSkill:
         else:
             new_sl = round(entry - lock_offset, 6)
 
+        rem_qty = float(pos.get("remaining_qty", pos.get("remaining_quantity", 0.0)))
+        close_frac = max(0.0, min(0.90, self.tp1_close_pct))
+        closed_qty = 0.0
+        net_partial_pnl = 0.0
+
+        if close_frac > 0.0 and rem_qty > 1e-8:
+            closed_qty = rem_qty * close_frac
+            rem_after = rem_qty - closed_qty
+            if side == "LONG":
+                gross_pnl = (tp1_price - entry) * closed_qty
+            else:
+                gross_pnl = (entry - tp1_price) * closed_qty
+
+            fee_usdt = (closed_qty * tp1_price) * self.maker_fee
+            net_partial_pnl = gross_pnl - fee_usdt
+
+            portfolio["balance_usdt"] = round(float(portfolio["balance_usdt"]) + net_partial_pnl, 4)
+            portfolio["daily_pnl_usdt"] = round(float(portfolio.get("daily_pnl_usdt", 0.0)) + net_partial_pnl, 4)
+            portfolio["weekly_pnl_usdt"] = round(float(portfolio.get("weekly_pnl_usdt", 0.0)) + net_partial_pnl, 4)
+            portfolio["stats"]["total_fees_paid_usdt"] = round(
+                float(portfolio["stats"].get("total_fees_paid_usdt", 0.0)) + fee_usdt, 4
+            )
+
+            pos["remaining_qty"] = round(rem_after, 6)
+            pos["remaining_notional_usdt"] = round(rem_after * entry, 2)
+            pos["margin_used_usdt"] = round(float(pos.get("margin_used_usdt", 0.0)) * (1.0 - close_frac), 2)
+            pos["realized_pnl_usdt"] = round(
+                float(pos.get("realized_pnl_usdt", pos.get("realized_partial_pnl", 0.0))) + net_partial_pnl, 4
+            )
+            pos["fees_paid_usdt"] = round(
+                float(pos.get("fees_paid_usdt", pos.get("entry_fee_usdt", 0.0))) + fee_usdt, 4
+            )
+
         pos["tp1_hit"] = True
         pos["is_risk_free"] = True
         pos["stop_loss"] = new_sl
 
         return {
-            "closed_qty": 0.0,
-            "net_partial_pnl_usdt": 0.0,
+            "closed_qty": round(closed_qty, 6),
+            "closed_pct": int(round(close_frac * 100)),
+            "remaining_pct": int(round((1.0 - close_frac) * 100)),
+            "net_partial_pnl_usdt": round(net_partial_pnl, 2),
             "new_stop_loss": pos["stop_loss"],
             "locked_r": self.tp1_lock_offset_r,
         }

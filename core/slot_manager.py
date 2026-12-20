@@ -49,7 +49,10 @@ def can_open_new_position(
     max_pos: int = int(RISK_RULES.get("MAX_OPEN_POSITIONS", RISK_RULES.get("max_concurrent_positions", 5)))
     max_normal_slots: int = int(RISK_RULES.get("STANDARD_SLOTS", RISK_RULES.get("max_normal_score_slots", 3)))
     golden_threshold: float = float(RISK_RULES.get("GOLDEN_SLOTS_MIN_SCORE", RISK_RULES.get("golden_score_threshold", 80.0)))
-    max_crypto_same_side: int = int(RISK_RULES.get("MAX_CORRELATED_ALTS", RISK_RULES.get("max_crypto_correlated_same_side", 3)))
+    max_crypto_same_side: int = int(RISK_RULES.get("MAX_CORRELATED_ALTS", RISK_RULES.get("max_crypto_correlated_same_side", 1)))
+    max_crypto_same_side_golden: int = int(
+        RISK_RULES.get("MAX_CORRELATED_ALTS_WITH_GOLDEN", max(max_crypto_same_side + 1, 2))
+    )
 
     cand_key = _extract_coin_key(candidate_coin)
     cand_side = str(candidate_side).strip().upper()
@@ -97,6 +100,7 @@ def can_open_new_position(
             }
 
     # ۵. سپر همبستگی (Correlation Shield) برای گروه کریپتو (BTC, ETH, SOL, XRP)
+    # حداکثر ۱ پوزیشن دارای ریسک فعال هم‌جهت برای ستاپ استاندارد؛ پوزیشن دوم فقط برای ستاپ طلایی (>= 80)
     if _is_crypto_asset(cand_key):
         same_side_crypto_active = [
             p
@@ -104,13 +108,17 @@ def can_open_new_position(
             if _is_crypto_asset(_extract_coin_key(p.get("coin") or p.get("symbol", "")))
             and str(p.get("side", "")).strip().upper() == cand_side
         ]
-        if len(same_side_crypto_active) >= max_crypto_same_side:
+        allowed_same_side_cap = (
+            max_crypto_same_side_golden if cand_score >= golden_threshold else max_crypto_same_side
+        )
+        if len(same_side_crypto_active) >= allowed_same_side_cap:
             return {
                 "allowed": False,
                 "reason": "CORRELATION_SHIELD_BLOCKED",
                 "details": (
                     f"Correlation Shield: Already {len(same_side_crypto_active)} active-risk {cand_side} "
-                    f"crypto positions open (Max {max_crypto_same_side}). Remaining slots reserved for Hedge or XAU."
+                    f"crypto position(s) open (Cap {allowed_same_side_cap} for score {cand_score:.1f}). "
+                    f"Wait for Risk-Free (TP1) or Golden Setup (>={golden_threshold:.0f}) or XAU."
                 ),
                 "slot_metrics": _build_slot_metrics(open_positions, max_pos),
             }

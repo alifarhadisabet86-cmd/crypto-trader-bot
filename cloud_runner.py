@@ -247,10 +247,13 @@ def run_institutional_cycle(
 
             if ev_type == "TP1_PARTIAL_AND_BREAKEVEN":
                 det = ev.get("details", {})
+                closed_pct = det.get("closed_pct", 30)
+                rem_pct = det.get("remaining_pct", 70)
+                locked_r = float(det.get("locked_r", 0.25))
                 msg = (
-                    f"🛡️ <b>تارگت اول (TP1) و ریسک‌فری فعال شد | {c_name} ({s_name})</b>\n"
-                    f"• ۵۰٪ حجم پوزیشن با سود خالص <code>+${det.get('net_partial_pnl_usdt', 0.0):.2f}</code> نقد شد.\n"
-                    f"• حد ضرر ۵۰٪ باقی‌مانده به نقطه ورود (<code>{format_price(det.get('new_stop_loss'), c_name)}</code>) منتقل گردید."
+                    f"🛡️ <b>تارگت اول (TP1) و قفل سود فعال شد | {c_name} ({s_name})</b>\n"
+                    f"• {closed_pct}٪ حجم پوزیشن با سود خالص <code>+${det.get('net_partial_pnl_usdt', 0.0):.2f}</code> نقد شد.\n"
+                    f"• حد ضرر {rem_pct}٪ باقی‌مانده روی <code>+{locked_r:.2f}R</code> (<code>{format_price(det.get('new_stop_loss'), c_name)}</code>) قفل گردید."
                 )
                 alerts_skill.send_message(msg, bot_config=bot_config)
 
@@ -278,12 +281,14 @@ def run_institutional_cycle(
                 )
                 alerts_skill.send_photo(pnl_card_path, caption=cap, bot_config=bot_config)
 
-    # ۷. ارزیابی رادار سایه و یادگیری ماشین بیزی
+    # ۷. ارزیابی رادار سایه، یادگیری ماشین بیزی و بازگشت تدریجی ضرایب در صورت بی‌معاملگی طولانی
     ml_skill.evaluate_active_shadows(shadow_portfolio, data_15m)
     if pos_update["closed_trades"]:
         strategy_memory = ml_skill.update_strategy_memory(
             strategy_memory, portfolio.get("closed_trades", [])
         )
+    else:
+        ml_skill.apply_time_decay(strategy_memory, portfolio.get("closed_trades", []), now_utc)
 
     # ۸. بررسی مدارشکن روزانه (۲٪) و هفتگی (۵٪)
     cb_info = risk_skill.check_circuit_breaker(portfolio, unrealized_pnl)
@@ -296,9 +301,10 @@ def run_institutional_cycle(
             "active_slots": len(portfolio.get("open_positions", [])),
         })
 
-    # ۹. حلقه اسکن، تحلیل و شکار روی ۵ دارایی واچ‌لیست
+    # ۹. حلقه اسکن، تحلیل و شکار روی ۵ دارایی واچ‌لیست (اولویت‌بندی بر اساس بالاترین امتیاز هم‌گرایی)
     regimes_snapshot: Dict[str, Any] = {}
     opened_positions_count = 0
+    passing_candidates: List[Dict[str, Any]] = []
 
     for coin in WATCHLIST.keys():
         df_15 = data_15m.get(coin)
@@ -351,6 +357,7 @@ def run_institutional_cycle(
             atr_15m=float(scan_res["atr_15m"]),
             scan_data=scan_res,
             regime_data=reg_res,
+            coin=coin,
         )
 
         if news_status.get("news_shield_active", False):
@@ -371,6 +378,28 @@ def run_institutional_cycle(
             )
             continue
 
+        passing_candidates.append({
+            "coin": coin,
+            "df_15": df_15,
+            "df_5": df_5,
+            "reg_res": reg_res,
+            "scan_res": scan_res,
+            "cand_side": cand_side,
+            "conf_preview": conf_preview,
+        })
+
+    # مرتب‌سازی کاندیدهای پذیرفته‌شده از بالاترین امتیاز هم‌گرایی تا بهترین ستاپ، تک‌اسلات کریپتو را بگیرد
+    passing_candidates.sort(key=lambda item: float(item["conf_preview"].get("final_score", 0.0)), reverse=True)
+
+    for cand in passing_candidates:
+        coin = cand["coin"]
+        df_15 = cand["df_15"]
+        df_5 = cand["df_5"]
+        reg_res = cand["reg_res"]
+        scan_res = cand["scan_res"]
+        cand_side = cand["cand_side"]
+        conf_preview = cand["conf_preview"]
+
         trig_res = entry_skill.evaluate_entry_trigger(
             df_5m=df_5,
             candidate_side=cand_side,
@@ -386,6 +415,7 @@ def run_institutional_cycle(
             atr_15m=float(scan_res["atr_15m"]),
             scan_data=scan_res,
             regime_data=reg_res,
+            coin=coin,
         )
         if not exit_plan["valid"]:
             continue
@@ -405,6 +435,7 @@ def run_institutional_cycle(
             )
             continue
 
+        coin_stats = strategy_memory.get("coin_stats", {}).get(coin)
         alloc_res = budget_skill.allocate_budget(
             portfolio=portfolio,
             coin=coin,
@@ -413,6 +444,7 @@ def run_institutional_cycle(
             exit_plan=exit_plan,
             bot_config=bot_config,
             unrealized_pnl_usdt=unrealized_pnl,
+            coin_stats=coin_stats,
         )
         if not alloc_res["approved"]:
             ml_skill.record_filtered_signal(

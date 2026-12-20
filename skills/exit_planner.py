@@ -22,11 +22,12 @@ class ExitPlannerSkill:
         self.sl_buffer_atr_mult: float = float(EXCHANGE_CONFIG.get("SL_BUFFER_ATR_MULT", 0.20))
         self.min_sl_atr_mult: float = float(EXCHANGE_CONFIG.get("SL_MIN_ATR_MULT", 0.85))
         self.max_sl_atr_mult: float = float(EXCHANGE_CONFIG.get("SL_MAX_ATR_MULT", 2.20))
-        self.min_sl_pct: float = float(EXCHANGE_CONFIG.get("MIN_SL_PCT", 0.0035))
+        self.min_sl_pct: float = float(EXCHANGE_CONFIG.get("MIN_SL_PCT", 0.0055))
+        self.min_sl_pct_gold: float = float(EXCHANGE_CONFIG.get("MIN_SL_PCT_GOLD", 0.0030))
         self.tp1_rr_ratio: float = float(EXCHANGE_CONFIG.get("TP1_R_MULTIPLE", 1.15))
-        self.tp1_close_pct: float = float(EXCHANGE_CONFIG.get("TP1_CLOSE_PCT", 0.0))
+        self.tp1_close_pct: float = float(EXCHANGE_CONFIG.get("TP1_CLOSE_PCT", 0.30))
         self.min_tp2_rr_ranging: float = float(EXCHANGE_CONFIG.get("MIN_RR_RANGING", 1.75))
-        self.min_tp2_rr_trending: float = float(EXCHANGE_CONFIG.get("MIN_RR_TRENDING", 2.30))
+        self.min_tp2_rr_trending: float = float(EXCHANGE_CONFIG.get("MIN_RR_TRENDING", 2.00))
 
     def plan_exit(
         self,
@@ -35,6 +36,7 @@ class ExitPlannerSkill:
         atr_15m: float,
         scan_data: Optional[Dict[str, Any]] = None,
         regime_data: Optional[Dict[str, Any]] = None,
+        coin: Optional[str] = None,
     ) -> Dict[str, Any]:
         """
         محاسبه نقاط دقیق stop_loss، tp1_breakeven و tp2_final به همراه نسبت‌های ریسک به ریوارد.
@@ -81,8 +83,12 @@ class ExitPlannerSkill:
             or 0.0
         )
 
-        # تضمین حداقل فاصله استاپ 0.35% برای جلوگیری از پوزیشن‌های غول‌پیکر و کارمزدخوار
-        min_sl_dist = max(self.min_sl_atr_mult * atr, entry * self.min_sl_pct)
+        # تضمین حداقل فاصله استاپ (0.55% برای کریپتو، 0.30% برای طلا) برای جلوگیری از پوزیشن‌های کارمزدخوار
+        coin_upper = str(coin or "").strip().upper()
+        effective_min_sl_pct = (
+            self.min_sl_pct_gold if coin_upper in ("XAU", "PAXG", "PAXG/USDT", "XAUUSD") else self.min_sl_pct
+        )
+        min_sl_dist = max(self.min_sl_atr_mult * atr, entry * effective_min_sl_pct)
         max_sl_dist = max(self.max_sl_atr_mult * atr, min_sl_dist * 1.35)
         buffer_dist = self.sl_buffer_atr_mult * atr
 

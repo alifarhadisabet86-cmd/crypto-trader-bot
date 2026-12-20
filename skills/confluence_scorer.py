@@ -59,7 +59,8 @@ class ConfluenceScorerSkill:
             )
         )
 
-        # ۵. اعمال ضرایب یادگیری ماشین
+        # ۵. اعمال ضرایب یادگیری ماشین (محدودشده در [0.95, 1.05] برای جلوگیری از قفل شدن سیگنال؛
+        # جریمه/پاداش اصلی حجم در RiskGuardianSkill از طریق coin_stats و coin_multiplier اعمال می‌شود)
         regime_name = str(regime_data.get("regime", "RANGING"))
 
         coin_mult = 1.0
@@ -71,7 +72,10 @@ class ConfluenceScorerSkill:
         coin_mult = float(np.clip(coin_mult, 0.80, 1.15))
         regime_mult = float(np.clip(regime_mult, 0.85, 1.12))
 
-        final_score = float(np.clip(raw_score * coin_mult * regime_mult, 0.0, 100.0))
+        score_coin_mult = float(np.clip(coin_mult, 0.95, 1.05))
+        score_regime_mult = float(np.clip(regime_mult, 0.95, 1.05))
+
+        final_score = float(np.clip(raw_score * score_coin_mult * score_regime_mult, 0.0, 100.0))
 
         breakdown = {
             "regime_alignment": round(regime_score, 2),

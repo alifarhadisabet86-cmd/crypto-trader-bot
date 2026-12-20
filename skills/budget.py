@@ -28,6 +28,7 @@ class BudgetAllocationSkill(RiskGuardianSkill):
         coin: Optional[str] = None,
         side: Optional[str] = None,
         unrealized_pnl_usdt: float = 0.0,
+        coin_stats: Optional[Dict[str, Any]] = None,
     ) -> Dict[str, Any]:
         """متد یکپارچه تخصیص بودجه و بررسی ریسک با پشتیبانی از پارامترهای V2 و V2.6."""
         target_coin = str(coin or candidate_coin or "BTC").upper()
@@ -52,4 +53,5 @@ class BudgetAllocationSkill(RiskGuardianSkill):
             bot_config=bot_config,
             unrealized_pnl_usdt=unrealized_pnl_usdt,
             coin_multiplier=coin_multiplier,
+            coin_stats=coin_stats,
         )

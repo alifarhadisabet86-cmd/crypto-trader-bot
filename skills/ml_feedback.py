@@ -199,3 +199,56 @@ class MLFeedbackSkill:
             regime_mults[reg] = round(float(np.clip(raw_r_mult, 0.85, 1.12)), 4)
 
         return strategy_memory
+
+    # ==========================================================================
+    # ۴. بازگشت تدریجی ضرایب به حالت خنثی در صورت بی‌معاملگی طولانی (Time Decay)
+    # ==========================================================================
+    def apply_time_decay(
+        self,
+        strategy_memory: Dict[str, Any],
+        closed_trades: List[Dict[str, Any]],
+        now_utc: datetime | None = None,
+        inactivity_days: int = 7,
+        decay_rate: float = 0.25,
+    ) -> bool:
+        """
+        اگر بیش از inactivity_days روز هیچ معامله‌ای بسته نشده باشد، روزی یک‌بار ضرایب
+        ارزها و رژیم‌ها را به اندازه decay_rate به سمت 1.0 برمی‌گرداند تا ربات در تله
+        بی‌سیگنالی قفل نشود.
+        """
+        if now_utc is None:
+            now_utc = datetime.now(timezone.utc)
+
+        today_str = now_utc.strftime("%Y-%m-%d")
+        if strategy_memory.get("last_decay_date") == today_str:
+            return False
+
+        last_closed_dt: datetime | None = None
+        for tr in reversed(closed_trades or []):
+            ts_str = str(tr.get("closed_at", "")).strip()
+            if not ts_str:
+                continue
+            try:
+                last_closed_dt = datetime.fromisoformat(ts_str.replace("Z", "+00:00")).astimezone(timezone.utc)
+                break
+            except Exception:
+                continue
+
+        if last_closed_dt is None:
+            return False
+
+        days_idle = (now_utc - last_closed_dt).total_seconds() / 86400.0
+        if days_idle < float(inactivity_days):
+            return False
+
+        rate = float(np.clip(decay_rate, 0.05, 0.80))
+        coin_mults = strategy_memory.setdefault("coin_multipliers", dict(DEFAULT_COIN_MULTIPLIERS))
+        for k, v in list(coin_mults.items()):
+            coin_mults[k] = round(float(v) + (1.0 - float(v)) * rate, 4)
+
+        regime_mults = strategy_memory.setdefault("regime_multipliers", dict(DEFAULT_REGIME_WEIGHTS))
+        for k, v in list(regime_mults.items()):
+            regime_mults[k] = round(float(v) + (1.0 - float(v)) * rate, 4)
+
+        strategy_memory["last_decay_date"] = today_str
+        return True
