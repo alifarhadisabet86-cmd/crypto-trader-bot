@@ -1,18 +1,5 @@
 [
   {
-    "id": "SHD-ETH-8D5C17",
-    "coin": "ETH",
-    "side": "LONG",
-    "entry_price": 1547.71,
-    "stop_loss": 1542.163,
-    "tp_price": 1566.007,
-    "filter_reason": "LOW_CONFLUENCE_SCORE",
-    "confluence_score": 47.1,
-    "status": "SAVED_FROM_LOSS",
-    "created_at": "2026-12-20T10:28:33Z",
-    "resolved_at": "2026-12-20T15:46:36Z"
-  },
-  {
     "id": "SHD-SOL-805B7D",
     "coin": "SOL",
     "side": "LONG",
@@ -2598,5 +2585,18 @@
     "status": "SAVED_FROM_LOSS",
     "created_at": "2026-12-21T08:11:17Z",
     "resolved_at": "2026-12-21T08:20:58Z"
+  },
+  {
+    "id": "SHD-XRP-0332CB",
+    "coin": "XRP",
+    "side": "LONG",
+    "entry_price": 0.76901,
+    "stop_loss": 0.76478,
+    "tp_price": 0.781655,
+    "filter_reason": "LOW_CONFLUENCE_SCORE",
+    "confluence_score": 35.02,
+    "status": "SAVED_FROM_LOSS",
+    "created_at": "2026-12-21T08:11:17Z",
+    "resolved_at": "2026-12-21T08:30:52Z"
   }
 ]
