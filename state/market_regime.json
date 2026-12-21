@@ -3,18 +3,18 @@
     "regime": "TRENDING_BEAR",
     "strategy": "SMC_TREND_CONTINUATION",
     "htf_bias": "NEUTRAL",
-    "adx": 25.82,
+    "adx": 25.91,
     "tradable": true,
-    "current_price": 45713.0,
+    "current_price": 45658.4,
     "candidate_side": "SHORT",
-    "confluence_score": 43.6,
+    "confluence_score": 49.94,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 46489.1,
-      "asian_low": 45442.6,
+      "asian_low": 45393.2,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+21) | مجاورت با FVG معتبر (+10)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+21) | حضور قیمت در ناحیه FVG دست‌نخورده (+18)"
   },
   "ETH": {
     "regime": "TRENDING_BEAR",
@@ -22,43 +22,43 @@
     "htf_bias": "NEUTRAL",
     "adx": 28.9,
     "tradable": true,
-    "current_price": 1509.45,
+    "current_price": 1508.04,
     "candidate_side": "SHORT",
-    "confluence_score": 56.46,
+    "confluence_score": 51.9,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 1541.69,
       "asian_low": 1493.24,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+22) | حضور قیمت در ناحیه FVG دست‌نخورده (+18) | تایید فشار اردربوک صرافی (+6)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+22) | حضور قیمت در ناحیه FVG دست‌نخورده (+18)"
   },
   "SOL": {
     "regime": "RANGING",
     "strategy": "LIQUIDITY_SWEEP_REVERSAL",
     "htf_bias": "BULLISH",
-    "adx": 23.28,
+    "adx": 23.07,
     "tradable": true,
-    "current_price": 59.31,
+    "current_price": 59.22,
     "candidate_side": "LONG",
-    "confluence_score": 46.4,
+    "confluence_score": 48.65,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 59.49,
       "asian_low": 58.4,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+9)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+13) | ناحیه ارزان‌فروشی Discount (+7)"
   },
   "XRP": {
     "regime": "TRENDING_BEAR",
     "strategy": "SMC_TREND_CONTINUATION",
     "htf_bias": "NEUTRAL",
-    "adx": 26.57,
+    "adx": 26.43,
     "tradable": true,
-    "current_price": 0.76884,
+    "current_price": 0.76836,
     "candidate_side": "SHORT",
-    "confluence_score": 51.4,
+    "confluence_score": 53.93,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 0.7795,
@@ -70,18 +70,18 @@
   "XAU": {
     "regime": "RANGING",
     "strategy": "LIQUIDITY_SWEEP_REVERSAL",
-    "htf_bias": "NEUTRAL",
-    "adx": 26.73,
+    "htf_bias": "BEARISH",
+    "adx": 26.77,
     "tradable": true,
-    "current_price": 3643.67,
+    "current_price": 3639.23,
     "candidate_side": "LONG",
-    "confluence_score": 54.28,
-    "zone": "EQUILIBRIUM",
+    "confluence_score": 52.99,
+    "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 3668.28,
       "asian_low": 3622.64,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حضور قیمت در ناحیه FVG دست‌نخورده (+18) | تایید فشار اردربوک صرافی (+7)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حضور قیمت در ناحیه FVG دست‌نخورده (+18) | ناحیه ارزان‌فروشی Discount (+7) | تایید فشار اردربوک صرافی (+6)"
   }
 }
