@@ -1,44 +1,5 @@
 [
   {
-    "id": "SHD-BTC-B3F91F",
-    "coin": "BTC",
-    "side": "LONG",
-    "entry_price": 60793.1,
-    "stop_loss": 60495.788571,
-    "tp_price": 61460.76,
-    "filter_reason": "LOW_CONFLUENCE_SCORE",
-    "confluence_score": 52.26,
-    "status": "SAVED_FROM_LOSS",
-    "created_at": "2026-12-01T19:10:54Z",
-    "resolved_at": "2026-12-01T23:45:00Z"
-  },
-  {
-    "id": "SHD-ETH-3D0360",
-    "coin": "ETH",
-    "side": "LONG",
-    "entry_price": 1692.06,
-    "stop_loss": 1681.962143,
-    "tp_price": 1724.379,
-    "filter_reason": "LOW_CONFLUENCE_SCORE",
-    "confluence_score": 54.45,
-    "status": "SAVED_FROM_LOSS",
-    "created_at": "2026-12-01T19:10:54Z",
-    "resolved_at": "2026-12-01T23:45:00Z"
-  },
-  {
-    "id": "SHD-SOL-5FB55A",
-    "coin": "SOL",
-    "side": "LONG",
-    "entry_price": 73.85,
-    "stop_loss": 73.143857,
-    "tp_price": 75.474129,
-    "filter_reason": "LOW_CONFLUENCE_SCORE",
-    "confluence_score": 53.49,
-    "status": "SAVED_FROM_LOSS",
-    "created_at": "2026-12-01T19:10:54Z",
-    "resolved_at": "2026-12-01T23:45:00Z"
-  },
-  {
     "id": "SHD-XRP-44DCF4",
     "coin": "XRP",
     "side": "LONG",
@@ -2598,5 +2559,44 @@
     "status": "SAVED_FROM_LOSS",
     "created_at": "2026-12-19T02:21:28Z",
     "resolved_at": "2026-12-20T23:51:01Z"
+  },
+  {
+    "id": "SHD-XAU-170904",
+    "coin": "XAU",
+    "side": "SHORT",
+    "entry_price": 3640.71,
+    "stop_loss": 3653.452485,
+    "tp_price": 3618.410651,
+    "filter_reason": "LOW_CONFLUENCE_SCORE",
+    "confluence_score": 41.12,
+    "status": "SAVED_FROM_LOSS",
+    "created_at": "2026-12-19T08:18:13Z",
+    "resolved_at": "2026-12-21T00:00:54Z"
+  },
+  {
+    "id": "SHD-XAU-347E43",
+    "coin": "XAU",
+    "side": "LONG",
+    "entry_price": 3631.04,
+    "stop_loss": 3618.33136,
+    "tp_price": 3653.28012,
+    "filter_reason": "LOW_CONFLUENCE_SCORE",
+    "confluence_score": 45.73,
+    "status": "MISSED_WINNER",
+    "created_at": "2026-12-20T04:50:24Z",
+    "resolved_at": "2026-12-21T00:00:54Z"
+  },
+  {
+    "id": "SHD-XAU-875300",
+    "coin": "XAU",
+    "side": "LONG",
+    "entry_price": 3630.73,
+    "stop_loss": 3618.022445,
+    "tp_price": 3652.968221,
+    "filter_reason": "LOW_CONFLUENCE_SCORE",
+    "confluence_score": 36.03,
+    "status": "MISSED_WINNER",
+    "created_at": "2026-12-20T19:38:04Z",
+    "resolved_at": "2026-12-21T00:00:54Z"
   }
 ]
