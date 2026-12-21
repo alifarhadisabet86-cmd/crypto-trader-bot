@@ -3,35 +3,35 @@
     "regime": "TRENDING_BEAR",
     "strategy": "SMC_TREND_CONTINUATION",
     "htf_bias": "NEUTRAL",
-    "adx": 25.75,
+    "adx": 25.7,
     "tradable": true,
-    "current_price": 45695.9,
+    "current_price": 45797.6,
     "candidate_side": "SHORT",
-    "confluence_score": 41.15,
+    "confluence_score": 47.51,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 46489.1,
       "asian_low": 45393.2,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+21) | مجاورت با FVG معتبر (+8)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+21) | مجاورت با FVG معتبر (+13)"
   },
   "ETH": {
     "regime": "TRENDING_BEAR",
     "strategy": "SMC_TREND_CONTINUATION",
     "htf_bias": "NEUTRAL",
-    "adx": 29.68,
+    "adx": 29.38,
     "tradable": true,
-    "current_price": 1511.01,
+    "current_price": 1516.41,
     "candidate_side": "LONG",
-    "confluence_score": 46.26,
+    "confluence_score": 29.23,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 1541.69,
       "asian_low": 1493.24,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "مجاورت با FVG معتبر (+16) | ناحیه ارزان‌فروشی Discount (+10) | تایید فشار اردربوک صرافی (+5) | واگرایی پول هوشمند SMT (+6)"
+    "xray_summary_fa": "مجاورت با FVG معتبر (+7) | ناحیه ارزان‌فروشی Discount (+6) | واگرایی پول هوشمند SMT (+6)"
   },
   "SOL": {
     "regime": "RANGING",
@@ -39,26 +39,26 @@
     "htf_bias": "BULLISH",
     "adx": 24.43,
     "tradable": true,
-    "current_price": 59.15,
+    "current_price": 59.24,
     "candidate_side": "LONG",
-    "confluence_score": 56.1,
+    "confluence_score": 56.05,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 59.49,
       "asian_low": 58.4,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+15) | ناحیه ارزان‌فروشی Discount (+8) | واگرایی پول هوشمند SMT (+6)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+11) | تایید فشار اردربوک صرافی (+7) | واگرایی پول هوشمند SMT (+6)"
   },
   "XRP": {
     "regime": "TRENDING_BEAR",
     "strategy": "SMC_TREND_CONTINUATION",
     "htf_bias": "NEUTRAL",
-    "adx": 27.52,
+    "adx": 27.51,
     "tradable": true,
-    "current_price": 0.76827,
+    "current_price": 0.76903,
     "candidate_side": "SHORT",
-    "confluence_score": 50.41,
+    "confluence_score": 51.02,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 0.7795,
@@ -68,20 +68,20 @@
     "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+22) | حضور قیمت در ناحیه FVG دست‌نخورده (+18)"
   },
   "XAU": {
-    "regime": "TRENDING_BEAR",
-    "strategy": "SMC_TREND_CONTINUATION",
+    "regime": "RANGING",
+    "strategy": "LIQUIDITY_SWEEP_REVERSAL",
     "htf_bias": "BEARISH",
     "adx": 26.43,
     "tradable": true,
-    "current_price": 3634.48,
-    "candidate_side": "SHORT",
-    "confluence_score": 45.5,
+    "current_price": 3637.6,
+    "candidate_side": "NONE",
+    "confluence_score": 27.58,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 3668.28,
       "asian_low": 3622.64,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+21) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+5) | تایید فشار اردربوک صرافی (+7)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6)"
   }
 }
