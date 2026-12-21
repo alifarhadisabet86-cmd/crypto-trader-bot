@@ -3,18 +3,18 @@
     "regime": "TRENDING_BEAR",
     "strategy": "SMC_TREND_CONTINUATION",
     "htf_bias": "NEUTRAL",
-    "adx": 29.1,
+    "adx": 29.29,
     "tradable": true,
-    "current_price": 45207.9,
+    "current_price": 45192.6,
     "candidate_side": "SHORT",
-    "confluence_score": 64.78,
+    "confluence_score": 59.61,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 46489.1,
       "asian_low": 45393.2,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+22) | مجاورت با FVG معتبر (+15) | سشن Killzone فعال (+7)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+22) | مجاورت با FVG معتبر (+14) | سشن Killzone فعال (+7)"
   },
   "ETH": {
     "regime": "TRENDING_BEAR",
@@ -22,16 +22,16 @@
     "htf_bias": "NEUTRAL",
     "adx": 32.98,
     "tradable": true,
-    "current_price": 1491.96,
+    "current_price": 1493.47,
     "candidate_side": "SHORT",
-    "confluence_score": 54.69,
+    "confluence_score": 56.83,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 1541.69,
       "asian_low": 1493.24,
-      "asian_sweep": "NONE"
+      "asian_sweep": "ASIAN_LOW_SWEEP_BULL"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+23) | مجاورت با FVG معتبر (+14) | سشن Killzone فعال (+7)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+23) | مجاورت با FVG معتبر (+16) | سشن Killzone فعال (+7)"
   },
   "SOL": {
     "regime": "TRENDING_BEAR",
@@ -39,33 +39,33 @@
     "htf_bias": "NEUTRAL",
     "adx": 29.01,
     "tradable": true,
-    "current_price": 57.9,
+    "current_price": 57.96,
     "candidate_side": "SHORT",
-    "confluence_score": 54.83,
+    "confluence_score": 56.52,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 59.49,
       "asian_low": 58.4,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+22) | مجاورت با FVG معتبر (+10) | سشن Killzone فعال (+7)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+22) | مجاورت با FVG معتبر (+12) | تایید فشار اردربوک صرافی (+5) | سشن Killzone فعال (+7)"
   },
   "XRP": {
     "regime": "TRENDING_BEAR",
     "strategy": "SMC_TREND_CONTINUATION",
     "htf_bias": "NEUTRAL",
-    "adx": 31.2,
+    "adx": 31.04,
     "tradable": true,
-    "current_price": 0.75893,
+    "current_price": 0.75924,
     "candidate_side": "SHORT",
-    "confluence_score": 48.92,
+    "confluence_score": 47.12,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 0.7795,
       "asian_low": 0.76402,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+22) | مجاورت با FVG معتبر (+10) | سشن Killzone فعال (+7)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+22) | مجاورت با FVG معتبر (+11) | سشن Killzone فعال (+7)"
   },
   "XAU": {
     "regime": "TRENDING_BEAR",
@@ -73,15 +73,15 @@
     "htf_bias": "BEARISH",
     "adx": 20.07,
     "tradable": true,
-    "current_price": 3625.09,
+    "current_price": 3623.21,
     "candidate_side": "LONG",
-    "confluence_score": 47.57,
+    "confluence_score": 49.17,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 3668.28,
       "asian_low": 3622.64,
       "asian_sweep": "ASIAN_LOW_SWEEP_BULL"
     },
-    "xray_summary_fa": "مجاورت با FVG معتبر (+12) | ناحیه ارزان‌فروشی Discount (+12) | شکار نقدینگی سشن آسیا (+11) | سشن Killzone فعال (+7)"
+    "xray_summary_fa": "مجاورت با FVG معتبر (+15) | ناحیه ارزان‌فروشی Discount (+12) | شکار نقدینگی سشن آسیا (+11) | سشن Killzone فعال (+7)"
   }
 }
