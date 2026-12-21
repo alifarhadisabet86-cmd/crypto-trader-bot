@@ -1,6 +1,6 @@
 {
   "coin_multipliers": {
-    "BTC": 1.1008,
+    "BTC": 1.0953,
     "ETH": 1.0,
     "SOL": 1.0,
     "XRP": 1.0,
@@ -8,15 +8,15 @@
   },
   "regime_multipliers": {
     "TRENDING_BULL": 1.0,
-    "TRENDING_BEAR": 1.0222,
+    "TRENDING_BEAR": 1.04,
     "RANGING": 1.0
   },
   "coin_stats": {
     "BTC": {
-      "trades": 1,
-      "wins": 1,
-      "posterior_wr": 0.5556,
-      "avg_r": 1.46
+      "trades": 2,
+      "wins": 2,
+      "posterior_wr": 0.6,
+      "avg_r": 0.905
     },
     "ETH": {
       "trades": 0,
@@ -43,5 +43,5 @@
       "avg_r": 0.0
     }
   },
-  "updated_at": "2026-12-21T21:01:04Z"
+  "updated_at": "2026-12-21T21:11:07Z"
 }
