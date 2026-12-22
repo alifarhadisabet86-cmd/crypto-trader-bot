@@ -1,44 +1,5 @@
 [
   {
-    "id": "SHD-SOL-581C1D",
-    "coin": "SOL",
-    "side": "SHORT",
-    "entry_price": 56.75,
-    "stop_loss": 57.443,
-    "tp_price": 55.364,
-    "filter_reason": "LOW_CONFLUENCE_SCORE",
-    "confluence_score": 43.04,
-    "status": "SAVED_FROM_LOSS",
-    "created_at": "2026-12-22T06:01:00Z",
-    "resolved_at": "2026-12-22T08:41:00Z"
-  },
-  {
-    "id": "SHD-BTC-A56CA6",
-    "coin": "BTC",
-    "side": "SHORT",
-    "entry_price": 44837.4,
-    "stop_loss": 45338.842856,
-    "tp_price": 43834.514288,
-    "filter_reason": "LOW_CONFLUENCE_SCORE",
-    "confluence_score": 51.75,
-    "status": "SAVED_FROM_LOSS",
-    "created_at": "2026-12-22T06:10:54Z",
-    "resolved_at": "2026-12-22T08:41:00Z"
-  },
-  {
-    "id": "SHD-XRP-F3BC05",
-    "coin": "XRP",
-    "side": "SHORT",
-    "entry_price": 0.74295,
-    "stop_loss": 0.747036,
-    "tp_price": 0.734778,
-    "filter_reason": "LOW_CONFLUENCE_SCORE",
-    "confluence_score": 56.49,
-    "status": "SAVED_FROM_LOSS",
-    "created_at": "2026-12-22T06:10:54Z",
-    "resolved_at": "2026-12-22T08:41:00Z"
-  },
-  {
     "id": "SHD-BTC-A1C90B",
     "coin": "BTC",
     "side": "SHORT",
@@ -2598,5 +2559,44 @@
     "status": "SAVED_FROM_LOSS",
     "created_at": "2026-12-22T18:21:05Z",
     "resolved_at": "2026-12-22T18:41:06Z"
+  },
+  {
+    "id": "SHD-ETH-41B6FC",
+    "coin": "ETH",
+    "side": "SHORT",
+    "entry_price": 1465.61,
+    "stop_loss": 1473.670855,
+    "tp_price": 1449.2415,
+    "filter_reason": "LOW_CONFLUENCE_SCORE",
+    "confluence_score": 67.86,
+    "status": "SAVED_FROM_LOSS",
+    "created_at": "2026-12-22T17:20:56Z",
+    "resolved_at": "2026-12-22T18:51:02Z"
+  },
+  {
+    "id": "SHD-ETH-1E5B15",
+    "coin": "ETH",
+    "side": "SHORT",
+    "entry_price": 1466.51,
+    "stop_loss": 1474.575805,
+    "tp_price": 1449.2865,
+    "filter_reason": "LOW_CONFLUENCE_SCORE",
+    "confluence_score": 65.75,
+    "status": "SAVED_FROM_LOSS",
+    "created_at": "2026-12-22T17:51:03Z",
+    "resolved_at": "2026-12-22T18:51:02Z"
+  },
+  {
+    "id": "SHD-XRP-F8F234",
+    "coin": "XRP",
+    "side": "SHORT",
+    "entry_price": 0.73881,
+    "stop_loss": 0.742873,
+    "tp_price": 0.730684,
+    "filter_reason": "LOW_CONFLUENCE_SCORE",
+    "confluence_score": 64.74,
+    "status": "SAVED_FROM_LOSS",
+    "created_at": "2026-12-22T17:51:03Z",
+    "resolved_at": "2026-12-22T18:51:02Z"
   }
 ]
