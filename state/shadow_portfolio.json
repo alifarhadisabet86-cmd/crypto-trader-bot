@@ -1127,6 +1127,42 @@
       "confluence_score": 69.99,
       "status": "ACTIVE",
       "created_at": "2026-12-22T01:10:51Z"
+    },
+    {
+      "id": "SHD-BTC-1A2A08",
+      "coin": "BTC",
+      "side": "LONG",
+      "entry_price": 44960.5,
+      "stop_loss": 44713.21725,
+      "tp_price": 45455.0655,
+      "filter_reason": "LOW_CONFLUENCE_SCORE",
+      "confluence_score": 30.7,
+      "status": "ACTIVE",
+      "created_at": "2026-12-22T01:20:58Z"
+    },
+    {
+      "id": "SHD-XAU-626B9B",
+      "coin": "XAU",
+      "side": "SHORT",
+      "entry_price": 3586.97,
+      "stop_loss": 3597.817,
+      "tp_price": 3565.276,
+      "filter_reason": "LOW_CONFLUENCE_SCORE",
+      "confluence_score": 56.16,
+      "status": "ACTIVE",
+      "created_at": "2026-12-22T01:20:58Z"
+    },
+    {
+      "id": "SHD-ETH-4DBC32",
+      "coin": "ETH",
+      "side": "SHORT",
+      "entry_price": 1481.768857,
+      "stop_loss": 1489.918586,
+      "tp_price": 1456.718443,
+      "filter_reason": "RISK_GUARDIAN_BLOCKED",
+      "confluence_score": 70.17,
+      "status": "ACTIVE",
+      "created_at": "2026-12-22T01:20:58Z"
     }
   ],
   "resolved_shadows": [
@@ -3732,7 +3768,7 @@
     }
   ],
   "stats": {
-    "total_filtered": 16129,
+    "total_filtered": 16132,
     "saved_from_loss": 10076,
     "missed_winners": 3554,
     "shield_accuracy": 73.93,
@@ -3740,11 +3776,11 @@
   },
   "last_updated": "2026-11-01T18:21:42Z",
   "filter_breakdown": {
-    "LOW_CONFLUENCE_SCORE": 15897,
+    "LOW_CONFLUENCE_SCORE": 15899,
     "TIMEMACHINE_REJECTED": 0,
-    "RISK_GUARDIAN_BLOCKED": 39,
+    "RISK_GUARDIAN_BLOCKED": 40,
     "SPREAD_GUARD_5PCT_BLOCKED": 0,
     "ECONOMIC_NEWS_BLOCKED": 185
   },
-  "updated_at": "2026-12-22T01:10:58Z"
+  "updated_at": "2026-12-22T01:20:58Z"
 }
