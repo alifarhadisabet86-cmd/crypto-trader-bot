@@ -1,1 +1,33 @@
-[]
+[
+  {
+    "id": "POS-BTC-6BB0E0",
+    "coin": "BTC",
+    "side": "SHORT",
+    "order_type": "LIMIT",
+    "trigger_type": "5M_PINBAR",
+    "regime": "RANGING",
+    "confluence_score": 75.22,
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | حضور قیمت در ناحیه FVG دست‌نخورده (+18) | ناحیه گران‌فروشی Premium (+9) | حجم تراکنش بالاتر از میانگین (+6) | تایید فشار اردربوک صرافی (+7) | سشن Killzone فعال (+7)",
+    "slot_type": "STANDARD_SLOT",
+    "entry_price": 45512.501429,
+    "current_price": 45512.501429,
+    "stop_loss": 45762.820187,
+    "initial_stop_loss": 45762.820187,
+    "stop_distance": 250.318758,
+    "tp1_breakeven": 45224.634857,
+    "tp2_final": 44645.625071,
+    "initial_qty": 0.013088,
+    "remaining_qty": 0.013088,
+    "initial_notional_usdt": 595.68,
+    "remaining_notional_usdt": 595.68,
+    "margin_used_usdt": 119.14,
+    "initial_risk_usdt": 3.75,
+    "tp1_hit": false,
+    "is_risk_free": false,
+    "trailing_active": false,
+    "realized_pnl_usdt": -0.1191,
+    "unrealized_pnl_usdt": 0.0,
+    "fees_paid_usdt": 0.1191,
+    "opened_at": "2026-12-22T08:41:00Z"
+  }
+]
