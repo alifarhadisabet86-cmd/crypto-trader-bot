@@ -1,44 +1,5 @@
 [
   {
-    "id": "SHD-SOL-DAA05D",
-    "coin": "SOL",
-    "side": "SHORT",
-    "entry_price": 57.31,
-    "stop_loss": 57.625205,
-    "tp_price": 56.67959,
-    "filter_reason": "LOW_CONFLUENCE_SCORE",
-    "confluence_score": 66.71,
-    "status": "SAVED_FROM_LOSS",
-    "created_at": "2026-12-21T18:41:06Z",
-    "resolved_at": "2026-12-21T22:01:06Z"
-  },
-  {
-    "id": "SHD-SOL-C95FA2",
-    "coin": "SOL",
-    "side": "SHORT",
-    "entry_price": 57.34,
-    "stop_loss": 57.65537,
-    "tp_price": 56.70926,
-    "filter_reason": "LOW_CONFLUENCE_SCORE",
-    "confluence_score": 64.4,
-    "status": "SAVED_FROM_LOSS",
-    "created_at": "2026-12-21T18:51:04Z",
-    "resolved_at": "2026-12-21T22:01:06Z"
-  },
-  {
-    "id": "SHD-SOL-47B366",
-    "coin": "SOL",
-    "side": "SHORT",
-    "entry_price": 57.28,
-    "stop_loss": 57.59504,
-    "tp_price": 56.64992,
-    "filter_reason": "LOW_CONFLUENCE_SCORE",
-    "confluence_score": 59.29,
-    "status": "SAVED_FROM_LOSS",
-    "created_at": "2026-12-21T19:21:07Z",
-    "resolved_at": "2026-12-21T22:01:06Z"
-  },
-  {
     "id": "SHD-SOL-05385F",
     "coin": "SOL",
     "side": "SHORT",
@@ -2598,5 +2559,44 @@
     "status": "MISSED_WINNER",
     "created_at": "2026-12-22T02:31:00Z",
     "resolved_at": "2026-12-22T06:01:00Z"
+  },
+  {
+    "id": "SHD-BTC-86EECB",
+    "coin": "BTC",
+    "side": "SHORT",
+    "entry_price": 45777.7,
+    "stop_loss": 46029.47735,
+    "tp_price": 44720.23513,
+    "filter_reason": "LOW_CONFLUENCE_SCORE",
+    "confluence_score": 51.56,
+    "status": "MISSED_WINNER",
+    "created_at": "2026-12-22T03:50:58Z",
+    "resolved_at": "2026-12-22T06:10:54Z"
+  },
+  {
+    "id": "SHD-BTC-C56FA9",
+    "coin": "BTC",
+    "side": "SHORT",
+    "entry_price": 45797.8,
+    "stop_loss": 46049.6879,
+    "tp_price": 44739.87082,
+    "filter_reason": "LOW_CONFLUENCE_SCORE",
+    "confluence_score": 57.86,
+    "status": "MISSED_WINNER",
+    "created_at": "2026-12-22T04:10:54Z",
+    "resolved_at": "2026-12-22T06:10:54Z"
+  },
+  {
+    "id": "SHD-BTC-E58CE8",
+    "coin": "BTC",
+    "side": "SHORT",
+    "entry_price": 45677.5,
+    "stop_loss": 45928.72625,
+    "tp_price": 44622.34975,
+    "filter_reason": "LOW_CONFLUENCE_SCORE",
+    "confluence_score": 59.43,
+    "status": "MISSED_WINNER",
+    "created_at": "2026-12-22T04:51:03Z",
+    "resolved_at": "2026-12-22T06:10:54Z"
   }
 ]
