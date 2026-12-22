@@ -1,18 +1,5 @@
 [
   {
-    "id": "SHD-BTC-DC87DF",
-    "coin": "BTC",
-    "side": "SHORT",
-    "entry_price": 45145.1,
-    "stop_loss": 45393.39805,
-    "tp_price": 44554.105,
-    "filter_reason": "LOW_CONFLUENCE_SCORE",
-    "confluence_score": 55.74,
-    "status": "SAVED_FROM_LOSS",
-    "created_at": "2026-12-21T22:50:59Z",
-    "resolved_at": "2026-12-22T02:41:19Z"
-  },
-  {
     "id": "SHD-XRP-80984B",
     "coin": "XRP",
     "side": "SHORT",
@@ -2598,5 +2585,18 @@
     "status": "SAVED_FROM_LOSS",
     "created_at": "2026-12-22T10:31:06Z",
     "resolved_at": "2026-12-22T10:50:59Z"
+  },
+  {
+    "id": "SHD-ETH-B4E75B",
+    "coin": "ETH",
+    "side": "LONG",
+    "entry_price": 1474.33,
+    "stop_loss": 1466.221185,
+    "tp_price": 1508.387023,
+    "filter_reason": "LOW_CONFLUENCE_SCORE",
+    "confluence_score": 47.4,
+    "status": "SAVED_FROM_LOSS",
+    "created_at": "2026-12-22T11:50:56Z",
+    "resolved_at": "2026-12-22T12:41:06Z"
   }
 ]
