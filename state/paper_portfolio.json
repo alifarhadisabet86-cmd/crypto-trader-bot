@@ -3,48 +3,16 @@
   "paper_gate_target": 50,
   "paper_gate_unlocked": false,
   "initial_balance_usdt": 1000.0,
-  "balance_usdt": 1006.6413,
+  "balance_usdt": 1000.7371,
   "daily_start_balance_usdt": 1006.7811,
-  "daily_pnl_usdt": -0.1398,
+  "daily_pnl_usdt": -6.044,
   "daily_circuit_breaker": false,
   "last_reset_date": "2026-12-22",
   "weekly_start_balance_usdt": 1000.0,
-  "weekly_pnl_usdt": 6.6413,
+  "weekly_pnl_usdt": 0.7371,
   "weekly_circuit_breaker": false,
   "last_reset_week": "2026-W52",
-  "open_positions": [
-    {
-      "id": "POS-SOL-72DEB4",
-      "coin": "SOL",
-      "side": "SHORT",
-      "order_type": "LIMIT",
-      "trigger_type": "5M_MICRO_CHOCH",
-      "regime": "TRENDING_BEAR",
-      "confluence_score": 75.9,
-      "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+24) | مجاورت با FVG معتبر (+12) | ناحیه گران‌فروشی Premium (+7) | شکار نقدینگی و استاپ‌هانت ۱۵m (+12) | تایید فشار اردربوک صرافی (+7) | واگرایی پول هوشمند SMT (+6)",
-      "slot_type": "STANDARD_SLOT",
-      "entry_price": 57.720786,
-      "current_price": 57.81,
-      "stop_loss": 58.173357,
-      "initial_stop_loss": 58.173357,
-      "stop_distance": 0.452571,
-      "tp1_breakeven": 57.200329,
-      "tp2_final": 56.760539,
-      "initial_qty": 12.11171,
-      "remaining_qty": 12.11171,
-      "initial_notional_usdt": 699.1,
-      "remaining_notional_usdt": 699.1,
-      "margin_used_usdt": 139.82,
-      "initial_risk_usdt": 6.04,
-      "tp1_hit": false,
-      "is_risk_free": false,
-      "trailing_active": false,
-      "realized_pnl_usdt": -0.1398,
-      "unrealized_pnl_usdt": -1.08,
-      "fees_paid_usdt": 0.1398,
-      "opened_at": "2026-12-22T01:01:05Z"
-    }
-  ],
+  "open_positions": [],
   "closed_trades": [
     {
       "id": "POS-BTC-878766",
@@ -81,6 +49,24 @@
       "outcome": "WIN",
       "opened_at": "2026-12-21T18:11:08Z",
       "closed_at": "2026-12-21T21:11:06Z"
+    },
+    {
+      "id": "POS-SOL-72DEB4",
+      "coin": "SOL",
+      "side": "SHORT",
+      "regime": "TRENDING_BEAR",
+      "confluence_score": 75.9,
+      "entry_price": 57.720786,
+      "exit_price": 58.173357,
+      "exit_reason": "STOP_LOSS",
+      "tp1_hit": false,
+      "trailing_active": false,
+      "net_pnl_usdt": -6.04,
+      "r_multiple": -1.0,
+      "fees_paid_usdt": 0.5625,
+      "outcome": "LOSS",
+      "opened_at": "2026-12-22T01:01:05Z",
+      "closed_at": "2026-12-22T02:41:19Z"
     }
   ],
   "equity_curve": [
@@ -98,18 +84,23 @@
       "timestamp": "2026-12-21T21:11:06Z",
       "equity": 1006.78,
       "event": "BTC_BREAKEVEN_STOP"
+    },
+    {
+      "timestamp": "2026-12-22T02:41:19Z",
+      "equity": 1000.74,
+      "event": "SOL_STOP_LOSS"
     }
   ],
   "stats": {
-    "total_trades": 2,
+    "total_trades": 3,
     "wins": 2,
-    "losses": 0,
-    "win_rate_pct": 100.0,
-    "consecutive_wins": 2,
-    "consecutive_losses": 0,
+    "losses": 1,
+    "win_rate_pct": 66.67,
+    "consecutive_wins": 0,
+    "consecutive_losses": 1,
     "peak_equity_usdt": 1010.04,
-    "max_drawdown_pct": 0.44,
-    "total_fees_paid_usdt": 0.7831
+    "max_drawdown_pct": 0.92,
+    "total_fees_paid_usdt": 1.2058
   },
-  "updated_at": "2026-12-22T02:31:01Z"
+  "updated_at": "2026-12-22T02:41:19Z"
 }
