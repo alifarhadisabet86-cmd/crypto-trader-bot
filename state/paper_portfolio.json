@@ -3,47 +3,16 @@
   "paper_gate_target": 50,
   "paper_gate_unlocked": false,
   "initial_balance_usdt": 1000.0,
-  "balance_usdt": 1001.6299,
+  "balance_usdt": 1001.9534,
   "daily_start_balance_usdt": 1006.7811,
-  "daily_pnl_usdt": -5.1512,
+  "daily_pnl_usdt": -4.8277,
   "daily_circuit_breaker": false,
   "last_reset_date": "2026-12-22",
   "weekly_start_balance_usdt": 1000.0,
-  "weekly_pnl_usdt": 1.6299,
+  "weekly_pnl_usdt": 1.9534,
   "weekly_circuit_breaker": false,
   "last_reset_week": "2026-W52",
   "open_positions": [
-    {
-      "id": "POS-BTC-6BB0E0",
-      "coin": "BTC",
-      "side": "SHORT",
-      "order_type": "LIMIT",
-      "trigger_type": "5M_PINBAR",
-      "regime": "RANGING",
-      "confluence_score": 75.22,
-      "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | حضور قیمت در ناحیه FVG دست‌نخورده (+18) | ناحیه گران‌فروشی Premium (+9) | حجم تراکنش بالاتر از میانگین (+6) | تایید فشار اردربوک صرافی (+7) | سشن Killzone فعال (+7)",
-      "slot_type": "STANDARD_SLOT",
-      "entry_price": 45512.501429,
-      "current_price": 45415.8,
-      "stop_loss": 45449.92174,
-      "initial_stop_loss": 45762.820187,
-      "stop_distance": 250.318758,
-      "tp1_breakeven": 45224.634857,
-      "tp2_final": 44645.625071,
-      "initial_qty": 0.013088,
-      "remaining_qty": 0.009162,
-      "initial_notional_usdt": 595.68,
-      "remaining_notional_usdt": 416.97,
-      "margin_used_usdt": 83.4,
-      "initial_risk_usdt": 3.75,
-      "tp1_hit": true,
-      "is_risk_free": true,
-      "trailing_active": false,
-      "realized_pnl_usdt": 0.9757,
-      "unrealized_pnl_usdt": 0.89,
-      "fees_paid_usdt": 0.1546,
-      "opened_at": "2026-12-22T08:41:00Z"
-    },
     {
       "id": "POS-XRP-44F8BB",
       "coin": "XRP",
@@ -55,7 +24,7 @@
       "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+23) | حمایت ساختار ۴ ساعته (+6) | حضور قیمت در ناحیه FVG دست‌نخورده (+18) | تایید فشار اردربوک صرافی (+7) | سشن Killzone فعال (+7)",
       "slot_type": "STANDARD_SLOT",
       "entry_price": 0.748317,
-      "current_price": 0.74944,
+      "current_price": 0.75281,
       "stop_loss": 0.754501,
       "initial_stop_loss": 0.754501,
       "stop_distance": 0.006184,
@@ -71,7 +40,7 @@
       "is_risk_free": false,
       "trailing_active": false,
       "realized_pnl_usdt": -0.0829,
-      "unrealized_pnl_usdt": -0.62,
+      "unrealized_pnl_usdt": -2.49,
       "fees_paid_usdt": 0.0829,
       "opened_at": "2026-12-22T09:40:58Z"
     }
@@ -130,6 +99,24 @@
       "outcome": "LOSS",
       "opened_at": "2026-12-22T01:01:05Z",
       "closed_at": "2026-12-22T02:41:19Z"
+    },
+    {
+      "id": "POS-BTC-6BB0E0",
+      "coin": "BTC",
+      "side": "SHORT",
+      "regime": "RANGING",
+      "confluence_score": 75.22,
+      "entry_price": 45512.501429,
+      "exit_price": 45449.92174,
+      "exit_reason": "BREAKEVEN_STOP",
+      "tp1_hit": true,
+      "trailing_active": false,
+      "net_pnl_usdt": 1.3,
+      "r_multiple": 0.35,
+      "fees_paid_usdt": 0.4044,
+      "outcome": "WIN",
+      "opened_at": "2026-12-22T08:41:00Z",
+      "closed_at": "2026-12-22T10:41:00Z"
     }
   ],
   "equity_curve": [
@@ -152,18 +139,23 @@
       "timestamp": "2026-12-22T02:41:19Z",
       "equity": 1000.74,
       "event": "SOL_STOP_LOSS"
+    },
+    {
+      "timestamp": "2026-12-22T10:41:00Z",
+      "equity": 1001.95,
+      "event": "BTC_BREAKEVEN_STOP"
     }
   ],
   "stats": {
-    "total_trades": 3,
-    "wins": 2,
+    "total_trades": 4,
+    "wins": 3,
     "losses": 1,
-    "win_rate_pct": 66.67,
-    "consecutive_wins": 0,
-    "consecutive_losses": 1,
+    "win_rate_pct": 75.0,
+    "consecutive_wins": 1,
+    "consecutive_losses": 0,
     "peak_equity_usdt": 1010.04,
-    "max_drawdown_pct": 1.0,
-    "total_fees_paid_usdt": 1.4433
+    "max_drawdown_pct": 1.05,
+    "total_fees_paid_usdt": 1.6931
   },
-  "updated_at": "2026-12-22T10:31:07Z"
+  "updated_at": "2026-12-22T10:41:02Z"
 }
