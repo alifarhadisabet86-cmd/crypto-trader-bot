@@ -3,48 +3,16 @@
   "paper_gate_target": 50,
   "paper_gate_unlocked": false,
   "initial_balance_usdt": 1000.0,
-  "balance_usdt": 1003.2851,
+  "balance_usdt": 998.7669,
   "daily_start_balance_usdt": 1006.7811,
-  "daily_pnl_usdt": -3.496,
+  "daily_pnl_usdt": -8.0142,
   "daily_circuit_breaker": false,
   "last_reset_date": "2026-12-22",
   "weekly_start_balance_usdt": 1000.0,
-  "weekly_pnl_usdt": 3.2851,
+  "weekly_pnl_usdt": -1.2331,
   "weekly_circuit_breaker": false,
   "last_reset_week": "2026-W52",
-  "open_positions": [
-    {
-      "id": "POS-XAU-E13BBF",
-      "coin": "XAU",
-      "side": "SHORT",
-      "order_type": "LIMIT",
-      "trigger_type": "LIMIT_SNIPER_FVG",
-      "regime": "TRENDING_BEAR",
-      "confluence_score": 78.7,
-      "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+23) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+16) | حجم تراکنش بالاتر از میانگین (+7) | تایید فشار اردربوک صرافی (+7) | سشن Killzone فعال (+7) | واگرایی پول هوشمند SMT (+6)",
-      "slot_type": "STANDARD_SLOT",
-      "entry_price": 3574.031571,
-      "current_price": 3584.47,
-      "stop_loss": 3584.753666,
-      "initial_stop_loss": 3584.753666,
-      "stop_distance": 10.722095,
-      "tp1_breakeven": 3561.701162,
-      "tp2_final": 3552.587381,
-      "initial_qty": 0.350982,
-      "remaining_qty": 0.350982,
-      "initial_notional_usdt": 1254.42,
-      "remaining_notional_usdt": 1254.42,
-      "margin_used_usdt": 250.88,
-      "initial_risk_usdt": 4.77,
-      "tp1_hit": false,
-      "is_risk_free": false,
-      "trailing_active": false,
-      "realized_pnl_usdt": -0.2509,
-      "unrealized_pnl_usdt": -3.66,
-      "fees_paid_usdt": 0.2509,
-      "opened_at": "2026-12-22T18:21:05Z"
-    }
-  ],
+  "open_positions": [],
   "closed_trades": [
     {
       "id": "POS-BTC-878766",
@@ -135,6 +103,24 @@
       "outcome": "WIN",
       "opened_at": "2026-12-22T09:40:58Z",
       "closed_at": "2026-12-22T15:51:10Z"
+    },
+    {
+      "id": "POS-XAU-E13BBF",
+      "coin": "XAU",
+      "side": "SHORT",
+      "regime": "TRENDING_BEAR",
+      "confluence_score": 78.7,
+      "entry_price": 3574.031571,
+      "exit_price": 3584.753666,
+      "exit_reason": "STOP_LOSS",
+      "tp1_hit": false,
+      "trailing_active": false,
+      "net_pnl_usdt": -4.77,
+      "r_multiple": -1.0,
+      "fees_paid_usdt": 1.0058,
+      "outcome": "LOSS",
+      "opened_at": "2026-12-22T18:21:05Z",
+      "closed_at": "2026-12-22T21:01:18Z"
     }
   ],
   "equity_curve": [
@@ -167,18 +153,23 @@
       "timestamp": "2026-12-22T15:51:10Z",
       "equity": 1003.54,
       "event": "XRP_BREAKEVEN_STOP"
+    },
+    {
+      "timestamp": "2026-12-22T21:01:18Z",
+      "equity": 998.77,
+      "event": "XAU_STOP_LOSS"
     }
   ],
   "stats": {
-    "total_trades": 5,
+    "total_trades": 6,
     "wins": 4,
-    "losses": 1,
-    "win_rate_pct": 80.0,
-    "consecutive_wins": 2,
-    "consecutive_losses": 0,
+    "losses": 2,
+    "win_rate_pct": 66.67,
+    "consecutive_wins": 0,
+    "consecutive_losses": 1,
     "peak_equity_usdt": 1010.04,
-    "max_drawdown_pct": 1.05,
-    "total_fees_paid_usdt": 2.1423
+    "max_drawdown_pct": 1.12,
+    "total_fees_paid_usdt": 2.8972
   },
-  "updated_at": "2026-12-22T20:51:01Z"
+  "updated_at": "2026-12-22T21:01:20Z"
 }
