@@ -5,16 +5,16 @@
     "htf_bias": "BEARISH",
     "adx": 27.2,
     "tradable": true,
-    "current_price": 45298.0,
-    "candidate_side": "LONG",
-    "confluence_score": 47.62,
-    "zone": "EQUILIBRIUM",
+    "current_price": 45321.5,
+    "candidate_side": "SHORT",
+    "confluence_score": 58.37,
+    "zone": "PREMIUM",
     "asian_range": {
       "asian_high": 45880.7,
       "asian_low": 44728.0,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | مجاورت با FVG معتبر (+16) | سشن Killzone فعال (+7)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+16) | سشن Killzone فعال (+7)"
   },
   "ETH": {
     "regime": "TRENDING_BEAR",
@@ -22,16 +22,16 @@
     "htf_bias": "NEUTRAL",
     "adx": 35.33,
     "tradable": true,
-    "current_price": 1466.91,
+    "current_price": 1466.3,
     "candidate_side": "SHORT",
-    "confluence_score": 63.43,
+    "confluence_score": 57.32,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 1513.22,
       "asian_low": 1455.9,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+23) | مجاورت با FVG معتبر (+16) | تایید فشار اردربوک صرافی (+7) | سشن Killzone فعال (+7)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+23) | مجاورت با FVG معتبر (+16) | سشن Killzone فعال (+7)"
   },
   "SOL": {
     "regime": "TRENDING_BEAR",
@@ -39,10 +39,10 @@
     "htf_bias": "NEUTRAL",
     "adx": 31.77,
     "tradable": true,
-    "current_price": 57.28,
+    "current_price": 57.35,
     "candidate_side": "SHORT",
-    "confluence_score": 62.25,
-    "zone": "DISCOUNT",
+    "confluence_score": 64.82,
+    "zone": "EQUILIBRIUM",
     "asian_range": {
       "asian_high": 58.32,
       "asian_low": 56.49,
@@ -56,10 +56,10 @@
     "htf_bias": "BEARISH",
     "adx": 32.0,
     "tradable": true,
-    "current_price": 0.748,
+    "current_price": 0.7485,
     "candidate_side": "SHORT",
-    "confluence_score": 69.09,
-    "zone": "DISCOUNT",
+    "confluence_score": 69.73,
+    "zone": "EQUILIBRIUM",
     "asian_range": {
       "asian_high": 0.76115,
       "asian_low": 0.74009,
@@ -71,11 +71,11 @@
     "regime": "TRENDING_BEAR",
     "strategy": "SMC_TREND_CONTINUATION",
     "htf_bias": "BEARISH",
-    "adx": 42.2,
+    "adx": 42.23,
     "tradable": true,
-    "current_price": 3565.05,
+    "current_price": 3564.76,
     "candidate_side": "SHORT",
-    "confluence_score": 67.4,
+    "confluence_score": 70.66,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 3610.54,
