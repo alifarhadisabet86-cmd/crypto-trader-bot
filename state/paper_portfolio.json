@@ -3,16 +3,48 @@
   "paper_gate_target": 50,
   "paper_gate_unlocked": false,
   "initial_balance_usdt": 1000.0,
-  "balance_usdt": 1000.0624,
+  "balance_usdt": 999.9433,
   "daily_start_balance_usdt": 998.7669,
-  "daily_pnl_usdt": 1.2955,
+  "daily_pnl_usdt": 1.1764,
   "daily_circuit_breaker": false,
   "last_reset_date": "2026-12-23",
   "weekly_start_balance_usdt": 1000.0,
-  "weekly_pnl_usdt": 0.0624,
+  "weekly_pnl_usdt": -0.0567,
   "weekly_circuit_breaker": false,
   "last_reset_week": "2026-W52",
-  "open_positions": [],
+  "open_positions": [
+    {
+      "id": "POS-ETH-DEDF2B",
+      "coin": "ETH",
+      "side": "LONG",
+      "order_type": "LIMIT",
+      "trigger_type": "5M_MICRO_CHOCH",
+      "regime": "RANGING",
+      "confluence_score": 68.9,
+      "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | حضور قیمت در ناحیه FVG دست‌نخورده (+18) | شکار نقدینگی سشن آسیا (+11) | تایید فشار اردربوک صرافی (+7) | واگرایی پول هوشمند SMT (+6)",
+      "slot_type": "STANDARD_SLOT",
+      "entry_price": 1519.316,
+      "current_price": 1519.316,
+      "stop_loss": 1510.959762,
+      "initial_stop_loss": 1510.959762,
+      "stop_distance": 8.356238,
+      "tp1_breakeven": 1528.925674,
+      "tp2_final": 1533.939417,
+      "initial_qty": 0.391805,
+      "remaining_qty": 0.391805,
+      "initial_notional_usdt": 595.28,
+      "remaining_notional_usdt": 595.28,
+      "margin_used_usdt": 119.06,
+      "initial_risk_usdt": 3.75,
+      "tp1_hit": false,
+      "is_risk_free": false,
+      "trailing_active": false,
+      "realized_pnl_usdt": -0.1191,
+      "unrealized_pnl_usdt": 0.0,
+      "fees_paid_usdt": 0.1191,
+      "opened_at": "2026-12-23T23:11:04Z"
+    }
+  ],
   "closed_trades": [
     {
       "id": "POS-BTC-878766",
@@ -192,7 +224,7 @@
     "consecutive_losses": 0,
     "peak_equity_usdt": 1010.04,
     "max_drawdown_pct": 1.12,
-    "total_fees_paid_usdt": 3.302
+    "total_fees_paid_usdt": 3.4211
   },
-  "updated_at": "2026-12-23T23:00:52Z"
+  "updated_at": "2026-12-23T23:11:06Z"
 }
