@@ -2,70 +2,70 @@
   "BTC": {
     "regime": "RANGING",
     "strategy": "LIQUIDITY_SWEEP_REVERSAL",
-    "htf_bias": "NEUTRAL",
-    "adx": 30.73,
+    "htf_bias": "BULLISH",
+    "adx": 29.12,
     "tradable": true,
-    "current_price": 46196.7,
+    "current_price": 46361.0,
     "candidate_side": "LONG",
-    "confluence_score": 62.81,
+    "confluence_score": 57.47,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 48059.1,
       "asian_low": 46640.6,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | ناحیه ارزان‌فروشی Discount (+12) | شکار نقدینگی و استاپ‌هانت ۱۵m (+12) | حجم تراکنش بالاتر از میانگین (+8) | سشن Killzone فعال (+7)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | ناحیه ارزان‌فروشی Discount (+11) | شکار نقدینگی و استاپ‌هانت ۱۵m (+12) | سشن Killzone فعال (+7)"
   },
   "ETH": {
     "regime": "RANGING",
     "strategy": "LIQUIDITY_SWEEP_REVERSAL",
     "htf_bias": "NEUTRAL",
-    "adx": 38.8,
+    "adx": 37.07,
     "tradable": true,
-    "current_price": 1488.8,
+    "current_price": 1494.88,
     "candidate_side": "NONE",
-    "confluence_score": 39.87,
+    "confluence_score": 40.9,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 1549.65,
       "asian_low": 1503.28,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | ناحیه ارزان‌فروشی Discount (+12) | تایید فشار اردربوک صرافی (+7) | سشن Killzone فعال (+7) | ⚠️ ریزش شارپ لیدر BTC (-10)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | ناحیه ارزان‌فروشی Discount (+9) | سشن Killzone فعال (+7)"
   },
   "SOL": {
     "regime": "RANGING",
     "strategy": "LIQUIDITY_SWEEP_REVERSAL",
     "htf_bias": "NEUTRAL",
-    "adx": 28.83,
+    "adx": 26.83,
     "tradable": true,
-    "current_price": 58.16,
+    "current_price": 58.41,
     "candidate_side": "LONG",
-    "confluence_score": 39.81,
+    "confluence_score": 54.87,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 60.44,
       "asian_low": 58.1,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | ناحیه ارزان‌فروشی Discount (+12) | شکار نقدینگی و استاپ‌هانت ۱۵m (+12) | سشن Killzone فعال (+7) | ⚠️ ریزش شارپ لیدر BTC (-10)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | ناحیه ارزان‌فروشی Discount (+12) | شکار نقدینگی و استاپ‌هانت ۱۵m (+12) | تایید فشار اردربوک صرافی (+7) | سشن Killzone فعال (+7)"
   },
   "XRP": {
     "regime": "RANGING",
     "strategy": "LIQUIDITY_SWEEP_REVERSAL",
     "htf_bias": "BEARISH",
-    "adx": 25.36,
+    "adx": 23.45,
     "tradable": true,
-    "current_price": 0.75906,
+    "current_price": 0.76169,
     "candidate_side": "LONG",
-    "confluence_score": 45.07,
+    "confluence_score": 50.68,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 0.78032,
       "asian_low": 0.7616,
-      "asian_sweep": "NONE"
+      "asian_sweep": "ASIAN_LOW_SWEEP_BULL"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | ناحیه ارزان‌فروشی Discount (+12) | شکار نقدینگی و استاپ‌هانت ۱۵m (+12) | سشن Killzone فعال (+7) | ⚠️ ریزش شارپ لیدر BTC (-10)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | ناحیه ارزان‌فروشی Discount (+9) | شکار نقدینگی سشن آسیا (+11) | سشن Killzone فعال (+7)"
   },
   "XAU": {
     "regime": "TRENDING_BEAR",
@@ -73,15 +73,15 @@
     "htf_bias": "BEARISH",
     "adx": 23.92,
     "tradable": true,
-    "current_price": 3567.05,
+    "current_price": 3568.97,
     "candidate_side": "SHORT",
-    "confluence_score": 61.54,
+    "confluence_score": 55.47,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 3599.36,
       "asian_low": 3568.38,
-      "asian_sweep": "NONE"
+      "asian_sweep": "ASIAN_LOW_SWEEP_BULL"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+21) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+13) | حجم تراکنش بالاتر از میانگین (+8) | تایید فشار اردربوک صرافی (+7) | سشن Killzone فعال (+7)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+21) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+15) | تایید فشار اردربوک صرافی (+7) | سشن Killzone فعال (+7)"
   }
 }
