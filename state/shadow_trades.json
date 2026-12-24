@@ -1,44 +1,5 @@
 [
   {
-    "id": "SHD-BTC-E1C483",
-    "coin": "BTC",
-    "side": "SHORT",
-    "entry_price": 46869.7,
-    "stop_loss": 47221.888571,
-    "tp_price": 46060.87,
-    "filter_reason": "LOW_CONFLUENCE_SCORE",
-    "confluence_score": 46.14,
-    "status": "SAVED_FROM_LOSS",
-    "created_at": "2026-12-23T21:11:15Z",
-    "resolved_at": "2026-12-24T02:11:02Z"
-  },
-  {
-    "id": "SHD-BTC-11D1DA",
-    "coin": "BTC",
-    "side": "SHORT",
-    "entry_price": 46861.9,
-    "stop_loss": 47209.849608,
-    "tp_price": 46060.48,
-    "filter_reason": "LOW_CONFLUENCE_SCORE",
-    "confluence_score": 54.75,
-    "status": "SAVED_FROM_LOSS",
-    "created_at": "2026-12-23T21:20:59Z",
-    "resolved_at": "2026-12-24T02:11:02Z"
-  },
-  {
-    "id": "SHD-ETH-BDA1CC",
-    "coin": "ETH",
-    "side": "SHORT",
-    "entry_price": 1525.6,
-    "stop_loss": 1533.9908,
-    "tp_price": 1490.35864,
-    "filter_reason": "LOW_CONFLUENCE_SCORE",
-    "confluence_score": 46.51,
-    "status": "SAVED_FROM_LOSS",
-    "created_at": "2026-12-23T22:30:53Z",
-    "resolved_at": "2026-12-24T02:11:02Z"
-  },
-  {
     "id": "SHD-BTC-0504F5",
     "coin": "BTC",
     "side": "SHORT",
@@ -2598,5 +2559,44 @@
     "status": "MISSED_WINNER",
     "created_at": "2026-12-24T08:00:52Z",
     "resolved_at": "2026-12-24T11:40:58Z"
+  },
+  {
+    "id": "SHD-XAU-CD88BE",
+    "coin": "XAU",
+    "side": "LONG",
+    "entry_price": 3625.26,
+    "stop_loss": 3614.38422,
+    "tp_price": 3647.01156,
+    "filter_reason": "LOW_CONFLUENCE_SCORE",
+    "confluence_score": 64.38,
+    "status": "SAVED_FROM_LOSS",
+    "created_at": "2026-12-24T05:30:58Z",
+    "resolved_at": "2026-12-24T12:30:57Z"
+  },
+  {
+    "id": "SHD-XAU-B5637D",
+    "coin": "XAU",
+    "side": "LONG",
+    "entry_price": 3625.61,
+    "stop_loss": 3614.73317,
+    "tp_price": 3647.36366,
+    "filter_reason": "LOW_CONFLUENCE_SCORE",
+    "confluence_score": 59.24,
+    "status": "SAVED_FROM_LOSS",
+    "created_at": "2026-12-24T05:41:04Z",
+    "resolved_at": "2026-12-24T12:30:57Z"
+  },
+  {
+    "id": "SHD-XAU-7011CF",
+    "coin": "XAU",
+    "side": "LONG",
+    "entry_price": 3625.92,
+    "stop_loss": 3615.04224,
+    "tp_price": 3647.67552,
+    "filter_reason": "LOW_CONFLUENCE_SCORE",
+    "confluence_score": 50.89,
+    "status": "SAVED_FROM_LOSS",
+    "created_at": "2026-12-24T05:50:59Z",
+    "resolved_at": "2026-12-24T12:30:57Z"
   }
 ]
