@@ -3,48 +3,16 @@
   "paper_gate_target": 50,
   "paper_gate_unlocked": false,
   "initial_balance_usdt": 1000.0,
-  "balance_usdt": 1001.0369,
+  "balance_usdt": 1001.3595,
   "daily_start_balance_usdt": 999.9433,
-  "daily_pnl_usdt": 1.0936,
+  "daily_pnl_usdt": 1.4162,
   "daily_circuit_breaker": false,
   "last_reset_date": "2026-12-24",
   "weekly_start_balance_usdt": 1000.0,
-  "weekly_pnl_usdt": 1.0369,
+  "weekly_pnl_usdt": 1.3595,
   "weekly_circuit_breaker": false,
   "last_reset_week": "2026-W52",
-  "open_positions": [
-    {
-      "id": "POS-ETH-DEDF2B",
-      "coin": "ETH",
-      "side": "LONG",
-      "order_type": "LIMIT",
-      "trigger_type": "5M_MICRO_CHOCH",
-      "regime": "RANGING",
-      "confluence_score": 68.9,
-      "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | حضور قیمت در ناحیه FVG دست‌نخورده (+18) | شکار نقدینگی سشن آسیا (+11) | تایید فشار اردربوک صرافی (+7) | واگرایی پول هوشمند SMT (+6)",
-      "slot_type": "STANDARD_SLOT",
-      "entry_price": 1519.316,
-      "current_price": 1522.74,
-      "stop_loss": 1521.40506,
-      "initial_stop_loss": 1510.959762,
-      "stop_distance": 8.356238,
-      "tp1_breakeven": 1528.925674,
-      "tp2_final": 1533.939417,
-      "initial_qty": 0.391805,
-      "remaining_qty": 0.274263,
-      "initial_notional_usdt": 595.28,
-      "remaining_notional_usdt": 416.69,
-      "margin_used_usdt": 83.34,
-      "initial_risk_usdt": 3.75,
-      "tp1_hit": true,
-      "is_risk_free": true,
-      "trailing_active": false,
-      "realized_pnl_usdt": 0.9745,
-      "unrealized_pnl_usdt": 0.94,
-      "fees_paid_usdt": 0.155,
-      "opened_at": "2026-12-23T23:11:04Z"
-    }
-  ],
+  "open_positions": [],
   "closed_trades": [
     {
       "id": "POS-BTC-878766",
@@ -171,6 +139,24 @@
       "outcome": "WIN",
       "opened_at": "2026-12-23T06:40:55Z",
       "closed_at": "2026-12-23T08:41:00Z"
+    },
+    {
+      "id": "POS-ETH-DEDF2B",
+      "coin": "ETH",
+      "side": "LONG",
+      "regime": "RANGING",
+      "confluence_score": 68.9,
+      "entry_price": 1519.316,
+      "exit_price": 1521.40506,
+      "exit_reason": "BREAKEVEN_STOP",
+      "tp1_hit": true,
+      "trailing_active": false,
+      "net_pnl_usdt": 1.3,
+      "r_multiple": 0.35,
+      "fees_paid_usdt": 0.4054,
+      "outcome": "WIN",
+      "opened_at": "2026-12-23T23:11:04Z",
+      "closed_at": "2026-12-24T01:11:01Z"
     }
   ],
   "equity_curve": [
@@ -213,18 +199,23 @@
       "timestamp": "2026-12-23T08:41:00Z",
       "equity": 1000.06,
       "event": "BTC_BREAKEVEN_STOP"
+    },
+    {
+      "timestamp": "2026-12-24T01:11:01Z",
+      "equity": 1001.36,
+      "event": "ETH_BREAKEVEN_STOP"
     }
   ],
   "stats": {
-    "total_trades": 7,
-    "wins": 5,
+    "total_trades": 8,
+    "wins": 6,
     "losses": 2,
-    "win_rate_pct": 71.43,
-    "consecutive_wins": 1,
+    "win_rate_pct": 75.0,
+    "consecutive_wins": 2,
     "consecutive_losses": 0,
     "peak_equity_usdt": 1010.04,
     "max_drawdown_pct": 1.12,
-    "total_fees_paid_usdt": 3.457
+    "total_fees_paid_usdt": 3.7074
   },
-  "updated_at": "2026-12-24T01:00:57Z"
+  "updated_at": "2026-12-24T01:11:13Z"
 }
