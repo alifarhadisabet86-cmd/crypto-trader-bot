@@ -3,13 +3,13 @@
   "paper_gate_target": 50,
   "paper_gate_unlocked": false,
   "initial_balance_usdt": 1000.0,
-  "balance_usdt": 1008.2492,
+  "balance_usdt": 1009.4504,
   "daily_start_balance_usdt": 999.9433,
-  "daily_pnl_usdt": 8.3059,
+  "daily_pnl_usdt": 9.5071,
   "daily_circuit_breaker": false,
   "last_reset_date": "2026-12-24",
   "weekly_start_balance_usdt": 1000.0,
-  "weekly_pnl_usdt": 8.2492,
+  "weekly_pnl_usdt": 9.4504,
   "weekly_circuit_breaker": false,
   "last_reset_week": "2026-W52",
   "open_positions": [
@@ -24,7 +24,7 @@
       "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | حضور قیمت در ناحیه FVG دست‌نخورده (+18) | ناحیه ارزان‌فروشی Discount (+12) | شکار نقدینگی و استاپ‌هانت ۱۵m (+12) | سشن Killzone فعال (+7)",
       "slot_type": "STANDARD_SLOT",
       "entry_price": 1537.584571,
-      "current_price": 1558.19,
+      "current_price": 1558.81,
       "stop_loss": 1548.933428,
       "initial_stop_loss": 1527.716,
       "stop_distance": 9.868571,
@@ -40,40 +40,9 @@
       "is_risk_free": true,
       "trailing_active": true,
       "realized_pnl_usdt": 0.5112,
-      "unrealized_pnl_usdt": 2.45,
+      "unrealized_pnl_usdt": 2.53,
       "fees_paid_usdt": 0.0681,
       "opened_at": "2026-12-24T20:31:16Z"
-    },
-    {
-      "id": "POS-BTC-741DC0",
-      "coin": "BTC",
-      "side": "LONG",
-      "order_type": "LIMIT",
-      "trigger_type": "5M_ENGULFING",
-      "regime": "TRENDING_BULL",
-      "confluence_score": 69.41,
-      "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+22) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+10) | ناحیه ارزان‌فروشی Discount (+9) | تایید فشار اردربوک صرافی (+7)",
-      "slot_type": "STANDARD_SLOT",
-      "entry_price": 48624.185714,
-      "current_price": 49003.7,
-      "stop_loss": 48931.733688,
-      "initial_stop_loss": 48356.752693,
-      "stop_distance": 267.433021,
-      "tp1_breakeven": 48931.733688,
-      "tp2_final": 49747.404402,
-      "initial_qty": 0.006168,
-      "remaining_qty": 0.004318,
-      "initial_notional_usdt": 299.93,
-      "remaining_notional_usdt": 209.94,
-      "margin_used_usdt": 41.99,
-      "initial_risk_usdt": 1.89,
-      "tp1_hit": true,
-      "is_risk_free": true,
-      "trailing_active": true,
-      "realized_pnl_usdt": 0.491,
-      "unrealized_pnl_usdt": 1.64,
-      "fees_paid_usdt": 0.0781,
-      "opened_at": "2026-12-24T22:11:12Z"
     }
   ],
   "closed_trades": [
@@ -310,6 +279,24 @@
       "outcome": "LOSS",
       "opened_at": "2026-12-24T18:21:03Z",
       "closed_at": "2026-12-24T18:51:04Z"
+    },
+    {
+      "id": "POS-BTC-741DC0",
+      "coin": "BTC",
+      "side": "LONG",
+      "regime": "TRENDING_BULL",
+      "confluence_score": 69.41,
+      "entry_price": 48624.185714,
+      "exit_price": 48931.733688,
+      "exit_reason": "TRAILING_STOP_PROFIT",
+      "tp1_hit": true,
+      "trailing_active": true,
+      "net_pnl_usdt": 1.69,
+      "r_multiple": 0.9,
+      "fees_paid_usdt": 0.2049,
+      "outcome": "WIN",
+      "opened_at": "2026-12-24T22:11:12Z",
+      "closed_at": "2026-12-24T22:50:56Z"
     }
   ],
   "equity_curve": [
@@ -382,18 +369,23 @@
       "timestamp": "2026-12-24T18:51:04Z",
       "equity": 1007.25,
       "event": "BTC_STOP_LOSS"
+    },
+    {
+      "timestamp": "2026-12-24T22:50:56Z",
+      "equity": 1009.45,
+      "event": "BTC_TRAILING_STOP_PROFIT"
     }
   ],
   "stats": {
-    "total_trades": 13,
-    "wins": 9,
+    "total_trades": 14,
+    "wins": 10,
     "losses": 4,
-    "win_rate_pct": 69.23,
-    "consecutive_wins": 0,
-    "consecutive_losses": 2,
+    "win_rate_pct": 71.43,
+    "consecutive_wins": 1,
+    "consecutive_losses": 0,
     "peak_equity_usdt": 1025.55,
     "max_drawdown_pct": 1.78,
-    "total_fees_paid_usdt": 6.0223
+    "total_fees_paid_usdt": 6.1491
   },
-  "updated_at": "2026-12-24T22:41:05Z"
+  "updated_at": "2026-12-24T22:50:57Z"
 }
