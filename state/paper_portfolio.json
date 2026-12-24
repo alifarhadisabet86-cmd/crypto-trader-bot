@@ -3,47 +3,16 @@
   "paper_gate_target": 50,
   "paper_gate_unlocked": false,
   "initial_balance_usdt": 1000.0,
-  "balance_usdt": 1020.7046,
+  "balance_usdt": 1021.4581,
   "daily_start_balance_usdt": 999.9433,
-  "daily_pnl_usdt": 20.7613,
+  "daily_pnl_usdt": 21.5148,
   "daily_circuit_breaker": false,
   "last_reset_date": "2026-12-24",
   "weekly_start_balance_usdt": 1000.0,
-  "weekly_pnl_usdt": 20.7046,
+  "weekly_pnl_usdt": 21.4581,
   "weekly_circuit_breaker": false,
   "last_reset_week": "2026-W52",
   "open_positions": [
-    {
-      "id": "POS-SOL-588C0C",
-      "coin": "SOL",
-      "side": "LONG",
-      "order_type": "LIMIT",
-      "trigger_type": "5M_ENGULFING",
-      "regime": "TRENDING_BULL",
-      "confluence_score": 69.23,
-      "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+24) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+14) | شکار نقدینگی و استاپ‌هانت ۱۵m (+12) | سشن Killzone فعال (+7) | هم‌سو با مومنتوم لیدر BTC (+3)",
-      "slot_type": "STANDARD_SLOT",
-      "entry_price": 61.191214,
-      "current_price": 61.93,
-      "stop_loss": 61.344821,
-      "initial_stop_loss": 60.576785,
-      "stop_distance": 0.614429,
-      "tp1_breakeven": 61.897807,
-      "tp2_final": 62.420072,
-      "initial_qty": 9.216188,
-      "remaining_qty": 6.451332,
-      "initial_notional_usdt": 563.95,
-      "remaining_notional_usdt": 394.76,
-      "margin_used_usdt": 78.95,
-      "initial_risk_usdt": 6.11,
-      "tp1_hit": true,
-      "is_risk_free": true,
-      "trailing_active": false,
-      "realized_pnl_usdt": 1.8066,
-      "unrealized_pnl_usdt": 4.77,
-      "fees_paid_usdt": 0.147,
-      "opened_at": "2026-12-24T15:01:02Z"
-    },
     {
       "id": "POS-XRP-AC2C35",
       "coin": "XRP",
@@ -55,7 +24,7 @@
       "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+24) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+9) | حجم تراکنش بالاتر از میانگین (+8) | سشن Killzone فعال (+7) | هم‌سو با مومنتوم لیدر BTC (+3)",
       "slot_type": "STANDARD_SLOT",
       "entry_price": 0.815077,
-      "current_price": 0.815077,
+      "current_price": 0.81527,
       "stop_loss": 0.802849,
       "initial_stop_loss": 0.802849,
       "stop_distance": 0.012228,
@@ -71,7 +40,7 @@
       "is_risk_free": false,
       "trailing_active": false,
       "realized_pnl_usdt": -0.0775,
-      "unrealized_pnl_usdt": 0.0,
+      "unrealized_pnl_usdt": 0.09,
       "fees_paid_usdt": 0.0775,
       "opened_at": "2026-12-24T15:11:11Z"
     }
@@ -256,6 +225,24 @@
       "outcome": "WIN",
       "opened_at": "2026-12-24T14:41:07Z",
       "closed_at": "2026-12-24T14:51:16Z"
+    },
+    {
+      "id": "POS-SOL-588C0C",
+      "coin": "SOL",
+      "side": "LONG",
+      "regime": "TRENDING_BULL",
+      "confluence_score": 69.23,
+      "entry_price": 61.191214,
+      "exit_price": 61.344821,
+      "exit_reason": "BREAKEVEN_STOP",
+      "tp1_hit": true,
+      "trailing_active": false,
+      "net_pnl_usdt": 2.56,
+      "r_multiple": 0.42,
+      "fees_paid_usdt": 0.3845,
+      "outcome": "WIN",
+      "opened_at": "2026-12-24T15:01:02Z",
+      "closed_at": "2026-12-24T15:21:05Z"
     }
   ],
   "equity_curve": [
@@ -313,18 +300,23 @@
       "timestamp": "2026-12-24T14:51:16Z",
       "equity": 1018.98,
       "event": "BTC_TP2_FINAL_TARGET"
+    },
+    {
+      "timestamp": "2026-12-24T15:21:05Z",
+      "equity": 1021.46,
+      "event": "SOL_BREAKEVEN_STOP"
     }
   ],
   "stats": {
-    "total_trades": 10,
-    "wins": 8,
+    "total_trades": 11,
+    "wins": 9,
     "losses": 2,
-    "win_rate_pct": 80.0,
-    "consecutive_wins": 4,
+    "win_rate_pct": 81.82,
+    "consecutive_wins": 5,
     "consecutive_losses": 0,
     "peak_equity_usdt": 1025.55,
     "max_drawdown_pct": 1.12,
-    "total_fees_paid_usdt": 4.7019
+    "total_fees_paid_usdt": 4.9394
   },
-  "updated_at": "2026-12-24T15:11:12Z"
+  "updated_at": "2026-12-24T15:21:08Z"
 }
