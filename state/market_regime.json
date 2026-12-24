@@ -3,85 +3,85 @@
     "regime": "TRENDING_BULL",
     "strategy": "SMC_TREND_CONTINUATION",
     "htf_bias": "BULLISH",
-    "adx": 52.47,
+    "adx": 54.13,
     "tradable": true,
-    "current_price": 48796.3,
-    "candidate_side": "NONE",
-    "confluence_score": 53.1,
+    "current_price": 49143.4,
+    "candidate_side": "LONG",
+    "confluence_score": 63.5,
     "zone": "PREMIUM",
     "asian_range": {
       "asian_high": 47817.2,
       "asian_low": 46860.3,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+24) | حمایت ساختار ۴ ساعته (+6) | سشن Killzone فعال (+7)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+24) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+14) | سشن Killzone فعال (+7)"
   },
   "ETH": {
     "regime": "TRENDING_BULL",
     "strategy": "SMC_TREND_CONTINUATION",
     "htf_bias": "BULLISH",
-    "adx": 37.36,
+    "adx": 37.49,
     "tradable": true,
-    "current_price": 1571.01,
-    "candidate_side": "NONE",
-    "confluence_score": 57.58,
+    "current_price": 1577.86,
+    "candidate_side": "LONG",
+    "confluence_score": 68.05,
     "zone": "PREMIUM",
     "asian_range": {
       "asian_high": 1545.95,
       "asian_low": 1520.02,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+24) | حمایت ساختار ۴ ساعته (+6) | حجم تراکنش بالاتر از میانگین (+7) | تایید فشار اردربوک صرافی (+7) | سشن Killzone فعال (+7)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+24) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+14) | تایید فشار اردربوک صرافی (+7) | سشن Killzone فعال (+7) | هم‌سو با مومنتوم لیدر BTC (+3)"
   },
   "SOL": {
     "regime": "TRENDING_BULL",
     "strategy": "SMC_TREND_CONTINUATION",
     "htf_bias": "BULLISH",
-    "adx": 39.16,
+    "adx": 39.56,
     "tradable": true,
-    "current_price": 60.89,
+    "current_price": 61.22,
     "candidate_side": "LONG",
-    "confluence_score": 51.91,
+    "confluence_score": 69.23,
     "zone": "PREMIUM",
     "asian_range": {
       "asian_high": 59.75,
       "asian_low": 58.81,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+24) | حمایت ساختار ۴ ساعته (+6) | شکار نقدینگی و استاپ‌هانت ۱۵m (+12) | سشن Killzone فعال (+7)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+24) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+14) | شکار نقدینگی و استاپ‌هانت ۱۵m (+12) | سشن Killzone فعال (+7) | هم‌سو با مومنتوم لیدر BTC (+3)"
   },
   "XRP": {
     "regime": "TRENDING_BULL",
     "strategy": "SMC_TREND_CONTINUATION",
     "htf_bias": "BULLISH",
-    "adx": 45.41,
+    "adx": 46.14,
     "tradable": true,
-    "current_price": 0.8094,
-    "candidate_side": "NONE",
-    "confluence_score": 48.3,
+    "current_price": 0.81364,
+    "candidate_side": "LONG",
+    "confluence_score": 66.56,
     "zone": "PREMIUM",
     "asian_range": {
       "asian_high": 0.787,
       "asian_low": 0.772,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+24) | حمایت ساختار ۴ ساعته (+6) | سشن Killzone فعال (+7)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+24) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+14) | سشن Killzone فعال (+7) | هم‌سو با مومنتوم لیدر BTC (+3)"
   },
   "XAU": {
-    "regime": "RANGING",
-    "strategy": "LIQUIDITY_SWEEP_REVERSAL",
+    "regime": "TRENDING_BULL",
+    "strategy": "SMC_TREND_CONTINUATION",
     "htf_bias": "NEUTRAL",
-    "adx": 19.88,
+    "adx": 20.32,
     "tradable": true,
-    "current_price": 3611.82,
-    "candidate_side": "NONE",
-    "confluence_score": 42.48,
+    "current_price": 3619.29,
+    "candidate_side": "LONG",
+    "confluence_score": 50.23,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 3628.37,
       "asian_low": 3583.09,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | ناحیه ارزان‌فروشی Discount (+12) | سشن Killzone فعال (+7)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+20) | ناحیه ارزان‌فروشی Discount (+7) | تایید فشار اردربوک صرافی (+7) | سشن Killzone فعال (+7)"
   }
 }
