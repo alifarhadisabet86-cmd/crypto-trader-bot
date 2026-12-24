@@ -1,1 +1,33 @@
-[]
+[
+  {
+    "id": "POS-BTC-54A1E5",
+    "coin": "BTC",
+    "side": "LONG",
+    "order_type": "LIMIT",
+    "trigger_type": "5M_MICRO_CHOCH",
+    "regime": "TRENDING_BULL",
+    "confluence_score": 74.47,
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+24) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+16) | حجم تراکنش بالاتر از میانگین (+8) | سشن Killzone فعال (+7)",
+    "slot_type": "STANDARD_SLOT",
+    "entry_price": 48436.953571,
+    "current_price": 48436.953571,
+    "stop_loss": 48170.550326,
+    "initial_stop_loss": 48170.550326,
+    "stop_distance": 266.403245,
+    "tp1_breakeven": 48743.317303,
+    "tp2_final": 48969.760061,
+    "initial_qty": 0.019861,
+    "remaining_qty": 0.019861,
+    "initial_notional_usdt": 962.03,
+    "remaining_notional_usdt": 962.03,
+    "margin_used_usdt": 192.41,
+    "initial_risk_usdt": 6.06,
+    "tp1_hit": false,
+    "is_risk_free": false,
+    "trailing_active": false,
+    "realized_pnl_usdt": -0.1924,
+    "unrealized_pnl_usdt": 0.0,
+    "fees_paid_usdt": 0.1924,
+    "opened_at": "2026-12-24T14:41:07Z"
+  }
+]
