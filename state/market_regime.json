@@ -5,16 +5,16 @@
     "htf_bias": "BULLISH",
     "adx": 24.98,
     "tradable": true,
-    "current_price": 49867.7,
+    "current_price": 49744.4,
     "candidate_side": "LONG",
-    "confluence_score": 46.96,
+    "confluence_score": 56.14,
     "zone": "PREMIUM",
     "asian_range": {
       "asian_high": 49700.0,
       "asian_low": 49115.1,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+21) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+8) | واگرایی پول هوشمند SMT (+6)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+21) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+13) | واگرایی پول هوشمند SMT (+6)"
   },
   "ETH": {
     "regime": "RANGING",
@@ -22,33 +22,33 @@
     "htf_bias": "BULLISH",
     "adx": 14.97,
     "tradable": true,
-    "current_price": 1588.02,
-    "candidate_side": "SHORT",
-    "confluence_score": 46.01,
-    "zone": "PREMIUM",
+    "current_price": 1582.71,
+    "candidate_side": "LONG",
+    "confluence_score": 54.84,
+    "zone": "EQUILIBRIUM",
     "asian_range": {
       "asian_high": 1573.53,
       "asian_low": 1556.89,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | شکار نقدینگی و استاپ‌هانت ۱۵m (+12) | تایید فشار اردربوک صرافی (+7)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+16) | تایید فشار اردربوک صرافی (+7) | واگرایی پول هوشمند SMT (+6) | ⚠️ ریزش شارپ لیدر BTC (-10)"
   },
   "SOL": {
-    "regime": "TRENDING_BULL",
-    "strategy": "SMC_TREND_CONTINUATION",
+    "regime": "RANGING",
+    "strategy": "LIQUIDITY_SWEEP_REVERSAL",
     "htf_bias": "BULLISH",
     "adx": 20.07,
     "tradable": true,
-    "current_price": 61.46,
-    "candidate_side": "NONE",
-    "confluence_score": 45.29,
-    "zone": "EQUILIBRIUM",
+    "current_price": 61.2,
+    "candidate_side": "LONG",
+    "confluence_score": 60.21,
+    "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 61.79,
       "asian_low": 61.14,
-      "asian_sweep": "ASIAN_HIGH_SWEEP_BEAR"
+      "asian_sweep": "ASIAN_LOW_SWEEP_BULL"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+20) | حمایت ساختار ۴ ساعته (+6) | حجم تراکنش بالاتر از میانگین (+8) | واگرایی پول هوشمند SMT (+6)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+14) | ناحیه ارزان‌فروشی Discount (+7) | شکار نقدینگی سشن آسیا (+11) | تایید فشار اردربوک صرافی (+5) | واگرایی پول هوشمند SMT (+6) | ⚠️ ریزش شارپ لیدر BTC (-10)"
   },
   "XRP": {
     "regime": "TRENDING_BULL",
@@ -56,32 +56,32 @@
     "htf_bias": "BULLISH",
     "adx": 22.19,
     "tradable": true,
-    "current_price": 0.81728,
+    "current_price": 0.81407,
     "candidate_side": "LONG",
-    "confluence_score": 50.1,
-    "zone": "EQUILIBRIUM",
+    "confluence_score": 48.68,
+    "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 0.818,
       "asian_low": 0.80805,
       "asian_sweep": "ASIAN_HIGH_SWEEP_BEAR"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+20) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+12) | واگرایی پول هوشمند SMT (+6)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+20) | حمایت ساختار ۴ ساعته (+6) | حضور قیمت در ناحیه FVG دست‌نخورده (+18) | واگرایی پول هوشمند SMT (+6) | ⚠️ ریزش شارپ لیدر BTC (-10)"
   },
   "XAU": {
     "regime": "RANGING",
     "strategy": "LIQUIDITY_SWEEP_REVERSAL",
     "htf_bias": "NEUTRAL",
-    "adx": 15.22,
+    "adx": 12.01,
     "tradable": true,
-    "current_price": 3617.77,
-    "candidate_side": "NONE",
-    "confluence_score": 35.32,
-    "zone": "PREMIUM",
+    "current_price": 3612.49,
+    "candidate_side": "SHORT",
+    "confluence_score": 30.42,
+    "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 3615.44,
       "asian_low": 3605.88,
-      "asian_sweep": "NONE"
+      "asian_sweep": "ASIAN_HIGH_SWEEP_BEAR"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | تایید فشار اردربوک صرافی (+7) | واگرایی پول هوشمند SMT (+6)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | شکار نقدینگی سشن آسیا (+11)"
   }
 }
