@@ -5,16 +5,16 @@
     "htf_bias": "BULLISH",
     "adx": 24.98,
     "tradable": true,
-    "current_price": 50097.1,
-    "candidate_side": "NONE",
-    "confluence_score": 56.84,
+    "current_price": 50103.9,
+    "candidate_side": "LONG",
+    "confluence_score": 55.2,
     "zone": "PREMIUM",
     "asian_range": {
       "asian_high": 49700.0,
       "asian_low": 49115.1,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+21) | حمایت ساختار ۴ ساعته (+6) | حجم تراکنش بالاتر از میانگین (+8) | تایید فشار اردربوک صرافی (+7) | واگرایی پول هوشمند SMT (+6)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+21) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+16) | واگرایی پول هوشمند SMT (+6)"
   },
   "ETH": {
     "regime": "RANGING",
@@ -22,50 +22,50 @@
     "htf_bias": "BULLISH",
     "adx": 14.97,
     "tradable": true,
-    "current_price": 1596.16,
+    "current_price": 1595.74,
     "candidate_side": "NONE",
-    "confluence_score": 51.16,
+    "confluence_score": 39.14,
     "zone": "PREMIUM",
     "asian_range": {
       "asian_high": 1573.53,
       "asian_low": 1556.89,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | حجم تراکنش بالاتر از میانگین (+5) | تایید فشار اردربوک صرافی (+7) | واگرایی پول هوشمند SMT (+6) | هم‌سو با مومنتوم لیدر BTC (+3)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | واگرایی پول هوشمند SMT (+6) | هم‌سو با مومنتوم لیدر BTC (+3)"
   },
   "SOL": {
-    "regime": "RANGING",
-    "strategy": "LIQUIDITY_SWEEP_REVERSAL",
+    "regime": "TRENDING_BULL",
+    "strategy": "SMC_TREND_CONTINUATION",
     "htf_bias": "BULLISH",
-    "adx": 19.9,
+    "adx": 20.07,
     "tradable": true,
-    "current_price": 61.7,
+    "current_price": 61.78,
     "candidate_side": "LONG",
-    "confluence_score": 55.98,
+    "confluence_score": 61.12,
     "zone": "PREMIUM",
     "asian_range": {
       "asian_high": 61.79,
       "asian_low": 61.14,
       "asian_sweep": "ASIAN_LOW_SWEEP_BULL"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+4) | شکار نقدینگی سشن آسیا (+11) | حجم تراکنش بالاتر از میانگین (+8) | واگرایی پول هوشمند SMT (+6) | هم‌سو با مومنتوم لیدر BTC (+3)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+20) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+13) | شکار نقدینگی سشن آسیا (+11) | واگرایی پول هوشمند SMT (+6) | هم‌سو با مومنتوم لیدر BTC (+3)"
   },
   "XRP": {
     "regime": "TRENDING_BULL",
     "strategy": "SMC_TREND_CONTINUATION",
     "htf_bias": "BULLISH",
-    "adx": 22.17,
+    "adx": 22.19,
     "tradable": true,
-    "current_price": 0.82184,
-    "candidate_side": "NONE",
-    "confluence_score": 44.55,
+    "current_price": 0.82154,
+    "candidate_side": "LONG",
+    "confluence_score": 57.9,
     "zone": "PREMIUM",
     "asian_range": {
       "asian_high": 0.818,
       "asian_low": 0.80805,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+20) | حمایت ساختار ۴ ساعته (+6) | واگرایی پول هوشمند SMT (+6) | هم‌سو با مومنتوم لیدر BTC (+3)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+20) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+16) | واگرایی پول هوشمند SMT (+6) | هم‌سو با مومنتوم لیدر BTC (+3)"
   },
   "XAU": {
     "regime": "RANGING",
@@ -73,15 +73,15 @@
     "htf_bias": "NEUTRAL",
     "adx": 12.82,
     "tradable": true,
-    "current_price": 3614.26,
+    "current_price": 3614.33,
     "candidate_side": "NONE",
-    "confluence_score": 36.09,
+    "confluence_score": 36.5,
     "zone": "EQUILIBRIUM",
     "asian_range": {
-      "asian_high": 3616.3,
+      "asian_high": 3615.5,
       "asian_low": 3605.88,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | واگرایی پول هوشمند SMT (+6)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | تایید فشار اردربوک صرافی (+5) | واگرایی پول هوشمند SMT (+6)"
   }
 }
