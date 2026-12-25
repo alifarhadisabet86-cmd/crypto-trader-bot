@@ -1,7 +1,7 @@
 {
   "coin_multipliers": {
     "BTC": 1.1271,
-    "ETH": 1.0453,
+    "ETH": 1.1005,
     "SOL": 0.9855,
     "XRP": 0.985,
     "XAU": 0.9222
@@ -9,7 +9,7 @@
   "regime_multipliers": {
     "TRENDING_BULL": 1.04,
     "TRENDING_BEAR": 1.0154,
-    "RANGING": 1.04
+    "RANGING": 1.0545
   },
   "coin_stats": {
     "BTC": {
@@ -19,10 +19,10 @@
       "avg_r": 0.666
     },
     "ETH": {
-      "trades": 1,
-      "wins": 1,
-      "posterior_wr": 0.5556,
-      "avg_r": 0.35
+      "trades": 2,
+      "wins": 2,
+      "posterior_wr": 0.6,
+      "avg_r": 1.01
     },
     "SOL": {
       "trades": 2,
@@ -43,5 +43,5 @@
       "avg_r": -1.0
     }
   },
-  "updated_at": "2026-12-25T02:50:57Z"
+  "updated_at": "2026-12-25T03:01:01Z"
 }

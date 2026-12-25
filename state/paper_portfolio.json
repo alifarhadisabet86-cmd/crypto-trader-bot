@@ -3,48 +3,16 @@
   "paper_gate_target": 50,
   "paper_gate_unlocked": false,
   "initial_balance_usdt": 1000.0,
-  "balance_usdt": 1009.4504,
+  "balance_usdt": 1012.0934,
   "daily_start_balance_usdt": 1009.4504,
-  "daily_pnl_usdt": 0.0,
+  "daily_pnl_usdt": 2.643,
   "daily_circuit_breaker": false,
   "last_reset_date": "2026-12-25",
   "weekly_start_balance_usdt": 1000.0,
-  "weekly_pnl_usdt": 9.4504,
+  "weekly_pnl_usdt": 12.0934,
   "weekly_circuit_breaker": false,
   "last_reset_week": "2026-W52",
-  "open_positions": [
-    {
-      "id": "POS-ETH-B15344",
-      "coin": "ETH",
-      "side": "LONG",
-      "order_type": "LIMIT",
-      "trigger_type": "LIMIT_SNIPER_FVG",
-      "regime": "RANGING",
-      "confluence_score": 78.27,
-      "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | حضور قیمت در ناحیه FVG دست‌نخورده (+18) | ناحیه ارزان‌فروشی Discount (+12) | شکار نقدینگی و استاپ‌هانت ۱۵m (+12) | سشن Killzone فعال (+7)",
-      "slot_type": "STANDARD_SLOT",
-      "entry_price": 1537.584571,
-      "current_price": 1562.94,
-      "stop_loss": 1560.71,
-      "initial_stop_loss": 1527.716,
-      "stop_distance": 9.868571,
-      "tp1_breakeven": 1548.933428,
-      "tp2_final": 1579.032569,
-      "initial_qty": 0.170164,
-      "remaining_qty": 0.119115,
-      "initial_notional_usdt": 261.64,
-      "remaining_notional_usdt": 183.15,
-      "margin_used_usdt": 36.63,
-      "initial_risk_usdt": 1.89,
-      "tp1_hit": true,
-      "is_risk_free": true,
-      "trailing_active": true,
-      "realized_pnl_usdt": 0.5112,
-      "unrealized_pnl_usdt": 3.02,
-      "fees_paid_usdt": 0.0681,
-      "opened_at": "2026-12-24T20:31:16Z"
-    }
-  ],
+  "open_positions": [],
   "closed_trades": [
     {
       "id": "POS-BTC-878766",
@@ -297,6 +265,24 @@
       "outcome": "WIN",
       "opened_at": "2026-12-24T22:11:12Z",
       "closed_at": "2026-12-24T22:50:56Z"
+    },
+    {
+      "id": "POS-ETH-B15344",
+      "coin": "ETH",
+      "side": "LONG",
+      "regime": "RANGING",
+      "confluence_score": 78.27,
+      "entry_price": 1537.584571,
+      "exit_price": 1560.71,
+      "exit_reason": "TRAILING_STOP_PROFIT",
+      "tp1_hit": true,
+      "trailing_active": true,
+      "net_pnl_usdt": 3.15,
+      "r_multiple": 1.67,
+      "fees_paid_usdt": 0.1796,
+      "outcome": "WIN",
+      "opened_at": "2026-12-24T20:31:16Z",
+      "closed_at": "2026-12-25T03:01:00Z"
     }
   ],
   "equity_curve": [
@@ -374,18 +360,23 @@
       "timestamp": "2026-12-24T22:50:56Z",
       "equity": 1009.45,
       "event": "BTC_TRAILING_STOP_PROFIT"
+    },
+    {
+      "timestamp": "2026-12-25T03:01:00Z",
+      "equity": 1012.09,
+      "event": "ETH_TRAILING_STOP_PROFIT"
     }
   ],
   "stats": {
-    "total_trades": 14,
-    "wins": 10,
+    "total_trades": 15,
+    "wins": 11,
     "losses": 4,
-    "win_rate_pct": 71.43,
-    "consecutive_wins": 1,
+    "win_rate_pct": 73.33,
+    "consecutive_wins": 2,
     "consecutive_losses": 0,
     "peak_equity_usdt": 1025.55,
     "max_drawdown_pct": 1.78,
-    "total_fees_paid_usdt": 6.1491
+    "total_fees_paid_usdt": 6.2606
   },
-  "updated_at": "2026-12-25T02:50:57Z"
+  "updated_at": "2026-12-25T03:01:01Z"
 }
