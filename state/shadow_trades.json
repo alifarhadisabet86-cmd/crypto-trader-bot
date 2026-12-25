@@ -1,31 +1,5 @@
 [
   {
-    "id": "SHD-SOL-5C0BA0",
-    "coin": "SOL",
-    "side": "LONG",
-    "entry_price": 61.14,
-    "stop_loss": 60.434857,
-    "tp_price": 62.550286,
-    "filter_reason": "LOW_CONFLUENCE_SCORE",
-    "confluence_score": 61.95,
-    "status": "SAVED_FROM_LOSS",
-    "created_at": "2026-12-24T18:01:08Z",
-    "resolved_at": "2026-12-24T18:41:02Z"
-  },
-  {
-    "id": "SHD-ETH-12498B",
-    "coin": "ETH",
-    "side": "LONG",
-    "entry_price": 1566.69,
-    "stop_loss": 1552.216786,
-    "tp_price": 1595.636428,
-    "filter_reason": "LOW_CONFLUENCE_SCORE",
-    "confluence_score": 43.89,
-    "status": "SAVED_FROM_LOSS",
-    "created_at": "2026-12-24T18:10:58Z",
-    "resolved_at": "2026-12-24T18:41:02Z"
-  },
-  {
     "id": "SHD-SOL-C428A7",
     "coin": "SOL",
     "side": "LONG",
@@ -2598,5 +2572,31 @@
     "status": "SAVED_FROM_LOSS",
     "created_at": "2026-12-25T10:31:02Z",
     "resolved_at": "2026-12-25T11:11:15Z"
+  },
+  {
+    "id": "SHD-XRP-0CB66B",
+    "coin": "XRP",
+    "side": "LONG",
+    "entry_price": 0.81977,
+    "stop_loss": 0.814871,
+    "tp_price": 0.829568,
+    "filter_reason": "LOW_CONFLUENCE_SCORE",
+    "confluence_score": 64.64,
+    "status": "MISSED_WINNER",
+    "created_at": "2026-12-25T08:10:54Z",
+    "resolved_at": "2026-12-25T12:01:00Z"
+  },
+  {
+    "id": "SHD-XRP-C3F096",
+    "coin": "XRP",
+    "side": "LONG",
+    "entry_price": 0.81974,
+    "stop_loss": 0.814871,
+    "tp_price": 0.829478,
+    "filter_reason": "LOW_CONFLUENCE_SCORE",
+    "confluence_score": 64.74,
+    "status": "MISSED_WINNER",
+    "created_at": "2026-12-25T08:11:38Z",
+    "resolved_at": "2026-12-25T12:01:00Z"
   }
 ]
