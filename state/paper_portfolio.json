@@ -4,10 +4,10 @@
   "paper_gate_unlocked": false,
   "initial_balance_usdt": 1000.0,
   "balance_usdt": 1009.4504,
-  "daily_start_balance_usdt": 999.9433,
-  "daily_pnl_usdt": 9.5071,
+  "daily_start_balance_usdt": 1009.4504,
+  "daily_pnl_usdt": 0.0,
   "daily_circuit_breaker": false,
-  "last_reset_date": "2026-12-24",
+  "last_reset_date": "2026-12-25",
   "weekly_start_balance_usdt": 1000.0,
   "weekly_pnl_usdt": 9.4504,
   "weekly_circuit_breaker": false,
@@ -24,7 +24,7 @@
       "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | حضور قیمت در ناحیه FVG دست‌نخورده (+18) | ناحیه ارزان‌فروشی Discount (+12) | شکار نقدینگی و استاپ‌هانت ۱۵m (+12) | سشن Killzone فعال (+7)",
       "slot_type": "STANDARD_SLOT",
       "entry_price": 1537.584571,
-      "current_price": 1563.66,
+      "current_price": 1558.54,
       "stop_loss": 1552.5,
       "initial_stop_loss": 1527.716,
       "stop_distance": 9.868571,
@@ -40,7 +40,7 @@
       "is_risk_free": true,
       "trailing_active": true,
       "realized_pnl_usdt": 0.5112,
-      "unrealized_pnl_usdt": 3.11,
+      "unrealized_pnl_usdt": 2.5,
       "fees_paid_usdt": 0.0681,
       "opened_at": "2026-12-24T20:31:16Z"
     }
@@ -387,5 +387,5 @@
     "max_drawdown_pct": 1.78,
     "total_fees_paid_usdt": 6.1491
   },
-  "updated_at": "2026-12-24T23:51:05Z"
+  "updated_at": "2026-12-25T00:01:21Z"
 }
