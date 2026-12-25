@@ -3,69 +3,69 @@
     "regime": "TRENDING_BULL",
     "strategy": "SMC_TREND_CONTINUATION",
     "htf_bias": "BULLISH",
-    "adx": 32.26,
+    "adx": 32.48,
     "tradable": true,
-    "current_price": 49439.3,
-    "candidate_side": "NONE",
-    "confluence_score": 44.29,
+    "current_price": 49597.0,
+    "candidate_side": "LONG",
+    "confluence_score": 51.87,
     "zone": "PREMIUM",
     "asian_range": {
-      "asian_high": 49546.6,
+      "asian_high": 49597.1,
       "asian_low": 49019.4,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+22) | حمایت ساختار ۴ ساعته (+6)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+22) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+10)"
   },
   "ETH": {
     "regime": "RANGING",
     "strategy": "LIQUIDITY_SWEEP_REVERSAL",
     "htf_bias": "BULLISH",
-    "adx": 16.71,
+    "adx": 16.95,
     "tradable": true,
-    "current_price": 1567.23,
+    "current_price": 1570.38,
     "candidate_side": "NONE",
-    "confluence_score": 35.26,
+    "confluence_score": 35.39,
     "zone": "PREMIUM",
     "asian_range": {
-      "asian_high": 1570.25,
+      "asian_high": 1570.5,
       "asian_low": 1554.0,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | هم‌سو با مومنتوم لیدر BTC (+3)"
   },
   "SOL": {
     "regime": "TRENDING_BULL",
     "strategy": "SMC_TREND_CONTINUATION",
     "htf_bias": "BULLISH",
-    "adx": 23.24,
+    "adx": 23.45,
     "tradable": true,
-    "current_price": 61.55,
-    "candidate_side": "NONE",
-    "confluence_score": 38.72,
+    "current_price": 61.66,
+    "candidate_side": "LONG",
+    "confluence_score": 52.17,
     "zone": "PREMIUM",
     "asian_range": {
-      "asian_high": 61.64,
+      "asian_high": 61.72,
       "asian_low": 61.05,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+21) | حمایت ساختار ۴ ساعته (+6)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+21) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+12) | هم‌سو با مومنتوم لیدر BTC (+3)"
   },
   "XRP": {
     "regime": "TRENDING_BULL",
     "strategy": "SMC_TREND_CONTINUATION",
     "htf_bias": "BULLISH",
-    "adx": 36.21,
+    "adx": 36.3,
     "tradable": true,
-    "current_price": 0.81407,
-    "candidate_side": "SHORT",
-    "confluence_score": 40.05,
+    "current_price": 0.81501,
+    "candidate_side": "LONG",
+    "confluence_score": 59.72,
     "zone": "PREMIUM",
     "asian_range": {
       "asian_high": 0.8175,
       "asian_low": 0.808,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "حضور قیمت در ناحیه FVG دست‌نخورده (+18) | ناحیه گران‌فروشی Premium (+12)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+23) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+11) | تایید فشار اردربوک صرافی (+7) | هم‌سو با مومنتوم لیدر BTC (+3)"
   },
   "XAU": {
     "regime": "RANGING",
@@ -73,15 +73,15 @@
     "htf_bias": "NEUTRAL",
     "adx": 12.37,
     "tradable": true,
-    "current_price": 3612.52,
+    "current_price": 3612.45,
     "candidate_side": "NONE",
-    "confluence_score": 38.99,
+    "confluence_score": 36.3,
     "zone": "PREMIUM",
     "asian_range": {
       "asian_high": 3616.3,
       "asian_low": 3605.88,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حجم تراکنش بالاتر از میانگین (+8) | تایید فشار اردربوک صرافی (+6)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حجم تراکنش بالاتر از میانگین (+6) | تایید فشار اردربوک صرافی (+5)"
   }
 }
