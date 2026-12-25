@@ -779,6 +779,54 @@
       "confluence_score": 67.91,
       "status": "ACTIVE",
       "created_at": "2026-12-25T18:21:04Z"
+    },
+    {
+      "id": "SHD-BTC-4BCE39",
+      "coin": "BTC",
+      "side": "LONG",
+      "entry_price": 49441.8,
+      "stop_loss": 49169.8701,
+      "tp_price": 50542.09,
+      "filter_reason": "LOW_CONFLUENCE_SCORE",
+      "confluence_score": 66.83,
+      "status": "ACTIVE",
+      "created_at": "2026-12-25T18:31:03Z"
+    },
+    {
+      "id": "SHD-XRP-A4595B",
+      "coin": "XRP",
+      "side": "LONG",
+      "entry_price": 0.81359,
+      "stop_loss": 0.809115,
+      "tp_price": 0.829702,
+      "filter_reason": "LOW_CONFLUENCE_SCORE",
+      "confluence_score": 63.85,
+      "status": "ACTIVE",
+      "created_at": "2026-12-25T18:31:03Z"
+    },
+    {
+      "id": "SHD-XAU-41F7E8",
+      "coin": "XAU",
+      "side": "SHORT",
+      "entry_price": 3615.15,
+      "stop_loss": 3625.99545,
+      "tp_price": 3596.170463,
+      "filter_reason": "LOW_CONFLUENCE_SCORE",
+      "confluence_score": 43.91,
+      "status": "ACTIVE",
+      "created_at": "2026-12-25T18:31:03Z"
+    },
+    {
+      "id": "SHD-SOL-F43699",
+      "coin": "SOL",
+      "side": "LONG",
+      "entry_price": 61.141357,
+      "stop_loss": 60.80508,
+      "tp_price": 62.55372,
+      "filter_reason": "RISK_GUARDIAN_BLOCKED",
+      "confluence_score": 69.16,
+      "status": "ACTIVE",
+      "created_at": "2026-12-25T18:31:03Z"
     }
   ],
   "resolved_shadows": [
@@ -3384,7 +3432,7 @@
     }
   ],
   "stats": {
-    "total_filtered": 17942,
+    "total_filtered": 17946,
     "saved_from_loss": 11111,
     "missed_winners": 4043,
     "shield_accuracy": 73.32,
@@ -3392,11 +3440,11 @@
   },
   "last_updated": "2026-11-01T18:21:42Z",
   "filter_breakdown": {
-    "LOW_CONFLUENCE_SCORE": 17659,
+    "LOW_CONFLUENCE_SCORE": 17662,
     "TIMEMACHINE_REJECTED": 0,
-    "RISK_GUARDIAN_BLOCKED": 68,
+    "RISK_GUARDIAN_BLOCKED": 69,
     "SPREAD_GUARD_5PCT_BLOCKED": 3,
     "ECONOMIC_NEWS_BLOCKED": 204
   },
-  "updated_at": "2026-12-25T18:21:05Z"
+  "updated_at": "2026-12-25T18:31:03Z"
 }
