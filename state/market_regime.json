@@ -5,9 +5,9 @@
     "htf_bias": "BULLISH",
     "adx": 24.98,
     "tradable": true,
-    "current_price": 49859.1,
+    "current_price": 49867.7,
     "candidate_side": "LONG",
-    "confluence_score": 46.77,
+    "confluence_score": 46.96,
     "zone": "PREMIUM",
     "asian_range": {
       "asian_high": 49700.0,
@@ -22,16 +22,16 @@
     "htf_bias": "BULLISH",
     "adx": 14.97,
     "tradable": true,
-    "current_price": 1588.44,
+    "current_price": 1588.02,
     "candidate_side": "SHORT",
-    "confluence_score": 37.98,
+    "confluence_score": 46.01,
     "zone": "PREMIUM",
     "asian_range": {
       "asian_high": 1573.53,
       "asian_low": 1556.89,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | شکار نقدینگی و استاپ‌هانت ۱۵m (+12)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | شکار نقدینگی و استاپ‌هانت ۱۵m (+12) | تایید فشار اردربوک صرافی (+7)"
   },
   "SOL": {
     "regime": "TRENDING_BULL",
@@ -39,16 +39,16 @@
     "htf_bias": "BULLISH",
     "adx": 20.07,
     "tradable": true,
-    "current_price": 61.4,
-    "candidate_side": "LONG",
-    "confluence_score": 44.5,
+    "current_price": 61.46,
+    "candidate_side": "NONE",
+    "confluence_score": 45.29,
     "zone": "EQUILIBRIUM",
     "asian_range": {
       "asian_high": 61.79,
       "asian_low": 61.14,
       "asian_sweep": "ASIAN_HIGH_SWEEP_BEAR"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+20) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+6) | واگرایی پول هوشمند SMT (+6)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+20) | حمایت ساختار ۴ ساعته (+6) | حجم تراکنش بالاتر از میانگین (+8) | واگرایی پول هوشمند SMT (+6)"
   },
   "XRP": {
     "regime": "TRENDING_BULL",
@@ -56,7 +56,7 @@
     "htf_bias": "BULLISH",
     "adx": 22.19,
     "tradable": true,
-    "current_price": 0.81719,
+    "current_price": 0.81728,
     "candidate_side": "LONG",
     "confluence_score": 50.1,
     "zone": "EQUILIBRIUM",
@@ -71,17 +71,17 @@
     "regime": "RANGING",
     "strategy": "LIQUIDITY_SWEEP_REVERSAL",
     "htf_bias": "NEUTRAL",
-    "adx": 12.82,
+    "adx": 15.22,
     "tradable": true,
-    "current_price": 3614.56,
+    "current_price": 3617.77,
     "candidate_side": "NONE",
-    "confluence_score": 37.07,
-    "zone": "EQUILIBRIUM",
+    "confluence_score": 35.32,
+    "zone": "PREMIUM",
     "asian_range": {
       "asian_high": 3615.44,
       "asian_low": 3605.88,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | تایید فشار اردربوک صرافی (+6) | واگرایی پول هوشمند SMT (+6)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | تایید فشار اردربوک صرافی (+7) | واگرایی پول هوشمند SMT (+6)"
   }
 }
