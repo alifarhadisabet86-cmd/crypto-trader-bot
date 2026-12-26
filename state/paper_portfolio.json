@@ -3,13 +3,13 @@
   "paper_gate_target": 50,
   "paper_gate_unlocked": false,
   "initial_balance_usdt": 1000.0,
-  "balance_usdt": 999.8669,
+  "balance_usdt": 999.7241,
   "daily_start_balance_usdt": 1003.7204,
-  "daily_pnl_usdt": -3.8535,
+  "daily_pnl_usdt": -3.9963,
   "daily_circuit_breaker": false,
   "last_reset_date": "2026-12-26",
   "weekly_start_balance_usdt": 1000.0,
-  "weekly_pnl_usdt": -0.1331,
+  "weekly_pnl_usdt": -0.2759,
   "weekly_circuit_breaker": false,
   "last_reset_week": "2026-W52",
   "open_positions": [
@@ -24,7 +24,7 @@
       "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+21) | حضور قیمت در ناحیه FVG دست‌نخورده (+18) | شکار نقدینگی و استاپ‌هانت ۱۵m (+12) | تایید فشار اردربوک صرافی (+7) | سشن Killzone فعال (+7)",
       "slot_type": "STANDARD_SLOT",
       "entry_price": 59.996786,
-      "current_price": 60.03,
+      "current_price": 59.95,
       "stop_loss": 60.442262,
       "initial_stop_loss": 60.442262,
       "stop_distance": 0.445476,
@@ -40,9 +40,40 @@
       "is_risk_free": false,
       "trailing_active": false,
       "realized_pnl_usdt": -0.0915,
-      "unrealized_pnl_usdt": -0.25,
+      "unrealized_pnl_usdt": 0.36,
       "fees_paid_usdt": 0.0915,
       "opened_at": "2026-12-26T09:41:03Z"
+    },
+    {
+      "id": "POS-BTC-5DCB35",
+      "coin": "BTC",
+      "side": "LONG",
+      "order_type": "LIMIT",
+      "trigger_type": "5M_ENGULFING",
+      "regime": "RANGING",
+      "confluence_score": 70.71,
+      "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | حضور قیمت در ناحیه FVG دست‌نخورده (+18) | ناحیه ارزان‌فروشی Discount (+6) | تایید فشار اردربوک صرافی (+7) | سشن Killzone فعال (+7)",
+      "slot_type": "STANDARD_SLOT",
+      "entry_price": 49210.826429,
+      "current_price": 49210.826429,
+      "stop_loss": 48940.166884,
+      "initial_stop_loss": 48940.166884,
+      "stop_distance": 270.659545,
+      "tp1_breakeven": 49522.084906,
+      "tp2_final": 50055.541321,
+      "initial_qty": 0.014513,
+      "remaining_qty": 0.014513,
+      "initial_notional_usdt": 714.19,
+      "remaining_notional_usdt": 714.19,
+      "margin_used_usdt": 142.84,
+      "initial_risk_usdt": 4.5,
+      "tp1_hit": false,
+      "is_risk_free": false,
+      "trailing_active": false,
+      "realized_pnl_usdt": -0.1428,
+      "unrealized_pnl_usdt": 0.0,
+      "fees_paid_usdt": 0.1428,
+      "opened_at": "2026-12-26T12:21:17Z"
     }
   ],
   "closed_trades": [
@@ -500,7 +531,7 @@
     "consecutive_losses": 1,
     "peak_equity_usdt": 1025.55,
     "max_drawdown_pct": 2.7,
-    "total_fees_paid_usdt": 8.3879
+    "total_fees_paid_usdt": 8.5307
   },
-  "updated_at": "2026-12-26T12:11:24Z"
+  "updated_at": "2026-12-26T12:21:19Z"
 }
