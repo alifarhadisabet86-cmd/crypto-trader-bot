@@ -4,10 +4,10 @@
   "paper_gate_unlocked": false,
   "initial_balance_usdt": 1000.0,
   "balance_usdt": 1003.7204,
-  "daily_start_balance_usdt": 1009.4504,
-  "daily_pnl_usdt": -5.73,
+  "daily_start_balance_usdt": 1003.7204,
+  "daily_pnl_usdt": 0.0,
   "daily_circuit_breaker": false,
-  "last_reset_date": "2026-12-25",
+  "last_reset_date": "2026-12-26",
   "weekly_start_balance_usdt": 1000.0,
   "weekly_pnl_usdt": 3.7204,
   "weekly_circuit_breaker": false,
@@ -447,5 +447,5 @@
     "max_drawdown_pct": 2.54,
     "total_fees_paid_usdt": 7.8204
   },
-  "updated_at": "2026-12-25T23:51:01Z"
+  "updated_at": "2026-12-26T00:01:07Z"
 }
