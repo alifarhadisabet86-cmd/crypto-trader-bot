@@ -1,44 +1,5 @@
 [
   {
-    "id": "SHD-SOL-0EC25D",
-    "coin": "SOL",
-    "side": "LONG",
-    "entry_price": 61.46,
-    "stop_loss": 60.965286,
-    "tp_price": 62.32575,
-    "filter_reason": "LOW_CONFLUENCE_SCORE",
-    "confluence_score": 42.74,
-    "status": "SAVED_FROM_LOSS",
-    "created_at": "2026-12-25T23:21:05Z",
-    "resolved_at": "2026-12-26T02:51:08Z"
-  },
-  {
-    "id": "SHD-SOL-2CF20B",
-    "coin": "SOL",
-    "side": "LONG",
-    "entry_price": 61.26,
-    "stop_loss": 60.92307,
-    "tp_price": 61.849627,
-    "filter_reason": "LOW_CONFLUENCE_SCORE",
-    "confluence_score": 49.45,
-    "status": "SAVED_FROM_LOSS",
-    "created_at": "2026-12-26T00:11:10Z",
-    "resolved_at": "2026-12-26T02:51:08Z"
-  },
-  {
-    "id": "SHD-SOL-945E4F",
-    "coin": "SOL",
-    "side": "LONG",
-    "entry_price": 61.2,
-    "stop_loss": 60.8634,
-    "tp_price": 61.808,
-    "filter_reason": "LOW_CONFLUENCE_SCORE",
-    "confluence_score": 50.98,
-    "status": "SAVED_FROM_LOSS",
-    "created_at": "2026-12-26T00:30:59Z",
-    "resolved_at": "2026-12-26T02:51:08Z"
-  },
-  {
     "id": "SHD-BTC-07C252",
     "coin": "BTC",
     "side": "LONG",
@@ -2598,5 +2559,44 @@
     "status": "SAVED_FROM_LOSS",
     "created_at": "2026-12-26T21:01:03Z",
     "resolved_at": "2026-12-26T21:41:00Z"
+  },
+  {
+    "id": "SHD-BTC-11F180",
+    "coin": "BTC",
+    "side": "LONG",
+    "entry_price": 49402.0,
+    "stop_loss": 49130.289,
+    "tp_price": 49877.49425,
+    "filter_reason": "LOW_CONFLUENCE_SCORE",
+    "confluence_score": 55.21,
+    "status": "SAVED_FROM_LOSS",
+    "created_at": "2026-12-26T21:11:05Z",
+    "resolved_at": "2026-12-26T22:28:33Z"
+  },
+  {
+    "id": "SHD-BTC-D22D2E",
+    "coin": "BTC",
+    "side": "LONG",
+    "entry_price": 49309.9,
+    "stop_loss": 49038.69555,
+    "tp_price": 49784.507788,
+    "filter_reason": "LOW_CONFLUENCE_SCORE",
+    "confluence_score": 57.11,
+    "status": "SAVED_FROM_LOSS",
+    "created_at": "2026-12-26T22:11:05Z",
+    "resolved_at": "2026-12-26T22:28:33Z"
+  },
+  {
+    "id": "SHD-XRP-54382C",
+    "coin": "XRP",
+    "side": "LONG",
+    "entry_price": 0.80449,
+    "stop_loss": 0.800065,
+    "tp_price": 0.812234,
+    "filter_reason": "LOW_CONFLUENCE_SCORE",
+    "confluence_score": 50.59,
+    "status": "SAVED_FROM_LOSS",
+    "created_at": "2026-12-26T22:11:05Z",
+    "resolved_at": "2026-12-26T22:28:33Z"
   }
 ]
