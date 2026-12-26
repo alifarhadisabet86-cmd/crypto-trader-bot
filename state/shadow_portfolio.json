@@ -1,30 +1,6 @@
 {
   "active_shadows": [
     {
-      "id": "SHD-SOL-7A3428",
-      "coin": "SOL",
-      "side": "SHORT",
-      "entry_price": 60.22,
-      "stop_loss": 60.55121,
-      "tp_price": 59.55758,
-      "filter_reason": "LOW_CONFLUENCE_SCORE",
-      "confluence_score": 62.64,
-      "status": "ACTIVE",
-      "created_at": "2026-12-26T13:31:07Z"
-    },
-    {
-      "id": "SHD-XRP-0EE78E",
-      "coin": "XRP",
-      "side": "SHORT",
-      "entry_price": 0.80541,
-      "stop_loss": 0.80984,
-      "tp_price": 0.797657,
-      "filter_reason": "LOW_CONFLUENCE_SCORE",
-      "confluence_score": 53.9,
-      "status": "ACTIVE",
-      "created_at": "2026-12-26T13:31:07Z"
-    },
-    {
       "id": "SHD-XAU-CC44C2",
       "coin": "XAU",
       "side": "LONG",
@@ -1199,6 +1175,30 @@
       "confluence_score": 47.32,
       "status": "ACTIVE",
       "created_at": "2026-12-26T20:50:58Z"
+    },
+    {
+      "id": "SHD-BTC-A70324",
+      "coin": "BTC",
+      "side": "LONG",
+      "entry_price": 49420.6,
+      "stop_loss": 49148.7867,
+      "tp_price": 49896.273275,
+      "filter_reason": "LOW_CONFLUENCE_SCORE",
+      "confluence_score": 52.27,
+      "status": "ACTIVE",
+      "created_at": "2026-12-26T21:01:03Z"
+    },
+    {
+      "id": "SHD-ETH-8AD2EC",
+      "coin": "ETH",
+      "side": "LONG",
+      "entry_price": 1578.8,
+      "stop_loss": 1570.1166,
+      "tp_price": 1596.1668,
+      "filter_reason": "LOW_CONFLUENCE_SCORE",
+      "confluence_score": 60.76,
+      "status": "ACTIVE",
+      "created_at": "2026-12-26T21:01:04Z"
     }
   ],
   "resolved_shadows": [
@@ -3804,7 +3804,7 @@
     }
   ],
   "stats": {
-    "total_filtered": 18392,
+    "total_filtered": 18394,
     "saved_from_loss": 11309,
     "missed_winners": 4053,
     "shield_accuracy": 73.62,
@@ -3812,11 +3812,11 @@
   },
   "last_updated": "2026-11-01T18:21:42Z",
   "filter_breakdown": {
-    "LOW_CONFLUENCE_SCORE": 18101,
+    "LOW_CONFLUENCE_SCORE": 18103,
     "TIMEMACHINE_REJECTED": 0,
     "RISK_GUARDIAN_BLOCKED": 76,
     "SPREAD_GUARD_5PCT_BLOCKED": 3,
     "ECONOMIC_NEWS_BLOCKED": 204
   },
-  "updated_at": "2026-12-26T20:50:58Z"
+  "updated_at": "2026-12-26T21:01:04Z"
 }
