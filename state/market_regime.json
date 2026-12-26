@@ -1,51 +1,51 @@
 {
   "BTC": {
-    "regime": "TRENDING_BULL",
-    "strategy": "SMC_TREND_CONTINUATION",
+    "regime": "RANGING",
+    "strategy": "LIQUIDITY_SWEEP_REVERSAL",
     "htf_bias": "BULLISH",
-    "adx": 30.31,
+    "adx": 26.29,
     "tradable": true,
-    "current_price": 49636.2,
+    "current_price": 49514.8,
     "candidate_side": "LONG",
-    "confluence_score": 63.64,
+    "confluence_score": 62.76,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 50100.0,
-      "asian_low": 49617.1,
+      "asian_low": 49403.4,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+22) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+16) | ناحیه ارزان‌فروشی Discount (+6)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | حضور قیمت در ناحیه FVG دست‌نخورده (+18) | ناحیه ارزان‌فروشی Discount (+10)"
   },
   "ETH": {
-    "regime": "TRENDING_BULL",
-    "strategy": "SMC_TREND_CONTINUATION",
+    "regime": "RANGING",
+    "strategy": "LIQUIDITY_SWEEP_REVERSAL",
     "htf_bias": "BULLISH",
-    "adx": 20.47,
+    "adx": 24.8,
     "tradable": true,
-    "current_price": 1581.23,
-    "candidate_side": "LONG",
-    "confluence_score": 51.75,
-    "zone": "EQUILIBRIUM",
+    "current_price": 1571.17,
+    "candidate_side": "NONE",
+    "confluence_score": 34.29,
+    "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 1592.52,
-      "asian_low": 1575.19,
+      "asian_low": 1569.66,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+20) | حمایت ساختار ۴ ساعته (+6) | حضور قیمت در ناحیه FVG دست‌نخورده (+18) | ⚠️ ریزش شارپ لیدر BTC (-10)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | ناحیه ارزان‌فروشی Discount (+12) | ⚠️ ریزش شارپ لیدر BTC (-10)"
   },
   "SOL": {
     "regime": "RANGING",
     "strategy": "LIQUIDITY_SWEEP_REVERSAL",
     "htf_bias": "BULLISH",
-    "adx": 29.62,
+    "adx": 33.14,
     "tradable": true,
-    "current_price": 60.86,
+    "current_price": 60.57,
     "candidate_side": "NONE",
-    "confluence_score": 32.18,
+    "confluence_score": 34.92,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 61.56,
-      "asian_low": 60.82,
+      "asian_low": 60.5,
       "asian_sweep": "NONE"
     },
     "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | ناحیه ارزان‌فروشی Discount (+12) | ⚠️ ریزش شارپ لیدر BTC (-10)"
@@ -54,34 +54,34 @@
     "regime": "RANGING",
     "strategy": "LIQUIDITY_SWEEP_REVERSAL",
     "htf_bias": "BULLISH",
-    "adx": 22.36,
+    "adx": 23.52,
     "tradable": true,
-    "current_price": 0.81306,
-    "candidate_side": "LONG",
-    "confluence_score": 45.96,
+    "current_price": 0.80983,
+    "candidate_side": "NONE",
+    "confluence_score": 32.17,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 0.81999,
-      "asian_low": 0.81306,
+      "asian_low": 0.80925,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | حضور قیمت در ناحیه FVG دست‌نخورده (+18) | ناحیه ارزان‌فروشی Discount (+7) | ⚠️ ریزش شارپ لیدر BTC (-10)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | ناحیه ارزان‌فروشی Discount (+12) | ⚠️ ریزش شارپ لیدر BTC (-10)"
   },
   "XAU": {
     "regime": "RANGING",
     "strategy": "LIQUIDITY_SWEEP_REVERSAL",
-    "htf_bias": "BEARISH",
-    "adx": 11.64,
+    "htf_bias": "NEUTRAL",
+    "adx": 11.39,
     "tradable": true,
-    "current_price": 3609.19,
+    "current_price": 3612.68,
     "candidate_side": "NONE",
-    "confluence_score": 29.03,
+    "confluence_score": 38.0,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 3616.66,
       "asian_low": 3608.45,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | تایید فشار اردربوک صرافی (+7)"
   }
 }
