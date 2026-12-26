@@ -3,52 +3,52 @@
     "regime": "RANGING",
     "strategy": "LIQUIDITY_SWEEP_REVERSAL",
     "htf_bias": "BULLISH",
-    "adx": 19.78,
+    "adx": 19.59,
     "tradable": true,
-    "current_price": 49200.0,
+    "current_price": 49250.0,
     "candidate_side": "LONG",
-    "confluence_score": 55.59,
+    "confluence_score": 60.58,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 50100.0,
       "asian_low": 48684.5,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+9) | ناحیه ارزان‌فروشی Discount (+8) | سشن Killzone فعال (+7)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+5) | ناحیه ارزان‌فروشی Discount (+7) | تایید فشار اردربوک صرافی (+7) | سشن Killzone فعال (+7)"
   },
   "ETH": {
     "regime": "RANGING",
     "strategy": "LIQUIDITY_SWEEP_REVERSAL",
     "htf_bias": "BULLISH",
-    "adx": 15.25,
+    "adx": 15.04,
     "tradable": true,
-    "current_price": 1566.5,
+    "current_price": 1568.57,
     "candidate_side": "LONG",
-    "confluence_score": 70.63,
+    "confluence_score": 59.96,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 1592.52,
       "asian_low": 1552.36,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+16) | ناحیه ارزان‌فروشی Discount (+9) | تایید فشار اردربوک صرافی (+7) | سشن Killzone فعال (+7)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+7) | ناحیه ارزان‌فروشی Discount (+7) | تایید فشار اردربوک صرافی (+7) | سشن Killzone فعال (+7)"
   },
   "SOL": {
     "regime": "TRENDING_BEAR",
     "strategy": "SMC_TREND_CONTINUATION",
     "htf_bias": "NEUTRAL",
-    "adx": 23.84,
+    "adx": 23.81,
     "tradable": true,
-    "current_price": 59.96,
+    "current_price": 59.99,
     "candidate_side": "SHORT",
-    "confluence_score": 59.14,
+    "confluence_score": 56.51,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 61.56,
       "asian_low": 59.55,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+21) | مجاورت با FVG معتبر (+16) | تایید فشار اردربوک صرافی (+6) | سشن Killzone فعال (+7)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+21) | حضور قیمت در ناحیه FVG دست‌نخورده (+18) | سشن Killzone فعال (+7)"
   },
   "XRP": {
     "regime": "RANGING",
@@ -56,32 +56,32 @@
     "htf_bias": "BULLISH",
     "adx": 20.35,
     "tradable": true,
-    "current_price": 0.80481,
+    "current_price": 0.80486,
     "candidate_side": "LONG",
-    "confluence_score": 62.18,
+    "confluence_score": 51.88,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 0.81999,
       "asian_low": 0.79829,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+16) | ناحیه ارزان‌فروشی Discount (+10) | سشن Killzone فعال (+7)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+6) | ناحیه ارزان‌فروشی Discount (+10) | سشن Killzone فعال (+7)"
   },
   "XAU": {
     "regime": "RANGING",
     "strategy": "LIQUIDITY_SWEEP_REVERSAL",
     "htf_bias": "NEUTRAL",
-    "adx": 12.61,
+    "adx": 12.6,
     "tradable": true,
-    "current_price": 3612.27,
-    "candidate_side": "NONE",
-    "confluence_score": 37.59,
-    "zone": "PREMIUM",
+    "current_price": 3610.51,
+    "candidate_side": "LONG",
+    "confluence_score": 67.17,
+    "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 3616.66,
       "asian_low": 3607.18,
-      "asian_sweep": "NONE"
+      "asian_sweep": "ASIAN_LOW_SWEEP_BULL"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | تایید فشار اردربوک صرافی (+7) | سشن Killzone فعال (+7)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | مجاورت با FVG معتبر (+16) | شکار نقدینگی سشن آسیا (+11) | تایید فشار اردربوک صرافی (+7) | سشن Killzone فعال (+7)"
   }
 }
