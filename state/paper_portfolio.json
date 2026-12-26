@@ -3,16 +3,48 @@
   "paper_gate_target": 50,
   "paper_gate_unlocked": false,
   "initial_balance_usdt": 1000.0,
-  "balance_usdt": 1003.7204,
+  "balance_usdt": 1003.6009,
   "daily_start_balance_usdt": 1003.7204,
-  "daily_pnl_usdt": 0.0,
+  "daily_pnl_usdt": -0.1195,
   "daily_circuit_breaker": false,
   "last_reset_date": "2026-12-26",
   "weekly_start_balance_usdt": 1000.0,
-  "weekly_pnl_usdt": 3.7204,
+  "weekly_pnl_usdt": 3.6009,
   "weekly_circuit_breaker": false,
   "last_reset_week": "2026-W52",
-  "open_positions": [],
+  "open_positions": [
+    {
+      "id": "POS-ETH-552093",
+      "coin": "ETH",
+      "side": "LONG",
+      "order_type": "LIMIT",
+      "trigger_type": "5M_MICRO_CHOCH",
+      "regime": "RANGING",
+      "confluence_score": 70.63,
+      "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+16) | ناحیه ارزان‌فروشی Discount (+9) | تایید فشار اردربوک صرافی (+7) | سشن Killzone فعال (+7)",
+      "slot_type": "STANDARD_SLOT",
+      "entry_price": 1566.335643,
+      "current_price": 1566.335643,
+      "stop_loss": 1557.720797,
+      "initial_stop_loss": 1557.720797,
+      "stop_distance": 8.614846,
+      "tp1_breakeven": 1576.242716,
+      "tp2_final": 1595.789782,
+      "initial_qty": 0.381433,
+      "remaining_qty": 0.381433,
+      "initial_notional_usdt": 597.45,
+      "remaining_notional_usdt": 597.45,
+      "margin_used_usdt": 119.49,
+      "initial_risk_usdt": 3.76,
+      "tp1_hit": false,
+      "is_risk_free": false,
+      "trailing_active": false,
+      "realized_pnl_usdt": -0.1195,
+      "unrealized_pnl_usdt": 0.0,
+      "fees_paid_usdt": 0.1195,
+      "opened_at": "2026-12-26T08:01:09Z"
+    }
+  ],
   "closed_trades": [
     {
       "id": "POS-BTC-878766",
@@ -445,7 +477,7 @@
     "consecutive_losses": 0,
     "peak_equity_usdt": 1025.55,
     "max_drawdown_pct": 2.54,
-    "total_fees_paid_usdt": 7.8204
+    "total_fees_paid_usdt": 7.9399
   },
-  "updated_at": "2026-12-26T07:51:02Z"
+  "updated_at": "2026-12-26T08:01:11Z"
 }
