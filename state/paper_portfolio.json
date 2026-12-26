@@ -3,13 +3,13 @@
   "paper_gate_target": 50,
   "paper_gate_unlocked": false,
   "initial_balance_usdt": 1000.0,
-  "balance_usdt": 1003.6009,
+  "balance_usdt": 1003.5094,
   "daily_start_balance_usdt": 1003.7204,
-  "daily_pnl_usdt": -0.1195,
+  "daily_pnl_usdt": -0.211,
   "daily_circuit_breaker": false,
   "last_reset_date": "2026-12-26",
   "weekly_start_balance_usdt": 1000.0,
-  "weekly_pnl_usdt": 3.6009,
+  "weekly_pnl_usdt": 3.5094,
   "weekly_circuit_breaker": false,
   "last_reset_week": "2026-W52",
   "open_positions": [
@@ -24,7 +24,7 @@
       "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+16) | ناحیه ارزان‌فروشی Discount (+9) | تایید فشار اردربوک صرافی (+7) | سشن Killzone فعال (+7)",
       "slot_type": "STANDARD_SLOT",
       "entry_price": 1566.335643,
-      "current_price": 1567.98,
+      "current_price": 1563.91,
       "stop_loss": 1557.720797,
       "initial_stop_loss": 1557.720797,
       "stop_distance": 8.614846,
@@ -40,9 +40,40 @@
       "is_risk_free": false,
       "trailing_active": false,
       "realized_pnl_usdt": -0.1195,
-      "unrealized_pnl_usdt": 0.63,
+      "unrealized_pnl_usdt": -0.93,
       "fees_paid_usdt": 0.1195,
       "opened_at": "2026-12-26T08:01:09Z"
+    },
+    {
+      "id": "POS-SOL-1C61ED",
+      "coin": "SOL",
+      "side": "SHORT",
+      "order_type": "LIMIT",
+      "trigger_type": "5M_MICRO_CHOCH",
+      "regime": "TRENDING_BEAR",
+      "confluence_score": 73.95,
+      "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+21) | حضور قیمت در ناحیه FVG دست‌نخورده (+18) | شکار نقدینگی و استاپ‌هانت ۱۵m (+12) | تایید فشار اردربوک صرافی (+7) | سشن Killzone فعال (+7)",
+      "slot_type": "STANDARD_SLOT",
+      "entry_price": 59.996786,
+      "current_price": 59.996786,
+      "stop_loss": 60.442262,
+      "initial_stop_loss": 60.442262,
+      "stop_distance": 0.445476,
+      "tp1_breakeven": 59.484489,
+      "tp2_final": 59.105834,
+      "initial_qty": 7.626557,
+      "remaining_qty": 7.626557,
+      "initial_notional_usdt": 457.57,
+      "remaining_notional_usdt": 457.57,
+      "margin_used_usdt": 91.51,
+      "initial_risk_usdt": 3.76,
+      "tp1_hit": false,
+      "is_risk_free": false,
+      "trailing_active": false,
+      "realized_pnl_usdt": -0.0915,
+      "unrealized_pnl_usdt": 0.0,
+      "fees_paid_usdt": 0.0915,
+      "opened_at": "2026-12-26T09:41:03Z"
     }
   ],
   "closed_trades": [
@@ -477,7 +508,7 @@
     "consecutive_losses": 0,
     "peak_equity_usdt": 1025.55,
     "max_drawdown_pct": 2.54,
-    "total_fees_paid_usdt": 7.9399
+    "total_fees_paid_usdt": 8.0314
   },
-  "updated_at": "2026-12-26T09:31:02Z"
+  "updated_at": "2026-12-26T09:41:04Z"
 }
