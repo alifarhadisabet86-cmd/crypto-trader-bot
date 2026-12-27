@@ -181,18 +181,6 @@
       "created_at": "2026-12-27T23:31:08Z"
     },
     {
-      "id": "SHD-SOL-F42CB4",
-      "coin": "SOL",
-      "side": "SHORT",
-      "entry_price": 59.4,
-      "stop_loss": 59.7267,
-      "tp_price": 58.7466,
-      "filter_reason": "LOW_CONFLUENCE_SCORE",
-      "confluence_score": 57.21,
-      "status": "ACTIVE",
-      "created_at": "2026-12-27T23:31:08Z"
-    },
-    {
       "id": "SHD-XRP-84704B",
       "coin": "XRP",
       "side": "SHORT",
@@ -263,22 +251,57 @@
       "confluence_score": 57.33,
       "status": "ACTIVE",
       "created_at": "2026-12-27T23:40:59Z"
+    },
+    {
+      "id": "SHD-BTC-CA9165",
+      "coin": "BTC",
+      "side": "LONG",
+      "entry_price": 49298.1,
+      "stop_loss": 48945.121429,
+      "tp_price": 50344.905,
+      "filter_reason": "LOW_CONFLUENCE_SCORE",
+      "confluence_score": 59.09,
+      "status": "ACTIVE",
+      "created_at": "2026-12-27T23:50:56Z"
+    },
+    {
+      "id": "SHD-ETH-176ADF",
+      "coin": "ETH",
+      "side": "LONG",
+      "entry_price": 1577.56,
+      "stop_loss": 1564.107321,
+      "tp_price": 1611.2185,
+      "filter_reason": "LOW_CONFLUENCE_SCORE",
+      "confluence_score": 53.09,
+      "status": "ACTIVE",
+      "created_at": "2026-12-27T23:50:56Z"
+    },
+    {
+      "id": "SHD-SOL-557FDF",
+      "coin": "SOL",
+      "side": "SHORT",
+      "entry_price": 59.81,
+      "stop_loss": 60.138955,
+      "tp_price": 59.15209,
+      "filter_reason": "LOW_CONFLUENCE_SCORE",
+      "confluence_score": 43.55,
+      "status": "ACTIVE",
+      "created_at": "2026-12-27T23:50:56Z"
+    },
+    {
+      "id": "SHD-XRP-5FECD5",
+      "coin": "XRP",
+      "side": "SHORT",
+      "entry_price": 0.79022,
+      "stop_loss": 0.794566,
+      "tp_price": 0.781528,
+      "filter_reason": "LOW_CONFLUENCE_SCORE",
+      "confluence_score": 51.83,
+      "status": "ACTIVE",
+      "created_at": "2026-12-27T23:50:56Z"
     }
   ],
   "resolved_shadows": [
-    {
-      "id": "SHD-SOL-E9DEF5",
-      "coin": "SOL",
-      "side": "SHORT",
-      "entry_price": 60.37,
-      "stop_loss": 60.702035,
-      "tp_price": 59.762,
-      "filter_reason": "LOW_CONFLUENCE_SCORE",
-      "confluence_score": 45.73,
-      "status": "SAVED_FROM_LOSS",
-      "created_at": "2026-12-27T14:20:55Z",
-      "resolved_at": "2026-12-27T14:41:03Z"
-    },
     {
       "id": "SHD-BTC-FD6C19",
       "coin": "BTC",
@@ -2865,22 +2888,35 @@
       "status": "SAVED_FROM_LOSS",
       "created_at": "2026-12-27T23:11:14Z",
       "resolved_at": "2026-12-27T23:40:59Z"
+    },
+    {
+      "id": "SHD-SOL-F42CB4",
+      "coin": "SOL",
+      "side": "SHORT",
+      "entry_price": 59.4,
+      "stop_loss": 59.7267,
+      "tp_price": 58.7466,
+      "filter_reason": "LOW_CONFLUENCE_SCORE",
+      "confluence_score": 57.21,
+      "status": "SAVED_FROM_LOSS",
+      "created_at": "2026-12-27T23:31:08Z",
+      "resolved_at": "2026-12-27T23:50:56Z"
     }
   ],
   "stats": {
-    "total_filtered": 18880,
-    "saved_from_loss": 11616,
+    "total_filtered": 18884,
+    "saved_from_loss": 11617,
     "missed_winners": 4170,
-    "shield_accuracy": 73.58,
-    "evaluated_count": 15786
+    "shield_accuracy": 73.59,
+    "evaluated_count": 15787
   },
   "last_updated": "2026-11-01T18:21:42Z",
   "filter_breakdown": {
-    "LOW_CONFLUENCE_SCORE": 18589,
+    "LOW_CONFLUENCE_SCORE": 18593,
     "TIMEMACHINE_REJECTED": 0,
     "RISK_GUARDIAN_BLOCKED": 76,
     "SPREAD_GUARD_5PCT_BLOCKED": 3,
     "ECONOMIC_NEWS_BLOCKED": 204
   },
-  "updated_at": "2026-12-27T23:40:59Z"
+  "updated_at": "2026-12-27T23:50:56Z"
 }
