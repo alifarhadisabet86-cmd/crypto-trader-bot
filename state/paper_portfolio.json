@@ -3,48 +3,16 @@
   "paper_gate_target": 50,
   "paper_gate_unlocked": false,
   "initial_balance_usdt": 1000.0,
-  "balance_usdt": 996.3272,
+  "balance_usdt": 991.9878,
   "daily_start_balance_usdt": 1000.2224,
-  "daily_pnl_usdt": -3.8952,
+  "daily_pnl_usdt": -8.2346,
   "daily_circuit_breaker": false,
   "last_reset_date": "2026-12-27",
   "weekly_start_balance_usdt": 1000.0,
-  "weekly_pnl_usdt": -3.6728,
+  "weekly_pnl_usdt": -8.0122,
   "weekly_circuit_breaker": false,
   "last_reset_week": "2026-W52",
-  "open_positions": [
-    {
-      "id": "POS-BTC-5C68B8",
-      "coin": "BTC",
-      "side": "LONG",
-      "order_type": "LIMIT",
-      "trigger_type": "LIMIT_SNIPER_FVG",
-      "regime": "TRENDING_BULL",
-      "confluence_score": 78.88,
-      "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+21) | حمایت ساختار ۴ ساعته (+6) | حضور قیمت در ناحیه FVG دست‌نخورده (+18) | شکار نقدینگی و استاپ‌هانت ۱۵m (+12) | حجم تراکنش بالاتر از میانگین (+6) | سشن Killzone فعال (+7)",
-      "slot_type": "STANDARD_SLOT",
-      "entry_price": 49871.767857,
-      "current_price": 49714.9,
-      "stop_loss": 49597.473134,
-      "initial_stop_loss": 49597.473134,
-      "stop_distance": 274.294723,
-      "tp1_breakeven": 50187.206788,
-      "tp2_final": 50420.357303,
-      "initial_qty": 0.014272,
-      "remaining_qty": 0.014272,
-      "initial_notional_usdt": 711.76,
-      "remaining_notional_usdt": 711.76,
-      "margin_used_usdt": 142.35,
-      "initial_risk_usdt": 4.48,
-      "tp1_hit": false,
-      "is_risk_free": false,
-      "trailing_active": false,
-      "realized_pnl_usdt": -0.1424,
-      "unrealized_pnl_usdt": -2.24,
-      "fees_paid_usdt": 0.1424,
-      "opened_at": "2026-12-27T20:51:11Z"
-    }
-  ],
+  "open_positions": [],
   "closed_trades": [
     {
       "id": "POS-BTC-878766",
@@ -441,6 +409,24 @@
       "outcome": "LOSS",
       "opened_at": "2026-12-27T17:11:07Z",
       "closed_at": "2026-12-27T18:01:13Z"
+    },
+    {
+      "id": "POS-BTC-5C68B8",
+      "coin": "BTC",
+      "side": "LONG",
+      "regime": "TRENDING_BULL",
+      "confluence_score": 78.88,
+      "entry_price": 49871.767857,
+      "exit_price": 49597.473134,
+      "exit_reason": "STOP_LOSS",
+      "tp1_hit": false,
+      "trailing_active": false,
+      "net_pnl_usdt": -4.48,
+      "r_multiple": -1.0,
+      "fees_paid_usdt": 0.5671,
+      "outcome": "LOSS",
+      "opened_at": "2026-12-27T20:51:11Z",
+      "closed_at": "2026-12-27T21:41:00Z"
     }
   ],
   "equity_curve": [
@@ -558,18 +544,23 @@
       "timestamp": "2026-12-27T18:01:13Z",
       "equity": 996.47,
       "event": "ETH_STOP_LOSS"
+    },
+    {
+      "timestamp": "2026-12-27T21:41:00Z",
+      "equity": 991.99,
+      "event": "BTC_STOP_LOSS"
     }
   ],
   "stats": {
-    "total_trades": 22,
+    "total_trades": 23,
     "wins": 13,
-    "losses": 9,
-    "win_rate_pct": 59.09,
+    "losses": 10,
+    "win_rate_pct": 56.52,
     "consecutive_wins": 0,
-    "consecutive_losses": 1,
+    "consecutive_losses": 2,
     "peak_equity_usdt": 1025.55,
-    "max_drawdown_pct": 3.07,
-    "total_fees_paid_usdt": 9.773
+    "max_drawdown_pct": 3.27,
+    "total_fees_paid_usdt": 10.1977
   },
-  "updated_at": "2026-12-27T21:31:03Z"
+  "updated_at": "2026-12-27T21:41:02Z"
 }
