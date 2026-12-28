@@ -1,87 +1,87 @@
 {
   "BTC": {
-    "regime": "RANGING",
-    "strategy": "LIQUIDITY_SWEEP_REVERSAL",
+    "regime": "TRENDING_BEAR",
+    "strategy": "SMC_TREND_CONTINUATION",
     "htf_bias": "NEUTRAL",
-    "adx": 23.52,
+    "adx": 21.65,
     "tradable": true,
-    "current_price": 48692.3,
+    "current_price": 48650.5,
     "candidate_side": "SHORT",
-    "confluence_score": 45.42,
+    "confluence_score": 62.49,
     "zone": "PREMIUM",
     "asian_range": {
-      "asian_high": 48867.7,
+      "asian_high": 48830.1,
       "asian_low": 48262.0,
       "asian_sweep": "ASIAN_HIGH_SWEEP_BEAR"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | ناحیه گران‌فروشی Premium (+8) | شکار نقدینگی و استاپ‌هانت ۱۵m (+12)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+20) | مجاورت با FVG معتبر (+16) | ناحیه گران‌فروشی Premium (+7) | شکار نقدینگی سشن آسیا (+11)"
   },
   "ETH": {
     "regime": "RANGING",
     "strategy": "LIQUIDITY_SWEEP_REVERSAL",
     "htf_bias": "NEUTRAL",
-    "adx": 29.85,
+    "adx": 28.37,
     "tradable": true,
-    "current_price": 1560.72,
+    "current_price": 1559.08,
     "candidate_side": "SHORT",
-    "confluence_score": 46.17,
+    "confluence_score": 58.95,
     "zone": "PREMIUM",
     "asian_range": {
-      "asian_high": 1567.75,
+      "asian_high": 1566.0,
       "asian_low": 1549.99,
-      "asian_sweep": "ASIAN_HIGH_SWEEP_BEAR"
+      "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | ناحیه گران‌فروشی Premium (+12) | شکار نقدینگی و استاپ‌هانت ۱۵m (+12)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | مجاورت با FVG معتبر (+16) | ناحیه گران‌فروشی Premium (+10) | تایید فشار اردربوک صرافی (+7)"
   },
   "SOL": {
     "regime": "RANGING",
     "strategy": "LIQUIDITY_SWEEP_REVERSAL",
     "htf_bias": "BEARISH",
-    "adx": 26.5,
+    "adx": 22.95,
     "tradable": true,
-    "current_price": 59.37,
+    "current_price": 59.32,
     "candidate_side": "SHORT",
-    "confluence_score": 44.57,
+    "confluence_score": 59.51,
     "zone": "PREMIUM",
     "asian_range": {
       "asian_high": 59.59,
       "asian_low": 58.93,
       "asian_sweep": "ASIAN_HIGH_SWEEP_BEAR"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | ناحیه گران‌فروشی Premium (+6) | شکار نقدینگی و استاپ‌هانت ۱۵m (+12)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+16) | شکار نقدینگی سشن آسیا (+11) | تایید فشار اردربوک صرافی (+5)"
   },
   "XRP": {
     "regime": "TRENDING_BEAR",
     "strategy": "SMC_TREND_CONTINUATION",
     "htf_bias": "BEARISH",
-    "adx": 57.17,
+    "adx": 52.01,
     "tradable": true,
-    "current_price": 0.76599,
+    "current_price": 0.76499,
     "candidate_side": "SHORT",
-    "confluence_score": 58.04,
+    "confluence_score": 64.03,
     "zone": "PREMIUM",
     "asian_range": {
       "asian_high": 0.78529,
       "asian_low": 0.77719,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+24) | حمایت ساختار ۴ ساعته (+6) | ناحیه گران‌فروشی Premium (+8) | شکار نقدینگی و استاپ‌هانت ۱۵m (+12) | تایید فشار اردربوک صرافی (+7)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+24) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+16) | تایید فشار اردربوک صرافی (+7)"
   },
   "XAU": {
     "regime": "TRENDING_BEAR",
     "strategy": "SMC_TREND_CONTINUATION",
     "htf_bias": "BEARISH",
-    "adx": 32.12,
+    "adx": 30.4,
     "tradable": true,
-    "current_price": 3576.14,
-    "candidate_side": "SHORT",
-    "confluence_score": 44.97,
+    "current_price": 3576.01,
+    "candidate_side": "NONE",
+    "confluence_score": 39.02,
     "zone": "EQUILIBRIUM",
     "asian_range": {
-      "asian_high": 3599.63,
+      "asian_high": 3595.22,
       "asian_low": 3568.63,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+22) | حمایت ساختار ۴ ساعته (+6) | شکار نقدینگی و استاپ‌هانت ۱۵m (+12)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+22) | حمایت ساختار ۴ ساعته (+6)"
   }
 }
