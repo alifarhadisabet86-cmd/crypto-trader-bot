@@ -1,1 +1,33 @@
-[]
+[
+  {
+    "id": "POS-SOL-9EEDFA",
+    "coin": "SOL",
+    "side": "SHORT",
+    "order_type": "LIMIT",
+    "trigger_type": "5M_ENGULFING",
+    "regime": "TRENDING_BEAR",
+    "confluence_score": 73.19,
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+22) | مجاورت با FVG معتبر (+16) | ناحیه گران‌فروشی Premium (+6) | شکار نقدینگی و استاپ‌هانت ۱۵m (+12) | تایید فشار اردربوک صرافی (+6) | سشن Killzone فعال (+7) | واگرایی پول هوشمند SMT (+6)",
+    "slot_type": "STANDARD_SLOT",
+    "entry_price": 58.994857,
+    "current_price": 58.994857,
+    "stop_loss": 59.552713,
+    "initial_stop_loss": 59.552713,
+    "stop_distance": 0.557856,
+    "tp1_breakeven": 58.353323,
+    "tp2_final": 57.879145,
+    "initial_qty": 3.068312,
+    "remaining_qty": 3.068312,
+    "initial_notional_usdt": 181.01,
+    "remaining_notional_usdt": 181.01,
+    "margin_used_usdt": 36.2,
+    "initial_risk_usdt": 1.86,
+    "tp1_hit": false,
+    "is_risk_free": false,
+    "trailing_active": false,
+    "realized_pnl_usdt": -0.0362,
+    "unrealized_pnl_usdt": 0.0,
+    "fees_paid_usdt": 0.0362,
+    "opened_at": "2026-12-28T16:01:05Z"
+  }
+]
