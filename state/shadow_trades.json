@@ -1,44 +1,5 @@
 [
   {
-    "id": "SHD-ETH-69F705",
-    "coin": "ETH",
-    "side": "SHORT",
-    "entry_price": 1568.66,
-    "stop_loss": 1577.28763,
-    "tp_price": 1537.595,
-    "filter_reason": "LOW_CONFLUENCE_SCORE",
-    "confluence_score": 54.63,
-    "status": "SAVED_FROM_LOSS",
-    "created_at": "2026-12-29T02:21:15Z",
-    "resolved_at": "2026-12-29T02:31:15Z"
-  },
-  {
-    "id": "SHD-SOL-BC0B32",
-    "coin": "SOL",
-    "side": "SHORT",
-    "entry_price": 59.91,
-    "stop_loss": 60.287571,
-    "tp_price": 58.694,
-    "filter_reason": "LOW_CONFLUENCE_SCORE",
-    "confluence_score": 57.4,
-    "status": "SAVED_FROM_LOSS",
-    "created_at": "2026-12-29T00:21:06Z",
-    "resolved_at": "2026-12-29T02:41:05Z"
-  },
-  {
-    "id": "SHD-SOL-EB77F2",
-    "coin": "SOL",
-    "side": "SHORT",
-    "entry_price": 59.96,
-    "stop_loss": 60.28978,
-    "tp_price": 58.6965,
-    "filter_reason": "LOW_CONFLUENCE_SCORE",
-    "confluence_score": 53.95,
-    "status": "SAVED_FROM_LOSS",
-    "created_at": "2026-12-29T00:51:21Z",
-    "resolved_at": "2026-12-29T02:41:05Z"
-  },
-  {
     "id": "SHD-XRP-1BF916",
     "coin": "XRP",
     "side": "SHORT",
@@ -2598,5 +2559,44 @@
     "status": "MISSED_WINNER",
     "created_at": "2026-12-29T11:01:21Z",
     "resolved_at": "2026-12-29T15:21:07Z"
+  },
+  {
+    "id": "SHD-XAU-E72496",
+    "coin": "XAU",
+    "side": "SHORT",
+    "entry_price": 3575.43,
+    "stop_loss": 3586.15629,
+    "tp_price": 3553.97742,
+    "filter_reason": "LOW_CONFLUENCE_SCORE",
+    "confluence_score": 56.04,
+    "status": "MISSED_WINNER",
+    "created_at": "2026-12-29T10:51:19Z",
+    "resolved_at": "2026-12-29T15:31:01Z"
+  },
+  {
+    "id": "SHD-SOL-863DE1",
+    "coin": "SOL",
+    "side": "LONG",
+    "entry_price": 59.96,
+    "stop_loss": 59.63022,
+    "tp_price": 60.537115,
+    "filter_reason": "LOW_CONFLUENCE_SCORE",
+    "confluence_score": 48.97,
+    "status": "SAVED_FROM_LOSS",
+    "created_at": "2026-12-29T14:40:54Z",
+    "resolved_at": "2026-12-29T15:31:01Z"
+  },
+  {
+    "id": "SHD-SOL-EB1648",
+    "coin": "SOL",
+    "side": "LONG",
+    "entry_price": 59.91,
+    "stop_loss": 59.580495,
+    "tp_price": 60.486634,
+    "filter_reason": "LOW_CONFLUENCE_SCORE",
+    "confluence_score": 43.69,
+    "status": "SAVED_FROM_LOSS",
+    "created_at": "2026-12-29T14:51:05Z",
+    "resolved_at": "2026-12-29T15:31:01Z"
   }
 ]
