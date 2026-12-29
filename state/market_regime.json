@@ -3,26 +3,26 @@
     "regime": "RANGING",
     "strategy": "LIQUIDITY_SWEEP_REVERSAL",
     "htf_bias": "BULLISH",
-    "adx": 27.58,
+    "adx": 28.41,
     "tradable": true,
-    "current_price": 49034.5,
+    "current_price": 49071.6,
     "candidate_side": "SHORT",
-    "confluence_score": 45.42,
+    "confluence_score": 53.21,
     "zone": "PREMIUM",
     "asian_range": {
       "asian_high": 49279.6,
       "asian_low": 48354.3,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | ناحیه گران‌فروشی Premium (+10) | شکار نقدینگی و استاپ‌هانت ۱۵m (+12)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | ناحیه گران‌فروشی Premium (+12) | شکار نقدینگی و استاپ‌هانت ۱۵m (+12) | تایید فشار اردربوک صرافی (+7)"
   },
   "ETH": {
     "regime": "RANGING",
     "strategy": "LIQUIDITY_SWEEP_REVERSAL",
     "htf_bias": "BULLISH",
-    "adx": 29.73,
+    "adx": 29.65,
     "tradable": true,
-    "current_price": 1575.98,
+    "current_price": 1575.05,
     "candidate_side": "SHORT",
     "confluence_score": 44.08,
     "zone": "PREMIUM",
@@ -41,7 +41,7 @@
     "tradable": true,
     "current_price": 60.03,
     "candidate_side": "SHORT",
-    "confluence_score": 55.43,
+    "confluence_score": 58.06,
     "zone": "PREMIUM",
     "asian_range": {
       "asian_high": 60.24,
@@ -56,29 +56,29 @@
     "htf_bias": "BEARISH",
     "adx": 42.52,
     "tradable": true,
-    "current_price": 0.7715,
+    "current_price": 0.77122,
     "candidate_side": "SHORT",
-    "confluence_score": 63.66,
+    "confluence_score": 65.3,
     "zone": "PREMIUM",
     "asian_range": {
       "asian_high": 0.77986,
       "asian_low": 0.76718,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | حضور قیمت در ناحیه FVG دست‌نخورده (+18) | ناحیه گران‌فروشی Premium (+12)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | حضور قیمت در ناحیه FVG دست‌نخورده (+18) | ناحیه گران‌فروشی Premium (+12) | تایید فشار اردربوک صرافی (+6)"
   },
   "XAU": {
     "regime": "RANGING",
     "strategy": "LIQUIDITY_SWEEP_REVERSAL",
     "htf_bias": "BEARISH",
-    "adx": 25.89,
+    "adx": 26.22,
     "tradable": true,
-    "current_price": 3589.44,
+    "current_price": 3592.66,
     "candidate_side": "SHORT",
     "confluence_score": 48.51,
     "zone": "PREMIUM",
     "asian_range": {
-      "asian_high": 3591.45,
+      "asian_high": 3593.97,
       "asian_low": 3581.44,
       "asian_sweep": "NONE"
     },
