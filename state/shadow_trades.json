@@ -1,18 +1,5 @@
 [
   {
-    "id": "SHD-ETH-C4C08A",
-    "coin": "ETH",
-    "side": "LONG",
-    "entry_price": 1539.48,
-    "stop_loss": 1531.01286,
-    "tp_price": 1557.188,
-    "filter_reason": "LOW_CONFLUENCE_SCORE",
-    "confluence_score": 50.8,
-    "status": "MISSED_WINNER",
-    "created_at": "2026-12-28T14:41:02Z",
-    "resolved_at": "2026-12-28T20:11:00Z"
-  },
-  {
     "id": "SHD-ETH-36321C",
     "coin": "ETH",
     "side": "LONG",
@@ -2598,5 +2585,18 @@
     "status": "SAVED_FROM_LOSS",
     "created_at": "2026-12-29T05:40:56Z",
     "resolved_at": "2026-12-29T06:20:58Z"
+  },
+  {
+    "id": "SHD-XAU-C20C6C",
+    "coin": "XAU",
+    "side": "SHORT",
+    "entry_price": 3589.44,
+    "stop_loss": 3600.20832,
+    "tp_price": 3566.8965,
+    "filter_reason": "LOW_CONFLUENCE_SCORE",
+    "confluence_score": 48.51,
+    "status": "SAVED_FROM_LOSS",
+    "created_at": "2026-12-29T01:31:05Z",
+    "resolved_at": "2026-12-29T06:41:05Z"
   }
 ]
