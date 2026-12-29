@@ -2,29 +2,29 @@
   "BTC": {
     "regime": "RANGING",
     "strategy": "LIQUIDITY_SWEEP_REVERSAL",
-    "htf_bias": "NEUTRAL",
-    "adx": 31.74,
+    "htf_bias": "BULLISH",
+    "adx": 33.67,
     "tradable": true,
-    "current_price": 48913.7,
+    "current_price": 49008.5,
     "candidate_side": "NONE",
-    "confluence_score": 29.93,
+    "confluence_score": 31.78,
     "zone": "PREMIUM",
     "asian_range": {
       "asian_high": 49279.6,
       "asian_low": 48717.6,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6)"
   },
   "ETH": {
     "regime": "RANGING",
     "strategy": "LIQUIDITY_SWEEP_REVERSAL",
     "htf_bias": "BULLISH",
-    "adx": 39.1,
+    "adx": 39.89,
     "tradable": true,
-    "current_price": 1576.83,
+    "current_price": 1579.33,
     "candidate_side": "NONE",
-    "confluence_score": 35.9,
+    "confluence_score": 36.55,
     "zone": "PREMIUM",
     "asian_range": {
       "asian_high": 1584.72,
@@ -37,35 +37,35 @@
     "regime": "RANGING",
     "strategy": "LIQUIDITY_SWEEP_REVERSAL",
     "htf_bias": "NEUTRAL",
-    "adx": 31.84,
+    "adx": 32.72,
     "tradable": true,
-    "current_price": 60.12,
-    "candidate_side": "SHORT",
-    "confluence_score": 45.95,
+    "current_price": 60.2,
+    "candidate_side": "NONE",
+    "confluence_score": 25.79,
     "zone": "PREMIUM",
     "asian_range": {
       "asian_high": 60.34,
       "asian_low": 59.68,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | ناحیه گران‌فروشی Premium (+12) | شکار نقدینگی و استاپ‌هانت ۱۵m (+12)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14)"
   },
   "XRP": {
-    "regime": "TRENDING_BEAR",
-    "strategy": "SMC_TREND_CONTINUATION",
+    "regime": "RANGING",
+    "strategy": "LIQUIDITY_SWEEP_REVERSAL",
     "htf_bias": "BEARISH",
-    "adx": 36.6,
+    "adx": 36.52,
     "tradable": true,
-    "current_price": 0.76967,
+    "current_price": 0.77103,
     "candidate_side": "SHORT",
-    "confluence_score": 62.0,
+    "confluence_score": 60.33,
     "zone": "PREMIUM",
     "asian_range": {
       "asian_high": 0.7741,
       "asian_low": 0.76593,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+23) | حمایت ساختار ۴ ساعته (+6) | حضور قیمت در ناحیه FVG دست‌نخورده (+18) | ناحیه گران‌فروشی Premium (+8)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | حضور قیمت در ناحیه FVG دست‌نخورده (+18) | ناحیه گران‌فروشی Premium (+11)"
   },
   "XAU": {
     "regime": "RANGING",
@@ -73,15 +73,15 @@
     "htf_bias": "BEARISH",
     "adx": 23.89,
     "tradable": true,
-    "current_price": 3588.73,
+    "current_price": 3590.37,
     "candidate_side": "NONE",
-    "confluence_score": 48.51,
+    "confluence_score": 40.61,
     "zone": "PREMIUM",
     "asian_range": {
       "asian_high": 3593.97,
       "asian_low": 3580.72,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | ناحیه گران‌فروشی Premium (+12) | حجم تراکنش بالاتر از میانگین (+8)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | ناحیه گران‌فروشی Premium (+12)"
   }
 }
