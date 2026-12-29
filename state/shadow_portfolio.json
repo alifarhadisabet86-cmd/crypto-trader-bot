@@ -611,6 +611,18 @@
       "confluence_score": 60.33,
       "status": "ACTIVE",
       "created_at": "2026-12-29T03:21:18Z"
+    },
+    {
+      "id": "SHD-XRP-2DB225",
+      "coin": "XRP",
+      "side": "SHORT",
+      "entry_price": 0.77158,
+      "stop_loss": 0.775824,
+      "tp_price": 0.75942,
+      "filter_reason": "LOW_CONFLUENCE_SCORE",
+      "confluence_score": 60.22,
+      "status": "ACTIVE",
+      "created_at": "2026-12-29T03:31:13Z"
     }
   ],
   "resolved_shadows": [
@@ -3216,7 +3228,7 @@
     }
   ],
   "stats": {
-    "total_filtered": 19481,
+    "total_filtered": 19482,
     "saved_from_loss": 11978,
     "missed_winners": 4306,
     "shield_accuracy": 73.56,
@@ -3224,11 +3236,11 @@
   },
   "last_updated": "2026-11-01T18:21:42Z",
   "filter_breakdown": {
-    "LOW_CONFLUENCE_SCORE": 19188,
+    "LOW_CONFLUENCE_SCORE": 19189,
     "TIMEMACHINE_REJECTED": 0,
     "RISK_GUARDIAN_BLOCKED": 78,
     "SPREAD_GUARD_5PCT_BLOCKED": 3,
     "ECONOMIC_NEWS_BLOCKED": 204
   },
-  "updated_at": "2026-12-29T03:21:19Z"
+  "updated_at": "2026-12-29T03:31:13Z"
 }
