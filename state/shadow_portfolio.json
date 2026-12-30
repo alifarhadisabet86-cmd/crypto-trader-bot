@@ -229,18 +229,6 @@
       "created_at": "2026-12-30T16:30:55Z"
     },
     {
-      "id": "SHD-SOL-3ACC3F",
-      "coin": "SOL",
-      "side": "LONG",
-      "entry_price": 59.59,
-      "stop_loss": 59.262255,
-      "tp_price": 60.939,
-      "filter_reason": "LOW_CONFLUENCE_SCORE",
-      "confluence_score": 59.4,
-      "status": "ACTIVE",
-      "created_at": "2026-12-30T16:41:02Z"
-    },
-    {
       "id": "SHD-XAU-2D248A",
       "coin": "XAU",
       "side": "SHORT",
@@ -261,18 +249,6 @@
       "tp_price": 1597.2485,
       "filter_reason": "LOW_CONFLUENCE_SCORE",
       "confluence_score": 64.89,
-      "status": "ACTIVE",
-      "created_at": "2026-12-30T16:51:15Z"
-    },
-    {
-      "id": "SHD-SOL-1BA4D2",
-      "coin": "SOL",
-      "side": "LONG",
-      "entry_price": 59.59,
-      "stop_loss": 59.262255,
-      "tp_price": 60.939,
-      "filter_reason": "LOW_CONFLUENCE_SCORE",
-      "confluence_score": 59.4,
       "status": "ACTIVE",
       "created_at": "2026-12-30T16:51:15Z"
     },
@@ -395,35 +371,33 @@
       "confluence_score": 49.37,
       "status": "ACTIVE",
       "created_at": "2026-12-30T17:31:07Z"
+    },
+    {
+      "id": "SHD-ETH-5FA695",
+      "coin": "ETH",
+      "side": "LONG",
+      "entry_price": 1566.0,
+      "stop_loss": 1554.150893,
+      "tp_price": 1596.932,
+      "filter_reason": "LOW_CONFLUENCE_SCORE",
+      "confluence_score": 59.3,
+      "status": "ACTIVE",
+      "created_at": "2026-12-30T17:41:09Z"
+    },
+    {
+      "id": "SHD-XAU-BD7995",
+      "coin": "XAU",
+      "side": "SHORT",
+      "entry_price": 3513.5,
+      "stop_loss": 3528.755429,
+      "tp_price": 3482.989142,
+      "filter_reason": "LOW_CONFLUENCE_SCORE",
+      "confluence_score": 51.35,
+      "status": "ACTIVE",
+      "created_at": "2026-12-30T17:41:09Z"
     }
   ],
   "resolved_shadows": [
-    {
-      "id": "SHD-XAU-3EEF4D",
-      "coin": "XAU",
-      "side": "SHORT",
-      "entry_price": 3538.17,
-      "stop_loss": 3548.78451,
-      "tp_price": 3516.94098,
-      "filter_reason": "LOW_CONFLUENCE_SCORE",
-      "confluence_score": 51.04,
-      "status": "SAVED_FROM_LOSS",
-      "created_at": "2026-12-30T05:00:57Z",
-      "resolved_at": "2026-12-30T05:21:05Z"
-    },
-    {
-      "id": "SHD-XAU-CA1338",
-      "coin": "XAU",
-      "side": "LONG",
-      "entry_price": 3532.39,
-      "stop_loss": 3521.79283,
-      "tp_price": 3553.58434,
-      "filter_reason": "LOW_CONFLUENCE_SCORE",
-      "confluence_score": 35.34,
-      "status": "MISSED_WINNER",
-      "created_at": "2026-12-30T02:41:18Z",
-      "resolved_at": "2026-12-30T05:41:05Z"
-    },
     {
       "id": "SHD-XAU-73029C",
       "coin": "XAU",
@@ -2997,22 +2971,48 @@
       "status": "SAVED_FROM_LOSS",
       "created_at": "2026-12-30T16:30:55Z",
       "resolved_at": "2026-12-30T17:21:01Z"
+    },
+    {
+      "id": "SHD-SOL-3ACC3F",
+      "coin": "SOL",
+      "side": "LONG",
+      "entry_price": 59.59,
+      "stop_loss": 59.262255,
+      "tp_price": 60.939,
+      "filter_reason": "LOW_CONFLUENCE_SCORE",
+      "confluence_score": 59.4,
+      "status": "SAVED_FROM_LOSS",
+      "created_at": "2026-12-30T16:41:02Z",
+      "resolved_at": "2026-12-30T17:41:09Z"
+    },
+    {
+      "id": "SHD-SOL-1BA4D2",
+      "coin": "SOL",
+      "side": "LONG",
+      "entry_price": 59.59,
+      "stop_loss": 59.262255,
+      "tp_price": 60.939,
+      "filter_reason": "LOW_CONFLUENCE_SCORE",
+      "confluence_score": 59.4,
+      "status": "SAVED_FROM_LOSS",
+      "created_at": "2026-12-30T16:51:15Z",
+      "resolved_at": "2026-12-30T17:41:09Z"
     }
   ],
   "stats": {
-    "total_filtered": 20252,
-    "saved_from_loss": 12476,
+    "total_filtered": 20254,
+    "saved_from_loss": 12478,
     "missed_winners": 4525,
-    "shield_accuracy": 73.38,
-    "evaluated_count": 17001
+    "shield_accuracy": 73.39,
+    "evaluated_count": 17003
   },
   "last_updated": "2026-11-01T18:21:42Z",
   "filter_breakdown": {
-    "LOW_CONFLUENCE_SCORE": 19958,
+    "LOW_CONFLUENCE_SCORE": 19960,
     "TIMEMACHINE_REJECTED": 0,
     "RISK_GUARDIAN_BLOCKED": 79,
     "SPREAD_GUARD_5PCT_BLOCKED": 3,
     "ECONOMIC_NEWS_BLOCKED": 204
   },
-  "updated_at": "2026-12-30T17:31:07Z"
+  "updated_at": "2026-12-30T17:41:10Z"
 }
