@@ -3,45 +3,45 @@
     "regime": "RANGING",
     "strategy": "LIQUIDITY_SWEEP_REVERSAL",
     "htf_bias": "BULLISH",
-    "adx": 22.6,
+    "adx": 21.87,
     "tradable": true,
-    "current_price": 48599.2,
+    "current_price": 48593.7,
     "candidate_side": "NONE",
-    "confluence_score": 37.13,
+    "confluence_score": 41.36,
     "zone": "PREMIUM",
     "asian_range": {
       "asian_high": 48759.6,
       "asian_low": 47615.2,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | سشن Killzone فعال (+7)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | تایید فشار اردربوک صرافی (+5) | سشن Killzone فعال (+7)"
   },
   "ETH": {
     "regime": "RANGING",
     "strategy": "LIQUIDITY_SWEEP_REVERSAL",
     "htf_bias": "BULLISH",
-    "adx": 23.55,
+    "adx": 25.27,
     "tradable": true,
-    "current_price": 1574.64,
+    "current_price": 1574.83,
     "candidate_side": "SHORT",
-    "confluence_score": 62.3,
+    "confluence_score": 63.79,
     "zone": "PREMIUM",
     "asian_range": {
       "asian_high": 1578.93,
       "asian_low": 1537.65,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حضور قیمت در ناحیه FVG دست‌نخورده (+18) | ناحیه گران‌فروشی Premium (+12) | سشن Killzone فعال (+7)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حضور قیمت در ناحیه FVG دست‌نخورده (+18) | ناحیه گران‌فروشی Premium (+12) | تایید فشار اردربوک صرافی (+5) | سشن Killzone فعال (+7)"
   },
   "SOL": {
     "regime": "RANGING",
     "strategy": "LIQUIDITY_SWEEP_REVERSAL",
     "htf_bias": "NEUTRAL",
-    "adx": 17.69,
+    "adx": 19.14,
     "tradable": true,
-    "current_price": 60.21,
+    "current_price": 60.16,
     "candidate_side": "SHORT",
-    "confluence_score": 60.27,
+    "confluence_score": 60.19,
     "zone": "PREMIUM",
     "asian_range": {
       "asian_high": 60.3,
@@ -54,34 +54,34 @@
     "regime": "RANGING",
     "strategy": "LIQUIDITY_SWEEP_REVERSAL",
     "htf_bias": "BEARISH",
-    "adx": 33.28,
+    "adx": 32.16,
     "tradable": true,
-    "current_price": 0.75784,
+    "current_price": 0.75748,
     "candidate_side": "NONE",
-    "confluence_score": 52.09,
+    "confluence_score": 45.19,
     "zone": "PREMIUM",
     "asian_range": {
       "asian_high": 0.76135,
       "asian_low": 0.74663,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | ناحیه گران‌فروشی Premium (+11) | تایید فشار اردربوک صرافی (+7) | سشن Killzone فعال (+7)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | ناحیه گران‌فروشی Premium (+10) | سشن Killzone فعال (+7)"
   },
   "XAU": {
-    "regime": "TRENDING_BEAR",
-    "strategy": "SMC_TREND_CONTINUATION",
+    "regime": "RANGING",
+    "strategy": "LIQUIDITY_SWEEP_REVERSAL",
     "htf_bias": "BEARISH",
-    "adx": 38.94,
+    "adx": 38.78,
     "tradable": true,
-    "current_price": 3544.52,
-    "candidate_side": "SHORT",
-    "confluence_score": 63.0,
+    "current_price": 3547.41,
+    "candidate_side": "NONE",
+    "confluence_score": 44.32,
     "zone": "PREMIUM",
     "asian_range": {
       "asian_high": 3554.05,
       "asian_low": 3519.3,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+24) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+16) | ناحیه گران‌فروشی Premium (+9) | سشن Killzone فعال (+7)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | ناحیه گران‌فروشی Premium (+11) | سشن Killzone فعال (+7)"
   }
 }
