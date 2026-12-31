@@ -1,18 +1,6 @@
 {
   "active_shadows": [
     {
-      "id": "SHD-XRP-52860E",
-      "coin": "XRP",
-      "side": "SHORT",
-      "entry_price": 0.77084,
-      "stop_loss": 0.77508,
-      "tp_price": 0.753032,
-      "filter_reason": "LOW_CONFLUENCE_SCORE",
-      "confluence_score": 59.95,
-      "status": "ACTIVE",
-      "created_at": "2026-12-31T03:41:03Z"
-    },
-    {
       "id": "SHD-XRP-BBA110",
       "coin": "XRP",
       "side": "SHORT",
@@ -359,18 +347,6 @@
       "confluence_score": 64.48,
       "status": "ACTIVE",
       "created_at": "2026-12-31T07:01:11Z"
-    },
-    {
-      "id": "SHD-SOL-295964",
-      "coin": "SOL",
-      "side": "SHORT",
-      "entry_price": 61.19,
-      "stop_loss": 61.526545,
-      "tp_price": 59.776511,
-      "filter_reason": "LOW_CONFLUENCE_SCORE",
-      "confluence_score": 45.1,
-      "status": "ACTIVE",
-      "created_at": "2026-12-31T07:41:12Z"
     },
     {
       "id": "SHD-XAU-5C79A5",
@@ -1175,22 +1151,57 @@
       "confluence_score": 54.66,
       "status": "ACTIVE",
       "created_at": "2026-12-31T11:51:00Z"
+    },
+    {
+      "id": "SHD-ETH-D780EF",
+      "coin": "ETH",
+      "side": "LONG",
+      "entry_price": 1639.26,
+      "stop_loss": 1630.24407,
+      "tp_price": 1657.29186,
+      "filter_reason": "LOW_CONFLUENCE_SCORE",
+      "confluence_score": 62.08,
+      "status": "ACTIVE",
+      "created_at": "2026-12-31T12:01:21Z"
+    },
+    {
+      "id": "SHD-SOL-60F92A",
+      "coin": "SOL",
+      "side": "LONG",
+      "entry_price": 61.52,
+      "stop_loss": 61.135429,
+      "tp_price": 62.289142,
+      "filter_reason": "LOW_CONFLUENCE_SCORE",
+      "confluence_score": 53.07,
+      "status": "ACTIVE",
+      "created_at": "2026-12-31T12:01:21Z"
+    },
+    {
+      "id": "SHD-XRP-5B93FD",
+      "coin": "XRP",
+      "side": "LONG",
+      "entry_price": 0.76082,
+      "stop_loss": 0.756635,
+      "tp_price": 0.773455,
+      "filter_reason": "LOW_CONFLUENCE_SCORE",
+      "confluence_score": 57.14,
+      "status": "ACTIVE",
+      "created_at": "2026-12-31T12:01:21Z"
+    },
+    {
+      "id": "SHD-XAU-C80B8A",
+      "coin": "XAU",
+      "side": "SHORT",
+      "entry_price": 3540.65,
+      "stop_loss": 3552.101857,
+      "tp_price": 3517.746286,
+      "filter_reason": "LOW_CONFLUENCE_SCORE",
+      "confluence_score": 49.44,
+      "status": "ACTIVE",
+      "created_at": "2026-12-31T12:01:21Z"
     }
   ],
   "resolved_shadows": [
-    {
-      "id": "SHD-ETH-C5E0C3",
-      "coin": "ETH",
-      "side": "LONG",
-      "entry_price": 1568.98,
-      "stop_loss": 1559.531429,
-      "tp_price": 1597.081,
-      "filter_reason": "LOW_CONFLUENCE_SCORE",
-      "confluence_score": 52.75,
-      "status": "MISSED_WINNER",
-      "created_at": "2026-12-30T21:31:04Z",
-      "resolved_at": "2026-12-31T00:00:56Z"
-    },
     {
       "id": "SHD-ETH-F4905B",
       "coin": "ETH",
@@ -3777,22 +3788,35 @@
       "status": "SAVED_FROM_LOSS",
       "created_at": "2026-12-31T07:31:08Z",
       "resolved_at": "2026-12-31T11:51:00Z"
+    },
+    {
+      "id": "SHD-SOL-295964",
+      "coin": "SOL",
+      "side": "SHORT",
+      "entry_price": 61.19,
+      "stop_loss": 61.526545,
+      "tp_price": 59.776511,
+      "filter_reason": "LOW_CONFLUENCE_SCORE",
+      "confluence_score": 45.1,
+      "status": "SAVED_FROM_LOSS",
+      "created_at": "2026-12-31T07:41:12Z",
+      "resolved_at": "2026-12-31T12:01:21Z"
     }
   ],
   "stats": {
-    "total_filtered": 20695,
-    "saved_from_loss": 12733,
+    "total_filtered": 20699,
+    "saved_from_loss": 12734,
     "missed_winners": 4582,
     "shield_accuracy": 73.54,
-    "evaluated_count": 17315
+    "evaluated_count": 17316
   },
   "last_updated": "2026-11-01T18:21:42Z",
   "filter_breakdown": {
-    "LOW_CONFLUENCE_SCORE": 20377,
+    "LOW_CONFLUENCE_SCORE": 20381,
     "TIMEMACHINE_REJECTED": 0,
     "RISK_GUARDIAN_BLOCKED": 79,
     "SPREAD_GUARD_5PCT_BLOCKED": 3,
     "ECONOMIC_NEWS_BLOCKED": 228
   },
-  "updated_at": "2026-12-31T11:51:01Z"
+  "updated_at": "2026-12-31T12:01:21Z"
 }
