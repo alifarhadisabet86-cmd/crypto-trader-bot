@@ -1091,6 +1091,66 @@
       "confluence_score": 43.21,
       "status": "ACTIVE",
       "created_at": "2026-12-31T23:10:57Z"
+    },
+    {
+      "id": "SHD-BTC-0A5456",
+      "coin": "BTC",
+      "side": "SHORT",
+      "entry_price": 49446.5,
+      "stop_loss": 49813.640262,
+      "tp_price": 48804.004541,
+      "filter_reason": "LOW_CONFLUENCE_SCORE",
+      "confluence_score": 56.41,
+      "status": "ACTIVE",
+      "created_at": "2026-12-31T23:20:58Z"
+    },
+    {
+      "id": "SHD-ETH-AA81A1",
+      "coin": "ETH",
+      "side": "LONG",
+      "entry_price": 1599.32,
+      "stop_loss": 1588.554143,
+      "tp_price": 1644.536599,
+      "filter_reason": "LOW_CONFLUENCE_SCORE",
+      "confluence_score": 52.05,
+      "status": "ACTIVE",
+      "created_at": "2026-12-31T23:20:58Z"
+    },
+    {
+      "id": "SHD-SOL-2C6462",
+      "coin": "SOL",
+      "side": "LONG",
+      "entry_price": 59.98,
+      "stop_loss": 59.65011,
+      "tp_price": 61.365538,
+      "filter_reason": "LOW_CONFLUENCE_SCORE",
+      "confluence_score": 53.94,
+      "status": "ACTIVE",
+      "created_at": "2026-12-31T23:20:58Z"
+    },
+    {
+      "id": "SHD-XRP-7198BA",
+      "coin": "XRP",
+      "side": "SHORT",
+      "entry_price": 0.742,
+      "stop_loss": 0.746081,
+      "tp_price": 0.733838,
+      "filter_reason": "LOW_CONFLUENCE_SCORE",
+      "confluence_score": 53.92,
+      "status": "ACTIVE",
+      "created_at": "2026-12-31T23:20:59Z"
+    },
+    {
+      "id": "SHD-XAU-1E4593",
+      "coin": "XAU",
+      "side": "LONG",
+      "entry_price": 3558.17,
+      "stop_loss": 3547.49549,
+      "tp_price": 3579.51902,
+      "filter_reason": "LOW_CONFLUENCE_SCORE",
+      "confluence_score": 51.61,
+      "status": "ACTIVE",
+      "created_at": "2026-12-31T23:20:59Z"
     }
   ],
   "resolved_shadows": [
@@ -3696,7 +3756,7 @@
     }
   ],
   "stats": {
-    "total_filtered": 20938,
+    "total_filtered": 20943,
     "saved_from_loss": 12909,
     "missed_winners": 4616,
     "shield_accuracy": 73.66,
@@ -3704,11 +3764,11 @@
   },
   "last_updated": "2026-11-01T18:21:42Z",
   "filter_breakdown": {
-    "LOW_CONFLUENCE_SCORE": 20619,
+    "LOW_CONFLUENCE_SCORE": 20624,
     "TIMEMACHINE_REJECTED": 0,
     "RISK_GUARDIAN_BLOCKED": 80,
     "SPREAD_GUARD_5PCT_BLOCKED": 3,
     "ECONOMIC_NEWS_BLOCKED": 228
   },
-  "updated_at": "2026-12-31T23:10:58Z"
+  "updated_at": "2026-12-31T23:20:59Z"
 }
