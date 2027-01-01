@@ -1,44 +1,5 @@
 [
   {
-    "id": "SHD-XRP-AD66D6",
-    "coin": "XRP",
-    "side": "LONG",
-    "entry_price": 0.76333,
-    "stop_loss": 0.759132,
-    "tp_price": 0.772896,
-    "filter_reason": "LOW_CONFLUENCE_SCORE",
-    "confluence_score": 56.0,
-    "status": "SAVED_FROM_LOSS",
-    "created_at": "2026-12-31T14:01:08Z",
-    "resolved_at": "2026-12-31T14:30:55Z"
-  },
-  {
-    "id": "SHD-XRP-E80153",
-    "coin": "XRP",
-    "side": "LONG",
-    "entry_price": 0.76216,
-    "stop_loss": 0.757968,
-    "tp_price": 0.772838,
-    "filter_reason": "LOW_CONFLUENCE_SCORE",
-    "confluence_score": 43.38,
-    "status": "SAVED_FROM_LOSS",
-    "created_at": "2026-12-31T14:11:10Z",
-    "resolved_at": "2026-12-31T14:30:55Z"
-  },
-  {
-    "id": "SHD-XRP-0C70B8",
-    "coin": "XRP",
-    "side": "LONG",
-    "entry_price": 0.76199,
-    "stop_loss": 0.757799,
-    "tp_price": 0.772792,
-    "filter_reason": "LOW_CONFLUENCE_SCORE",
-    "confluence_score": 41.93,
-    "status": "SAVED_FROM_LOSS",
-    "created_at": "2026-12-31T14:30:55Z",
-    "resolved_at": "2026-12-31T14:41:05Z"
-  },
-  {
     "id": "SHD-XRP-DD8512",
     "coin": "XRP",
     "side": "LONG",
@@ -2598,5 +2559,44 @@
     "status": "SAVED_FROM_LOSS",
     "created_at": "2027-01-01T01:10:52Z",
     "resolved_at": "2027-01-01T01:41:02Z"
+  },
+  {
+    "id": "SHD-ETH-44F181",
+    "coin": "ETH",
+    "side": "LONG",
+    "entry_price": 1595.59,
+    "stop_loss": 1586.814255,
+    "tp_price": 1632.448129,
+    "filter_reason": "LOW_CONFLUENCE_SCORE",
+    "confluence_score": 46.87,
+    "status": "SAVED_FROM_LOSS",
+    "created_at": "2026-12-31T23:40:57Z",
+    "resolved_at": "2027-01-01T01:51:07Z"
+  },
+  {
+    "id": "SHD-ETH-5230F5",
+    "coin": "ETH",
+    "side": "LONG",
+    "entry_price": 1595.43,
+    "stop_loss": 1586.655135,
+    "tp_price": 1632.157,
+    "filter_reason": "LOW_CONFLUENCE_SCORE",
+    "confluence_score": 53.22,
+    "status": "SAVED_FROM_LOSS",
+    "created_at": "2027-01-01T01:01:22Z",
+    "resolved_at": "2027-01-01T01:51:07Z"
+  },
+  {
+    "id": "SHD-ETH-E9C512",
+    "coin": "ETH",
+    "side": "LONG",
+    "entry_price": 1595.27,
+    "stop_loss": 1586.496015,
+    "tp_price": 1632.120737,
+    "filter_reason": "LOW_CONFLUENCE_SCORE",
+    "confluence_score": 53.39,
+    "status": "SAVED_FROM_LOSS",
+    "created_at": "2027-01-01T01:10:52Z",
+    "resolved_at": "2027-01-01T01:51:07Z"
   }
 ]
