@@ -3,16 +3,48 @@
   "paper_gate_target": 50,
   "paper_gate_unlocked": false,
   "initial_balance_usdt": 1000.0,
-  "balance_usdt": 980.4287,
+  "balance_usdt": 980.312,
   "daily_start_balance_usdt": 977.553,
-  "daily_pnl_usdt": 2.8757,
+  "daily_pnl_usdt": 2.759,
   "daily_circuit_breaker": false,
   "last_reset_date": "2027-01-01",
   "weekly_start_balance_usdt": 991.9878,
-  "weekly_pnl_usdt": -11.5591,
+  "weekly_pnl_usdt": -11.6758,
   "weekly_circuit_breaker": false,
   "last_reset_week": "2026-W53",
-  "open_positions": [],
+  "open_positions": [
+    {
+      "id": "POS-XRP-032441",
+      "coin": "XRP",
+      "side": "SHORT",
+      "order_type": "LIMIT",
+      "trigger_type": "5M_MICRO_CHOCH",
+      "regime": "RANGING",
+      "confluence_score": 72.35,
+      "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+16) | ناحیه گران‌فروشی Premium (+11) | تایید فشار اردربوک صرافی (+7) | سشن Killzone فعال (+7) | واگرایی پول هوشمند SMT (+6)",
+      "slot_type": "STANDARD_SLOT",
+      "entry_price": 0.753472,
+      "current_price": 0.753472,
+      "stop_loss": 0.757616,
+      "initial_stop_loss": 0.757616,
+      "stop_distance": 0.004144,
+      "tp1_breakeven": 0.748706,
+      "tp2_final": 0.742811,
+      "initial_qty": 774.548111,
+      "remaining_qty": 774.548111,
+      "initial_notional_usdt": 583.6,
+      "remaining_notional_usdt": 583.6,
+      "margin_used_usdt": 116.72,
+      "initial_risk_usdt": 3.68,
+      "tp1_hit": false,
+      "is_risk_free": false,
+      "trailing_active": false,
+      "realized_pnl_usdt": -0.1167,
+      "unrealized_pnl_usdt": 0.0,
+      "fees_paid_usdt": 0.1167,
+      "opened_at": "2027-01-01T18:01:13Z"
+    }
+  ],
   "closed_trades": [
     {
       "id": "POS-BTC-878766",
@@ -767,7 +799,7 @@
     "consecutive_losses": 0,
     "peak_equity_usdt": 1025.55,
     "max_drawdown_pct": 4.68,
-    "total_fees_paid_usdt": 12.4122
+    "total_fees_paid_usdt": 12.5289
   },
-  "updated_at": "2027-01-01T17:51:01Z"
+  "updated_at": "2027-01-01T18:01:15Z"
 }
