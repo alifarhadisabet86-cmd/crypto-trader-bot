@@ -3,18 +3,18 @@
     "regime": "RANGING",
     "strategy": "LIQUIDITY_SWEEP_REVERSAL",
     "htf_bias": "NEUTRAL",
-    "adx": 30.29,
+    "adx": 31.84,
     "tradable": true,
-    "current_price": 49363.2,
+    "current_price": 49307.5,
     "candidate_side": "NONE",
-    "confluence_score": 36.6,
+    "confluence_score": 37.66,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 51400.4,
       "asian_low": 49255.5,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | ناحیه ارزان‌فروشی Discount (+10)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | ناحیه ارزان‌فروشی Discount (+11)"
   },
   "ETH": {
     "regime": "RANGING",
@@ -22,16 +22,16 @@
     "htf_bias": "BULLISH",
     "adx": 27.35,
     "tradable": true,
-    "current_price": 1595.43,
+    "current_price": 1595.27,
     "candidate_side": "LONG",
-    "confluence_score": 53.22,
+    "confluence_score": 53.39,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 1653.1,
       "asian_low": 1593.32,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | حضور قیمت در ناحیه FVG دست‌نخورده (+18) | ناحیه ارزان‌فروشی Discount (+8)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | حضور قیمت در ناحیه FVG دست‌نخورده (+18) | ناحیه ارزان‌فروشی Discount (+9)"
   },
   "SOL": {
     "regime": "RANGING",
@@ -39,9 +39,9 @@
     "htf_bias": "NEUTRAL",
     "adx": 20.45,
     "tradable": true,
-    "current_price": 60.05,
+    "current_price": 60.03,
     "candidate_side": "LONG",
-    "confluence_score": 44.55,
+    "confluence_score": 44.87,
     "zone": "EQUILIBRIUM",
     "asian_range": {
       "asian_high": 61.32,
@@ -56,9 +56,9 @@
     "htf_bias": "BEARISH",
     "adx": 28.12,
     "tradable": true,
-    "current_price": 0.74256,
+    "current_price": 0.7425,
     "candidate_side": "SHORT",
-    "confluence_score": 60.41,
+    "confluence_score": 60.22,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 0.7707,
@@ -73,10 +73,10 @@
     "htf_bias": "NEUTRAL",
     "adx": 31.25,
     "tradable": true,
-    "current_price": 3558.65,
-    "candidate_side": "LONG",
-    "confluence_score": 40.61,
-    "zone": "DISCOUNT",
+    "current_price": 3561.07,
+    "candidate_side": "NONE",
+    "confluence_score": 37.19,
+    "zone": "EQUILIBRIUM",
     "asian_range": {
       "asian_high": 3562.34,
       "asian_low": 3544.89,
