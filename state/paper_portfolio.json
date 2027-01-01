@@ -3,48 +3,16 @@
   "paper_gate_target": 50,
   "paper_gate_unlocked": false,
   "initial_balance_usdt": 1000.0,
-  "balance_usdt": 981.3847,
+  "balance_usdt": 987.0844,
   "daily_start_balance_usdt": 977.553,
-  "daily_pnl_usdt": 3.8317,
+  "daily_pnl_usdt": 9.5314,
   "daily_circuit_breaker": false,
   "last_reset_date": "2027-01-01",
   "weekly_start_balance_usdt": 991.9878,
-  "weekly_pnl_usdt": -10.6031,
+  "weekly_pnl_usdt": -4.9034,
   "weekly_circuit_breaker": false,
   "last_reset_week": "2026-W53",
-  "open_positions": [
-    {
-      "id": "POS-XRP-032441",
-      "coin": "XRP",
-      "side": "SHORT",
-      "order_type": "LIMIT",
-      "trigger_type": "5M_MICRO_CHOCH",
-      "regime": "RANGING",
-      "confluence_score": 72.35,
-      "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+16) | ناحیه گران‌فروشی Premium (+11) | تایید فشار اردربوک صرافی (+7) | سشن Killzone فعال (+7) | واگرایی پول هوشمند SMT (+6)",
-      "slot_type": "STANDARD_SLOT",
-      "entry_price": 0.753472,
-      "current_price": 0.74318,
-      "stop_loss": 0.746009,
-      "initial_stop_loss": 0.757616,
-      "stop_distance": 0.004144,
-      "tp1_breakeven": 0.748706,
-      "tp2_final": 0.742811,
-      "initial_qty": 774.548111,
-      "remaining_qty": 542.183678,
-      "initial_notional_usdt": 583.6,
-      "remaining_notional_usdt": 408.52,
-      "margin_used_usdt": 81.7,
-      "initial_risk_usdt": 3.68,
-      "tp1_hit": true,
-      "is_risk_free": true,
-      "trailing_active": true,
-      "realized_pnl_usdt": 0.956,
-      "unrealized_pnl_usdt": 5.58,
-      "fees_paid_usdt": 0.1515,
-      "opened_at": "2027-01-01T18:01:13Z"
-    }
-  ],
+  "open_positions": [],
   "closed_trades": [
     {
       "id": "POS-BTC-878766",
@@ -621,6 +589,24 @@
       "outcome": "WIN",
       "opened_at": "2027-01-01T14:31:03Z",
       "closed_at": "2027-01-01T14:40:59Z"
+    },
+    {
+      "id": "POS-XRP-032441",
+      "coin": "XRP",
+      "side": "SHORT",
+      "regime": "RANGING",
+      "confluence_score": 72.35,
+      "entry_price": 0.753472,
+      "exit_price": 0.742811,
+      "exit_reason": "TP2_FINAL_TARGET",
+      "tp1_hit": true,
+      "trailing_active": true,
+      "net_pnl_usdt": 6.66,
+      "r_multiple": 1.81,
+      "fees_paid_usdt": 0.232,
+      "outcome": "WIN",
+      "opened_at": "2027-01-01T18:01:13Z",
+      "closed_at": "2027-01-01T21:21:06Z"
     }
   ],
   "equity_curve": [
@@ -788,18 +774,23 @@
       "timestamp": "2027-01-01T14:40:59Z",
       "equity": 980.43,
       "event": "BTC_TP2_FINAL_TARGET"
+    },
+    {
+      "timestamp": "2027-01-01T21:21:06Z",
+      "equity": 987.08,
+      "event": "XRP_TP2_FINAL_TARGET"
     }
   ],
   "stats": {
-    "total_trades": 32,
-    "wins": 15,
+    "total_trades": 33,
+    "wins": 16,
     "losses": 17,
-    "win_rate_pct": 46.88,
-    "consecutive_wins": 1,
+    "win_rate_pct": 48.48,
+    "consecutive_wins": 2,
     "consecutive_losses": 0,
     "peak_equity_usdt": 1025.55,
     "max_drawdown_pct": 4.68,
-    "total_fees_paid_usdt": 12.5637
+    "total_fees_paid_usdt": 12.6442
   },
-  "updated_at": "2027-01-01T21:10:53Z"
+  "updated_at": "2027-01-01T21:21:07Z"
 }
