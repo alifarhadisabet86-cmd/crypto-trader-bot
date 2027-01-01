@@ -3,18 +3,18 @@
     "regime": "RANGING",
     "strategy": "LIQUIDITY_SWEEP_REVERSAL",
     "htf_bias": "BULLISH",
-    "adx": 31.53,
+    "adx": 30.65,
     "tradable": true,
-    "current_price": 49449.6,
+    "current_price": 49478.0,
     "candidate_side": "LONG",
-    "confluence_score": 70.67,
+    "confluence_score": 65.89,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 51400.4,
-      "asian_low": 49439.7,
+      "asian_low": 49421.5,
       "asian_sweep": "ASIAN_LOW_SWEEP_BULL"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+16) | ناحیه ارزان‌فروشی Discount (+11) | شکار نقدینگی سشن آسیا (+11)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+15) | ناحیه ارزان‌فروشی Discount (+11) | شکار نقدینگی سشن آسیا (+11)"
   },
   "ETH": {
     "regime": "RANGING",
@@ -22,33 +22,33 @@
     "htf_bias": "BULLISH",
     "adx": 27.66,
     "tradable": true,
-    "current_price": 1600.71,
+    "current_price": 1603.69,
     "candidate_side": "LONG",
-    "confluence_score": 60.52,
+    "confluence_score": 55.05,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 1653.1,
       "asian_low": 1599.88,
       "asian_sweep": "ASIAN_LOW_SWEEP_BULL"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+16) | ناحیه ارزان‌فروشی Discount (+9) | شکار نقدینگی سشن آسیا (+11)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+12) | ناحیه ارزان‌فروشی Discount (+7) | شکار نقدینگی سشن آسیا (+11)"
   },
   "SOL": {
     "regime": "RANGING",
     "strategy": "LIQUIDITY_SWEEP_REVERSAL",
-    "htf_bias": "NEUTRAL",
+    "htf_bias": "BULLISH",
     "adx": 21.25,
     "tradable": true,
-    "current_price": 59.96,
+    "current_price": 60.09,
     "candidate_side": "LONG",
-    "confluence_score": 54.63,
+    "confluence_score": 63.45,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 61.41,
-      "asian_low": 59.96,
-      "asian_sweep": "NONE"
+      "asian_low": 59.92,
+      "asian_sweep": "ASIAN_LOW_SWEEP_BULL"
     },
-    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حضور قیمت در ناحیه FVG دست‌نخورده (+18) | ناحیه ارزان‌فروشی Discount (+12)"
+    "xray_summary_fa": "ساختار بازگشت به میانگین رنج (+14) | حمایت ساختار ۴ ساعته (+6) | حضور قیمت در ناحیه FVG دست‌نخورده (+18) | ناحیه ارزان‌فروشی Discount (+11) | شکار نقدینگی سشن آسیا (+11)"
   },
   "XRP": {
     "regime": "TRENDING_BEAR",
@@ -56,16 +56,16 @@
     "htf_bias": "BEARISH",
     "adx": 27.93,
     "tradable": true,
-    "current_price": 0.74272,
+    "current_price": 0.7431,
     "candidate_side": "SHORT",
-    "confluence_score": 57.77,
+    "confluence_score": 54.92,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 0.7734,
-      "asian_low": 0.74239,
+      "asian_low": 0.74181,
       "asian_sweep": "ASIAN_LOW_SWEEP_BULL"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+22) | حمایت ساختار ۴ ساعته (+6) | حضور قیمت در ناحیه FVG دست‌نخورده (+18) | تایید فشار اردربوک صرافی (+6)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+22) | حمایت ساختار ۴ ساعته (+6) | حضور قیمت در ناحیه FVG دست‌نخورده (+18)"
   },
   "XAU": {
     "regime": "TRENDING_BULL",
@@ -73,15 +73,15 @@
     "htf_bias": "NEUTRAL",
     "adx": 31.46,
     "tradable": true,
-    "current_price": 3562.34,
+    "current_price": 3560.27,
     "candidate_side": "LONG",
-    "confluence_score": 56.19,
-    "zone": "EQUILIBRIUM",
+    "confluence_score": 60.59,
+    "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 3592.96,
       "asian_low": 3544.89,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+22) | مجاورت با FVG معتبر (+16) | تایید فشار اردربوک صرافی (+7)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+22) | حضور قیمت در ناحیه FVG دست‌نخورده (+18) | ناحیه ارزان‌فروشی Discount (+6) | تایید فشار اردربوک صرافی (+7)"
   }
 }
