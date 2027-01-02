@@ -5,26 +5,26 @@
     "htf_bias": "BEARISH",
     "adx": 48.11,
     "tradable": true,
-    "current_price": 46942.3,
+    "current_price": 46986.4,
     "candidate_side": "SHORT",
-    "confluence_score": 63.68,
-    "zone": "DISCOUNT",
+    "confluence_score": 69.37,
+    "zone": "EQUILIBRIUM",
     "asian_range": {
       "asian_high": 47470.6,
       "asian_low": 46400.0,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+24) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+16) | حجم تراکنش بالاتر از میانگین (+8) | سشن Killzone فعال (+7)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+24) | حمایت ساختار ۴ ساعته (+6) | حضور قیمت در ناحیه FVG دست‌نخورده (+18) | تایید فشار اردربوک صرافی (+7) | سشن Killzone فعال (+7)"
   },
   "ETH": {
     "regime": "TRENDING_BEAR",
     "strategy": "SMC_TREND_CONTINUATION",
     "htf_bias": "NEUTRAL",
-    "adx": 47.37,
+    "adx": 46.46,
     "tradable": true,
-    "current_price": 1522.06,
+    "current_price": 1523.57,
     "candidate_side": "SHORT",
-    "confluence_score": 54.17,
+    "confluence_score": 52.18,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 1553.29,
@@ -39,7 +39,7 @@
     "htf_bias": "BEARISH",
     "adx": 37.69,
     "tradable": true,
-    "current_price": 57.46,
+    "current_price": 57.49,
     "candidate_side": "SHORT",
     "confluence_score": 55.11,
     "zone": "DISCOUNT",
@@ -54,18 +54,18 @@
     "regime": "TRENDING_BEAR",
     "strategy": "SMC_TREND_CONTINUATION",
     "htf_bias": "BEARISH",
-    "adx": 46.92,
+    "adx": 45.24,
     "tradable": true,
-    "current_price": 0.71617,
+    "current_price": 0.71709,
     "candidate_side": "SHORT",
-    "confluence_score": 53.79,
+    "confluence_score": 57.77,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 0.73167,
       "asian_low": 0.71666,
-      "asian_sweep": "NONE"
+      "asian_sweep": "ASIAN_LOW_SWEEP_BULL"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+24) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+11) | سشن Killzone فعال (+7)"
+    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+24) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+14) | تایید فشار اردربوک صرافی (+5) | سشن Killzone فعال (+7)"
   },
   "XAU": {
     "regime": "TRENDING_BEAR",
@@ -73,15 +73,15 @@
     "htf_bias": "BEARISH",
     "adx": 30.69,
     "tradable": true,
-    "current_price": 3533.34,
-    "candidate_side": "SHORT",
-    "confluence_score": 58.56,
+    "current_price": 3535.3,
+    "candidate_side": "LONG",
+    "confluence_score": 43.96,
     "zone": "DISCOUNT",
     "asian_range": {
       "asian_high": 3549.67,
       "asian_low": 3524.82,
       "asian_sweep": "NONE"
     },
-    "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+22) | حمایت ساختار ۴ ساعته (+6) | حضور قیمت در ناحیه FVG دست‌نخورده (+18) | حجم تراکنش بالاتر از میانگین (+5) | سشن Killzone فعال (+7)"
+    "xray_summary_fa": "حضور قیمت در ناحیه FVG دست‌نخورده (+18) | تایید فشار اردربوک صرافی (+7) | سشن Killzone فعال (+7) | واگرایی پول هوشمند SMT (+6)"
   }
 }
