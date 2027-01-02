@@ -3,16 +3,48 @@
   "paper_gate_target": 50,
   "paper_gate_unlocked": false,
   "initial_balance_usdt": 1000.0,
-  "balance_usdt": 1012.1706,
+  "balance_usdt": 1011.9778,
   "daily_start_balance_usdt": 987.0844,
-  "daily_pnl_usdt": 25.0862,
+  "daily_pnl_usdt": 24.8934,
   "daily_circuit_breaker": false,
   "last_reset_date": "2027-01-02",
   "weekly_start_balance_usdt": 991.9878,
-  "weekly_pnl_usdt": 20.1828,
+  "weekly_pnl_usdt": 19.99,
   "weekly_circuit_breaker": false,
   "last_reset_week": "2026-W53",
-  "open_positions": [],
+  "open_positions": [
+    {
+      "id": "POS-XRP-1A8E8C",
+      "coin": "XRP",
+      "side": "SHORT",
+      "order_type": "LIMIT",
+      "trigger_type": "5M_PINBAR",
+      "regime": "TRENDING_BEAR",
+      "confluence_score": 68.8,
+      "xray_summary_fa": "هم‌راستا با روند ۱ ساعته (+24) | حمایت ساختار ۴ ساعته (+6) | مجاورت با FVG معتبر (+14) | تایید فشار اردربوک صرافی (+7) | سشن Killzone فعال (+7)",
+      "slot_type": "STANDARD_SLOT",
+      "entry_price": 0.715996,
+      "current_price": 0.715996,
+      "stop_loss": 0.719934,
+      "initial_stop_loss": 0.719934,
+      "stop_distance": 0.003938,
+      "tp1_breakeven": 0.711467,
+      "tp2_final": 0.70812,
+      "initial_qty": 1346.330564,
+      "remaining_qty": 1346.330564,
+      "initial_notional_usdt": 963.97,
+      "remaining_notional_usdt": 963.97,
+      "margin_used_usdt": 192.79,
+      "initial_risk_usdt": 6.07,
+      "tp1_hit": false,
+      "is_risk_free": false,
+      "trailing_active": false,
+      "realized_pnl_usdt": -0.1928,
+      "unrealized_pnl_usdt": 0.0,
+      "fees_paid_usdt": 0.1928,
+      "opened_at": "2027-01-02T15:11:15Z"
+    }
+  ],
   "closed_trades": [
     {
       "id": "POS-BTC-878766",
@@ -836,7 +868,7 @@
     "consecutive_losses": 0,
     "peak_equity_usdt": 1025.55,
     "max_drawdown_pct": 4.68,
-    "total_fees_paid_usdt": 13.626
+    "total_fees_paid_usdt": 13.8188
   },
-  "updated_at": "2027-01-02T15:01:09Z"
+  "updated_at": "2027-01-02T15:11:16Z"
 }
